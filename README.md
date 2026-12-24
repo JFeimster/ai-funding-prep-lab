@@ -1,4 +1,4 @@
-# AI Funding Prep Lab — v1.0.0
+# AI Funding Prep Lab — v1.1.0
 
 **Get the numbers straight. Then seek capital.** A static, local-first collection of six interactive tools from Moonshine Capital's [AI Tools for Business Funding](https://www.distilledfunding.com/post/ai-tools-for-business-funding) article. Independently branded, built to embed and link from Wix, newsletters, groups and video descriptions. The home page reuses the approved article workflow illustration.
 
@@ -44,7 +44,7 @@ Example (replace `YOUR-VERCEL-HOST` with the actual deployed hostname):
 ## GitHub and Vercel
 
 1. Create an empty GitHub repository named `ai-funding-prep-lab` (do not initialize with README or license if pushing the local project).
-2. From this project folder, run `git init -b main`, `git add .`, `git commit -m "Launch AI Funding Prep Lab v1.0.0"`, `git remote add origin https://github.com/JFeimster/ai-funding-prep-lab.git`, and `git push -u origin main` only once the intended repo exists and you have reviewed the files.
+2. From this project folder, run `git init -b main`, `git add .`, `git commit -m "Launch AI Funding Prep Lab v1.1.0"`, `git remote add origin https://github.com/JFeimster/ai-funding-prep-lab.git`, and `git push -u origin main` only once the intended repo exists and you have reviewed the files.
 3. Import the repository in Vercel. Framework preset: Other. Root: repository root. Build command: `node scripts/build.mjs`. Output directory: `dist`. Install: no dependencies (skip install if desired). No environment variables. `vercel.json` enables Git deployments from main only and includes restrictive security headers.
 4. Verify all six live routes, embed modes, mobile layouts and CTA links. Do not publish the local URL in a newsletter.
 
@@ -56,4 +56,8 @@ Educational purposes only. No approval scoring, eligibility guarantee, lender pr
 
 ## QA
 
-`npm.cmd run check` runs 11 engine tests and checks the six page routes and shared files. `npm.cmd run build` stages the deployable site. Manual preview is required on the actual Windows browser, Wix and deployed Vercel host. No Windows PowerShell runtime or deploy credentials are needed by the generated app. This release does not create GitHub repositories, deploy, create Wix groups, or submit Tally forms.
+`npm.cmd run check` runs engine and distribution tests and checks the six page routes and shared files. `npm.cmd run build` stages the deployable site. Manual preview is required on the actual Windows browser, Wix and deployed Vercel host. No Windows PowerShell runtime or deploy credentials are needed by the generated app. This release does not create GitHub repositories, deploy, create Wix groups, or submit Tally forms.
+
+## v1.1 distribution update
+
+Use /embeds/ for channel-specific links and fixed-height iframe markup. Canonical URLs, Open Graph metadata and sitemap use https://ai-funding-prep-lab.vercel.app. Original calculations and artwork are unchanged. Campaign handling is browser-side and limited to allowlisted labels; verify Tally field capture separately. If local port 8080 is occupied, set PORT to 4175 before starting.

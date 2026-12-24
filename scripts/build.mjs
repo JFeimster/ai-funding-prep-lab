@@ -2,6 +2,6 @@
 import {mkdir,rm,cp,copyFile} from 'node:fs/promises';
 const root=new URL('../',import.meta.url),out=new URL('dist/',root);
 await rm(out,{recursive:true,force:true});await mkdir(out,{recursive:true});
-for(const file of ['index.html','404.html'])await copyFile(new URL(file,root),new URL(file,out));
-for(const dir of ['assets','cash-gap','document-checklist','workflow-builder','tool-roi','data-safety','financing-explorer'])await cp(new URL(dir+'/',root),new URL(dir+'/',out),{recursive:true});
-console.log('Static deployment ready in dist/ (7 pages, 404, assets).');
+for(const file of ['index.html','404.html','robots.txt','sitemap.xml'])await copyFile(new URL(file,root),new URL(file,out));
+for(const dir of ['assets','cash-gap','document-checklist','workflow-builder','tool-roi','data-safety','financing-explorer','embeds'])await cp(new URL(dir+'/',root),new URL(dir+'/',out),{recursive:true});
+console.log('Static deployment ready in dist/ (8 pages, 404, assets).');

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ai-funding-prep-lab.vercel.app/sitemap.xml

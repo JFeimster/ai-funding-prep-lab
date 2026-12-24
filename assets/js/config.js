@@ -8,5 +8,6 @@ export const config = Object.freeze({
   financeApps: 'https://www.distilledfunding.com/post/best-chatgpt-apps-for-finance',
   // Only campaign labels are passed to the existing form. No financial inputs.
   campaignKeys: ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],
-  version: '1.0.0'
+  origin: 'https://ai-funding-prep-lab.vercel.app',
+  version: '1.1.0'
 });
