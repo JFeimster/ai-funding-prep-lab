@@ -74,29 +74,29 @@ Preserve locally completed checkmarks when merging. No new tracker or external u
 
 
 ## StackLab and Funding Agency Blueprint cross-promotion (CP01–CP20)
-Guide: [Cross-Promotion-Integration.md](Cross-Promotion-Integration.md). Planning complete; implementation requires separate authorization. Keep existing LI/NL and PM07 tasks as parents or related tasks; avoid duplicate posts and resource cards.
-- [ ] Verify live deployment parity and inspect target registry source before editing (public page retrieval failed during planning).
-- [ ] CP01 (P0) — stacklab /resources/ — AI architecture meets business funding; follow guide section CP01.
-- [ ] CP02 (P0) — stacklab /workflows/ — Build a funding-specific workflow; follow guide section CP02.
-- [ ] CP03 (P0) — stacklab /workflows/ — Prepare the document handoff; follow guide section CP03.
-- [ ] CP04 (P1) — stacklab /roi/ — Evaluate one subscription before expanding your stack; follow guide section CP04.
-- [ ] CP05 (P0) — stacklab /permissions/ — Before sharing financial data; follow guide section CP05.
-- [ ] CP06 (P0) — fab /tools/ — Model a client’s cash gap; follow guide section CP06.
-- [ ] CP07 (P0) — fab /tools/ — Start with the financing structure; follow guide section CP07.
-- [ ] CP08 (P0) — fab /resources/ — Give clients a document preparation checklist; follow guide section CP08.
-- [ ] CP09 (P0) — fab /ai-lab/ — Turn prompts into a funding workflow; follow guide section CP09.
-- [ ] CP10 (P1) — fab /ai-lab/ — Make the software earn its keep; follow guide section CP10.
-- [ ] CP11 (P0) — fab /ai-lab/ — Check financial-data safeguards; follow guide section CP11.
-- [ ] CP12 (P0) — fab /editions/ai-prospecting-for-funding-brokers/ — From prospect to prepared applicant; follow guide section CP12.
-- [ ] CP13 (P1) — fab /editions/your-funding-agency-just-got-two-ai-employees/ — Give AI a defined job; follow guide section CP13.
-- [ ] CP14 (P2) — fab /editions/stop-selling-funding-start-being-the-local-plug/ — Be useful before you sell funding; follow guide section CP14.
-- [ ] CP15 (P1) — fab /resources/ — Client-ready funding preparation assets; follow guide section CP15.
-- [ ] CP16 (P1) — Prep Lab /workflow-builder/ — Explore general workflow architecture; follow guide section CP16.
-- [ ] CP17 (P1) — Prep Lab /tool-roi/ — Model your full AI stack economics; follow guide section CP17.
-- [ ] CP18 (P1) — Prep Lab /data-safety/ — Design a permission-aware workflow; follow guide section CP18.
-- [ ] CP19 (P1) — Prep Lab /document-checklist/ — Explore broker preparation resources; follow guide section CP19.
-- [ ] CP20 (P1) — Prep Lab /financing-explorer/ — Explore broker product-routing resources; follow guide section CP20.
+Guide: [Cross-Promotion-Integration.md](Cross-Promotion-Integration.md). CP01–CP20 implemented and production-verified on December 24, 2026. The site placements are separate from the existing LI/NL and PM07 distribution tasks.
+- [x] Verify production deployment alignment and canonical registry sources.
+- [x] CP01 (P0) — stacklab /resources/ — AI architecture meets business funding; follow guide section CP01.
+- [x] CP02 (P0) — stacklab /workflows/ — Build a funding-specific workflow; follow guide section CP02.
+- [x] CP03 (P0) — stacklab /workflows/ — Prepare the document handoff; follow guide section CP03.
+- [x] CP04 (P1) — stacklab /roi/ — Evaluate one subscription before expanding your stack; follow guide section CP04.
+- [x] CP05 (P0) — stacklab /permissions/ — Before sharing financial data; follow guide section CP05.
+- [x] CP06 (P0) — fab /tools/ — Model a client’s cash gap; follow guide section CP06.
+- [x] CP07 (P0) — fab /tools/ — Start with the financing structure; follow guide section CP07.
+- [x] CP08 (P0) — fab /resources/ — Give clients a document preparation checklist; follow guide section CP08.
+- [x] CP09 (P0) — fab /ai-lab/ — Turn prompts into a funding workflow; follow guide section CP09.
+- [x] CP10 (P1) — fab /ai-lab/ — Make the software earn its keep; follow guide section CP10.
+- [x] CP11 (P0) — fab /ai-lab/ — Check financial-data safeguards; follow guide section CP11.
+- [x] CP12 (P0) — fab /editions/ai-prospecting-for-funding-brokers/ — From prospect to prepared applicant; follow guide section CP12.
+- [x] CP13 (P1) — fab /editions/your-funding-agency-just-got-two-ai-employees/ — Give AI a defined job; follow guide section CP13.
+- [x] CP14 (P2) — fab /editions/stop-selling-funding-start-being-the-local-plug/ — Be useful before you sell funding; follow guide section CP14.
+- [x] CP15 (P1) — fab /resources/ — Client-ready funding preparation assets; follow guide section CP15.
+- [x] CP16 (P1) — Prep Lab /workflow-builder/ — Explore general workflow architecture; follow guide section CP16.
+- [x] CP17 (P1) — Prep Lab /tool-roi/ — Model your full AI stack economics; follow guide section CP17.
+- [x] CP18 (P1) — Prep Lab /data-safety/ — Design a permission-aware workflow; follow guide section CP18.
+- [x] CP19 (P1) — Prep Lab /document-checklist/ — Explore broker preparation resources; follow guide section CP19.
+- [x] CP20 (P1) — Prep Lab /financing-explorer/ — Explore broker product-routing resources; follow guide section CP20.
 - [ ] Coordinate edition companion promotions with NL01/NL02; do not duplicate previous distribution tasks.
-- [ ] Verify existing build/tests, deployed links, mobile layout and funding CTA after separately approved changes.
+- [x] Verify repository checks, all 26 deployed links, desktop and mobile rendering, and funding CTA attribution continuity.
 - [ ] Verify downstream Tally attribution separately; use existing reporting, no test submission or new tracker.
-Preserve any local checkmarks newer than this downloaded checklist. No external changes made.
+Verified on the StackLab checkpoint, the Blueprint cross-promotion release, and the Prep Lab companion-link release. No funding application was submitted.
