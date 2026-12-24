@@ -8,13 +8,14 @@
 
 No runtime packages, keys, database, sign-up, AI API or external service required to run the tools. Node.js 20+ (22+ recommended) is only needed for the included local preview, tests and static packaging. Do not open the HTML with file://; ES modules and absolute asset routes require HTTP.
 
-```powershell
-Set-Location -LiteralPath 'C:\Users\jason\OneDrive\Desktop\Moonshine Capital\Engineering as Marketing Tools\ai-funding-prep-lab'
-npm.cmd run check
-npm.cmd start
+```sh
+git clone https://github.com/JFeimster/ai-funding-prep-lab.git
+cd ai-funding-prep-lab
+npm run check
+npm start
 ```
 
-Open http://127.0.0.1:8080/. Ctrl+C stops the preview. `npm.cmd run build` copies only public assets to `dist/`; no package install is needed.
+Open [the local preview](http://127.0.0.1:8080/). Press Ctrl+C to stop it. `npm run build` copies public assets to `dist/`. On Windows PowerShell, use `npm.cmd` if the shell blocks `npm.ps1`.
 
 ## Tools
 
@@ -43,12 +44,10 @@ Example (replace `YOUR-VERCEL-HOST` with the actual deployed hostname):
 <iframe src="https://YOUR-VERCEL-HOST/cash-gap/?embed=1&amp;utm_source=wix&amp;utm_medium=blog" title="Cash Gap &amp; Scenario Planner" width="100%" height="1100" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto"></iframe>
 ```
 
-## GitHub and Vercel
+## Deploy on Vercel
 
-1. Create an empty GitHub repository named `ai-funding-prep-lab` (do not initialize with README or license if pushing the local project).
-2. From this project folder, run `git init -b main`, `git add .`, `git commit -m "Launch AI Funding Prep Lab v1.1.0"`, `git remote add origin https://github.com/JFeimster/ai-funding-prep-lab.git`, and `git push -u origin main` only once the intended repo exists and you have reviewed the files.
-3. Import the repository in Vercel. Framework preset: Other. Root: repository root. Build command: `node scripts/build.mjs`. Output directory: `dist`. Install: no dependencies (skip install if desired). No environment variables. `vercel.json` enables Git deployments from main only and includes restrictive security headers.
-4. Verify all six live routes, embed modes, mobile layouts and CTA links. Do not publish the local URL in a newsletter.
+1. Import [the published GitHub repository](https://github.com/JFeimster/ai-funding-prep-lab) or your fork into Vercel. Use the repository root and the Other framework preset. `vercel.json` runs `npm run check && npm run build`, publishes `dist/`, and enables Git deployments from `main` only. The build requires no dependencies or environment variables.
+2. Verify all six live routes, embed modes, mobile layouts and CTA links. Use the deployed URL in newsletters.
 
 ## Design and boundaries
 
