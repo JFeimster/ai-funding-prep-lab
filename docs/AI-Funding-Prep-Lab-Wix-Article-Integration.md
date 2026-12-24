@@ -1,5 +1,8 @@
 # AI Funding Prep Lab — Wix Article Integration
 
+
+**Placement verification:** Wix Blog supports an external-site URL and an HTML-code option. Prefer the direct embed-mode URL for the external-site option; use the iframe snippet only in the HTML option. Adjust the outer element height in desktop and mobile previews, and keep the standalone fallback. The `filesusr.com` wrapper allowance is provisional: the actual published Blog and Groups ancestor chains, sandbox behavior, clipboard and downloads still require verification. Do not treat the snippets below as verified live placements.
+
 **Prepared:** December 24, 2026 | **Release:** v1.3 | **Scope:** 12 existing published Wix posts, 13 placements, six tools.
 
 ## Implementation rules

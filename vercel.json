@@ -15,7 +15,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'self' https://distilledfunding.com https://*.distilledfunding.com https://*.wixsite.com https://*.wix.com"
+          "value": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'self' https://distilledfunding.com https://*.distilledfunding.com https://*.wixsite.com https://*.wix.com https://*.filesusr.com"
         },
         {
           "key": "X-Content-Type-Options",

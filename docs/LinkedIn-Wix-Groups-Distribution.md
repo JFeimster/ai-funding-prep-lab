@@ -201,7 +201,7 @@ Use existing artwork only. The v1.3 registry provides ten masters plus five deri
 
 **Format:** Social PNG for LinkedIn; landscape master or social PNG for Wix groups; thumbnail WebP for compact cards. Verify upload compatibility; use existing PNG derivative if WebP is rejected. Artwork is conceptual, not a screenshot. Suggested alt text: “AI Funding Prep Lab — [tool or kit name] promotional illustration.”
 
-**Campaign Studio:** select matching resource, audience (business owner, broker or partner), channel (LinkedIn or Wix group), nonpersonal campaign label `funding-preparation`, and matching content label from the URLs above. Preview and copy the tracked URL or download a selective ZIP. Compare generated parameters with this guide; use the explicit links here if the Studio generates different defaults. Do not add a fabricated partner ID. For actual assigned partner IDs use the existing format-checked public ID and verify attribution separately. No financial data in campaign labels. LinkedIn and Wix group posts should use linked images/text rather than iframes; no CSP changes. Existing tool funding CTA points to Tally; downstream capture remains unverified.
+**Campaign Studio:** select matching resource, audience (business owner, broker or partner), channel (LinkedIn or Wix group), nonpersonal campaign label `funding-preparation`, and matching content label from the URLs above. Preview and copy the tracked URL or download a selective ZIP. Compare generated parameters with this guide; use the explicit links here if the Studio generates different defaults. Do not add a fabricated partner ID. For actual assigned partner IDs use the existing format-checked public ID and verify attribution separately. No financial data in campaign labels. LinkedIn posts should use linked images/text; Wix group embedding depends on the placement and must be tested. Existing tool funding CTA points to Tally; downstream capture remains unverified.
 
 ## 8. Posting order and execution
 
@@ -224,3 +224,8 @@ Suggested sequencing, not fixed dates: because this is prepared December 24, sta
 - Existing artwork filenames confirmed in the local conversation files and previously retrieved registry; live asset download and LinkedIn rendering were not retested. Published article hero identity was not independently confirmed in this batch.
 - Existing newsletter publication/issue URLs, LinkedIn account roles, downstream campaign capture and private group audience overlap were not independently verified. Newsletter drafts are conditional companion placements.
 - No posting, messages, external edits, image generation, credits or software development performed.
+
+
+## Embed placement update
+
+Where Wix Groups offers a direct site embed, use the Embed Library direct embed-mode URL; use a standalone link where embedding is unavailable. HTML snippets add a wrapper and require separate verification in the actual group. The provisional filesusr.com ancestor allowance does not establish live Wix compatibility. Preview desktop and mobile, and verify sandbox-dependent clipboard and exports. LinkedIn and email use standalone links.
