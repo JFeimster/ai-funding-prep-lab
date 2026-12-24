@@ -4,6 +4,8 @@ export function campaign(params){const out=new URLSearchParams();for(const k of 
 export function fundingURL(params,tool){const u=new URL(config.fundingForm);for(const [k,v] of campaign(params))u.searchParams.set(k,v);for(const [k,v] of Object.entries({utm_source:'ai-funding-prep-lab',utm_medium:params.get('embed')==='1'?'embed':'tool',utm_campaign:'funding-preparation',utm_content:tool}))if(!u.searchParams.has(k))u.searchParams.set(k,v);return u.href;}
 export function shareURL(slug,channel='blog',embed=false,params=new URLSearchParams()){ const u=new URL('/'+slug+'/',config.origin);const [source,medium]=channels[channel]||channels.blog;if(embed)u.searchParams.set('embed','1');u.searchParams.set('utm_source',source);u.searchParams.set('utm_medium',medium);u.searchParams.set('utm_campaign','funding-preparation');u.searchParams.set('utm_content',slug);for(const [k,v] of campaign(params))u.searchParams.set(k,v);return u.href;}
 const attr=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
-export function maxEmbedHeight(channel){return channel==='blog'||channel==='group'?1200:3000;}
+export const isWixEmbedChannel=channel=>channel==='blog'||channel==='group';
+export function maxEmbedHeight(channel){return isWixEmbedChannel(channel)?1200:3000;}
+export function maxEmbedWidth(channel){return isWixEmbedChannel(channel)?'940px':'100%';}
 export function embedHeight(height=1100,channel){return Math.max(400,Math.min(maxEmbedHeight(channel),Math.round(Number(height)||1100)));}
-export function iframeHTML(url,title,height=1100,channel){const h=embedHeight(height,channel);return '<iframe src="'+attr(url)+'" title="'+attr(title)+'" width="100%" height="'+h+'" loading="lazy" style="border:0;max-width:100%"></iframe>';}
+export function iframeHTML(url,title,height=1100,channel){const h=embedHeight(height,channel),style=isWixEmbedChannel(channel)?'display:block;border:0;max-width:'+maxEmbedWidth(channel)+';margin:0 auto':'border:0;max-width:100%';return '<iframe src="'+attr(url)+'" title="'+attr(title)+'" width="100%" height="'+h+'" loading="lazy" style="'+style+'"></iframe>';}

@@ -253,7 +253,7 @@ Use the Studio to personalize the destination and regenerate HTML. For email bui
 <p><a href="https://ai-funding-prep-lab.vercel.app/document-checklist/?utm_source=partner&amp;utm_medium=referral&amp;utm_campaign=partner-kit-launch&amp;utm_content=document-checklist">Open the free checklist</a></p>
 ```
 
-This is a resource card, not the full calculator. For full interactive embeds use the existing Embed Library or Wix integration guide. Existing frame-ancestor policy permits the Lab itself, Distilled Funding and supported Wix domains; arbitrary partner domains must use linked images or plain links. Test actual Wix ancestor chain and mobile height. Do not weaken CSP. Use external links in email and groups rather than iframes.
+This is a resource card, not the full calculator. For full interactive embeds use the existing Embed Library or Wix integration guide. For Wix Blog and Groups, both generators use project defaults of responsive width (100%) capped at 940 px and centered, and height up to 1200 px; these are not universal platform limits. The generic partner example above retains responsive width without the Wix-specific cap. Existing frame-ancestor policy permits the Lab itself, Distilled Funding and supported Wix domains; arbitrary partner domains must use linked images or plain links. Test actual Wix ancestor chain and mobile height. Do not weaken CSP. Use external links in email and groups rather than iframes.
 
 ## 8. Manual execution sequence and measurement
 

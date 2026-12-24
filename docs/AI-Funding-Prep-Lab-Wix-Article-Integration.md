@@ -1,7 +1,7 @@
 # AI Funding Prep Lab — Wix Article Integration
 
 
-**Placement verification:** Wix Blog supports an external-site URL and an HTML-code option. Prefer the direct embed-mode URL for the external-site option; use the iframe snippet only in the HTML option. Adjust the outer element height in desktop and mobile previews, and keep the standalone fallback. Desktop HTML iframe rendering in [WG01](https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392) was visually confirmed on December 24, 2026 after production commit `efa60cff3bbb9872eaf44645d1407f33822b123e`; the site owner confirmed a current Wix height limit of 1200 px. The actual wrapper origin, Wix Blog placements, mobile behavior, clipboard/downloads and exact embedded UTMs remain unverified. The `filesusr.com` wrapper allowance remains provisional. The article snippets below are not verified live placements; use 1200 px or less in Wix.
+**Placement verification:** Wix Blog supports an external-site URL and an HTML-code option. Prefer the direct embed-mode URL for the external-site option; use the iframe snippet only in the HTML option. Adjust the outer element height in desktop and mobile previews, and keep the standalone fallback. Desktop HTML iframe rendering in [WG01](https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392) was visually confirmed on December 24, 2026 after production commit `efa60cff3bbb9872eaf44645d1407f33822b123e`; the site owner confirmed a current Wix height limit of 1200 px. The actual wrapper origin, Wix Blog placements, mobile behavior, clipboard/downloads and exact embedded UTMs remain unverified. The `filesusr.com` wrapper allowance remains provisional. The article snippets below are not verified live placements. Use project defaults of responsive width (100%) capped at 940 px and centered, and height at most 1200 px; these are not universal Wix platform limits.
 
 **Prepared:** December 24, 2026 | **Release:** v1.3 | **Scope:** 12 existing published Wix posts, 13 placements, six tools.
 
@@ -12,7 +12,7 @@
 - Insert each block **after the full named section (including its subsections)** and immediately before the next named heading. Insert the proposed heading, intro, HTML embed, then caption and fallback link as native blog text. Where the anchor is an H3 subsection, use a matching H3; otherwise use H2 or match the existing hierarchy. Do not duplicate the original heading.
 - Each article gets one interactive embed by default; the Data Room is the one intentional exception. Its second embed is optional if page length or performance is problematic: use the provided standalone link instead. If the original article now has a Lab embed, skip duplication.
 - Use the editor's HTML/embed element if available. Paste the iframe code, not the fenced Markdown markers. If the editor only accepts a website URL, paste the iframe `src` value with `&` rather than HTML `&amp;`. Keep the fallback link outside the iframe. Wix editor controls vary; preview before publishing.
-- Start with full content-column width (100%; existing Wix posts use roughly 940 px on desktop) and the suggested height (at most 1200 px); adjust within the current Wix limit for actual rendered content. On mobile, fit the viewport without horizontal scrolling, ensure inputs and report exports are usable, and allow vertical scrolling. Avoid nested scrolling where possible. If a widget is blocked, clipped or unusable, use the standalone link or existing graphic linked to that URL instead. Do not change site-wide CSP or security settings. The existing Lab frame policy permits Wix and Distilled Funding ancestor domains; actual Wix ancestor-chain behavior must be tested.
+- Start with responsive content-column width (100%, maximum 940 px, centered) and the suggested height (at most 1200 px). These are project defaults, not universal platform limits. Fit narrower columns and adjust height for actual rendered content. On mobile, fit the viewport without horizontal scrolling, ensure inputs and report exports are usable, and allow vertical scrolling. Avoid nested scrolling where possible. If a widget is blocked, clipped or unusable, use the standalone link or existing graphic linked to that URL instead. Do not change site-wide CSP or security settings. The existing Lab frame policy permits Wix and Distilled Funding ancestor domains; actual Wix ancestor-chain behavior must be tested.
 - Each tracked URL uses `utm_source=wix`, `utm_medium=blog`, `utm_campaign=funding-preparation`, `utm_content=<tool-slug>` and `utm_term=<article-slug>`. Embed URLs additionally use `embed=1`. This preserves tool identification and article attribution within the existing allowlist (all values under 100 characters). Verify Tally captures these labels; do not submit test applications without authorization. The Lab's existing funding destination is https://tally.so/r/mDEJB5; do not replace the article's current form with it. Financial inputs stay in the browser; never put amounts, document statuses, names or emails in UTMs.
 - Existing promotional graphics are conceptual marketing artwork, not screenshots; use one only if replacing the embed with a linked graphic or if the article genuinely benefits from it. Do not add an image above every iframe. No new art is required.
 - Production v1.3 was verified READY at commit `0582158` earlier in this conversation. Tool routes and approved graphic paths are from the existing release; fresh HTTP retrieval and actual Wix iframe rendering were not independently verified here. Test each fallback and embed before publishing. Suggested heights are starting points, not measured rendering dimensions.
@@ -53,7 +53,7 @@ Put the funding-gap exercise above to work. Enter your opening cash balance, exp
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/cash-gap/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=cash-gap&amp;utm_term=ai-tools-for-business-funding" title="Cash Gap &amp; Scenario Planner" width="100%" height="1200" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/cash-gap/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=cash-gap&amp;utm_term=ai-tools-for-business-funding" title="Cash Gap &amp; Scenario Planner" width="100%" height="1200" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** Monthly cash-flow scenarios, not a recommended loan amount.
@@ -86,7 +86,7 @@ Turn the slow week, broken truck or bad weather examples into a monthly cash-flo
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/cash-gap/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=cash-gap&amp;utm_term=ai-cash-flow-stress-test-for-local-businesses" title="Cash Gap &amp; Scenario Planner" width="100%" height="1200" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/cash-gap/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=cash-gap&amp;utm_term=ai-cash-flow-stress-test-for-local-businesses" title="Cash Gap &amp; Scenario Planner" width="100%" height="1200" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** Compare baseline and downside month-end cash balances; intramonth shortages are not modeled.
@@ -117,7 +117,7 @@ Use the checklist below to organize documents around your business stage and fin
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/document-checklist/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=document-checklist&amp;utm_term=ai-funding-data-room" title="Lender-Ready Document Checklist" width="100%" height="1200" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/document-checklist/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=document-checklist&amp;utm_term=ai-funding-data-room" title="Lender-Ready Document Checklist" width="100%" height="1200" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** Self-reported preparation checklist; actual lender requirements vary.
@@ -148,7 +148,7 @@ Instead of collecting prompts you never use, select a recurring funding-preparat
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/workflow-builder/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=workflow-builder&amp;utm_term=ai-prompts-for-business-funding" title="AI Funding Workflow Builder" width="100%" height="1200" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/workflow-builder/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=workflow-builder&amp;utm_term=ai-prompts-for-business-funding" title="AI Funding Workflow Builder" width="100%" height="1200" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** A workflow and prompt builder, not an autonomous AI agent or lender.
@@ -179,7 +179,7 @@ Before adding another subscription, estimate what it is worth to your business. 
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/tool-roi/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=tool-roi&amp;utm_term=best-chatgpt-apps-for-finance" title="AI Tool Subscription ROI Calculator" width="100%" height="1150" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/tool-roi/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=tool-roi&amp;utm_term=best-chatgpt-apps-for-finance" title="AI Tool Subscription ROI Calculator" width="100%" height="1150" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** Modeled time value and subscription economics; savings and returns are not guaranteed.
@@ -210,7 +210,7 @@ Before sharing bank statements, tax records or other sensitive documents, review
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/data-safety/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=data-safety&amp;utm_term=ai-funding-data-room" title="AI Financial Data Safety Checker" width="100%" height="1200" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/data-safety/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=data-safety&amp;utm_term=ai-funding-data-room" title="AI Financial Data Safety Checker" width="100%" height="1200" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** Self-assessment only; not a security, privacy or compliance certification.
@@ -243,7 +243,7 @@ Pick a funding task and use the builder to outline a workflow, identify supporti
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/workflow-builder/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=workflow-builder&amp;utm_term=ai-skills-for-business-funding" title="AI Funding Workflow Builder" width="100%" height="1200" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/workflow-builder/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=workflow-builder&amp;utm_term=ai-skills-for-business-funding" title="AI Funding Workflow Builder" width="100%" height="1200" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** Reusable workflow and prompt starter for a documented process.
@@ -274,7 +274,7 @@ A late customer payment or an unexpected repair can disrupt the whole job pipeli
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/cash-gap/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=cash-gap&amp;utm_term=ai-for-contractors" title="Cash Gap &amp; Scenario Planner" width="100%" height="1200" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/cash-gap/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=cash-gap&amp;utm_term=ai-for-contractors" title="Cash Gap &amp; Scenario Planner" width="100%" height="1200" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** Monthly cash reserve planning for contractors, not a weekly cash forecast.
@@ -305,7 +305,7 @@ Start with the business problem rather than the product you want to sell. Select
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/financing-explorer/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=financing-explorer&amp;utm_term=funding-product-matrix" title="Financing Structure Explorer" width="100%" height="1100" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/financing-explorer/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=financing-explorer&amp;utm_term=funding-product-matrix" title="Financing Structure Explorer" width="100%" height="1100" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** Educational product-category exploration; not lender matching, underwriting or approval.
@@ -336,7 +336,7 @@ Select the purpose of your funding request, such as inventory, working capital o
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/financing-explorer/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=financing-explorer&amp;utm_term=wix-seller-financing-alternatives" title="Financing Structure Explorer" width="100%" height="1100" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/financing-explorer/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=financing-explorer&amp;utm_term=wix-seller-financing-alternatives" title="Financing Structure Explorer" width="100%" height="1100" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** Financing categories to research, not individualized offers or eligibility decisions.
@@ -367,7 +367,7 @@ Use the financing explorer to connect your intended use of capital with financin
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/financing-explorer/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=financing-explorer&amp;utm_term=the-business-funding-blueprint" title="Financing Structure Explorer" width="100%" height="1100" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/financing-explorer/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=financing-explorer&amp;utm_term=the-business-funding-blueprint" title="Financing Structure Explorer" width="100%" height="1100" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** Educational financing structure explorer; no lender quotes or approval decisions.
@@ -398,7 +398,7 @@ A readiness score is a starting point. Use this interactive checklist to identif
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/document-checklist/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=document-checklist&amp;utm_term=ai-funding-readiness-scorecard" title="Lender-Ready Document Checklist" width="100%" height="1200" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/document-checklist/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=document-checklist&amp;utm_term=ai-funding-readiness-scorecard" title="Lender-Ready Document Checklist" width="100%" height="1200" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** Document preparation only; not a second funding-readiness score.
@@ -429,7 +429,7 @@ Translate the virtual loan officer framework into a repeatable preparation task.
 **HTML embed — paste into the HTML/embed element:**
 
 ```html
-<iframe src="https://ai-funding-prep-lab.vercel.app/workflow-builder/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=workflow-builder&amp;utm_term=chatgpt-as-your-virtual-loan-officer" title="AI Funding Workflow Builder" width="100%" height="1200" loading="lazy" style="border:0;max-width:100%;" ></iframe>
+<iframe src="https://ai-funding-prep-lab.vercel.app/workflow-builder/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=workflow-builder&amp;utm_term=chatgpt-as-your-virtual-loan-officer" title="AI Funding Workflow Builder" width="100%" height="1200" loading="lazy" style="display:block;border:0;max-width:940px;margin:0 auto;" ></iframe>
 ```
 
 **Caption (native blog text below embed):** Guided preparation workflow; not an actual loan officer or automated approval system.

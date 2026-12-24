@@ -1,5 +1,5 @@
 import {config} from './config.js';
-import {channels,iframeHTML,campaign} from './distribution.js';
+import {channels,iframeHTML,campaign,maxEmbedHeight} from './distribution.js';
 
 export const audiences=Object.freeze({owner:'Business owners',broker:'Funding brokers',consultant:'Consultants & advisors',publisher:'Publishers & educators'});
 export const formats=Object.freeze({master:'Landscape master WebP',og:'Open Graph PNG (1200 x 630)',square:'Square WebP (1080 x 1080)',portrait:'Portrait WebP (1080 x 1350)',thumb:'Thumbnail WebP (640 x 360)',social:'Landscape social PNG'});
@@ -28,7 +28,7 @@ export function optionsFor(raw={}){
   if(partnerId&&!validPartnerId(partnerId))throw Error('Use an existing PCC public ID in the MS-P-YYYYMMDD-XXXXXXXX format, or leave blank.');
   const format=value(raw,'format',recommendedFormat(channel));if(!Object.hasOwn(formats,format))throw Error('Select a supported graphic format.');
   const layout=value(raw,'layout','image');if(!['image','compact'].includes(layout))throw Error('Select a supported widget layout.');
-  const height=Number(value(raw,'height',650));if(!Number.isInteger(height)||height<400||height>3000)throw Error('Widget height must be 400-3000 pixels.');
+  const requestedHeight=Number(value(raw,'height',650));if(!Number.isInteger(requestedHeight)||requestedHeight<400||requestedHeight>3000)throw Error('Widget height must be 400-3000 pixels.');const height=Math.min(requestedHeight,maxEmbedHeight(channel));
   const action=value(raw,'action','explore');if(!['explore','prepare','learn'].includes(action))throw Error('Select a supported CTA.');
   return {channel,audience,campaign:label,partnerLabel,partnerId,format,layout,height,action};
 }
@@ -78,7 +78,7 @@ export function campaignMaterial(t,raw={}){
     website:`${title}\n${why}\n${verb}: ${link}\n${foot}`
   };
   const card=`<a href="${escapeHTML(link)}" target="_blank" rel="noopener"><img src="${escapeHTML(img)}" alt="${escapeHTML(title)} conceptual illustration" width="1200" style="max-width:100%;height:auto"></a>\n<p>${escapeHTML(why)} <a href="${escapeHTML(link)}">${escapeHTML(verb)}</a></p>\n<p>Conceptual artwork, not a product screenshot. ${escapeHTML(foot)}</p>`;
-  const widget=t.embed?iframeHTML(trackedURL(t,o,true),title+' resource',o.height)+`\n<a href="${escapeHTML(link)}">${escapeHTML(verb)}</a>`:card;
+  const widget=t.embed?iframeHTML(trackedURL(t,o,true),title+' resource',o.height,o.channel)+`\n<a href="${escapeHTML(link)}">${escapeHTML(verb)}</a>`:card;
   return {link,copy:copies[o.channel],card,widget,subject,asset,placement:placement[o.channel],options:o};
 }
 export function carryCampaign(destination,params){const url=new URL(destination,config.origin);if(url.origin!==config.origin)throw Error('Only same-origin links may carry campaign parameters.');for(const [k,v] of campaign(params))if(!url.searchParams.has(k))url.searchParams.set(k,v);return url.href;}
