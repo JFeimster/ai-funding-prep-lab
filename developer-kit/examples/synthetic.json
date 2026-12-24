@@ -1,0 +1,326 @@
+{
+  "notice": "Synthetic figures, not actual business data.",
+  "package": {
+    "schemaVersion": 1,
+    "provenance": "synthetic",
+    "steps": {
+      "cash-gap": {
+        "opening": 30000,
+        "reserve": 20000,
+        "months": [
+          {
+            "inflow": 65000,
+            "outflow": 80000
+          },
+          {
+            "inflow": 70000,
+            "outflow": 88000
+          },
+          {
+            "inflow": 105000,
+            "outflow": 75000
+          }
+        ],
+        "receipts": -10,
+        "costs": 5
+      },
+      "document-checklist": {
+        "purpose": "working",
+        "age": "operating",
+        "states": {
+          "objective": "ready",
+          "bank": "review",
+          "pl": "missing"
+        }
+      },
+      "workflow-builder": {
+        "workflow": "forecast",
+        "mode": "existing"
+      },
+      "tool-roi": {
+        "cost": 49,
+        "hours": 5,
+        "rate": 35,
+        "setup": 150,
+        "months": 12
+      },
+      "data-safety": {
+        "states": {
+          "authorization": "yes",
+          "policy": "unknown",
+          "minimize": "yes"
+        }
+      },
+      "financing-explorer": {
+        "purpose": "working",
+        "timing": "planned"
+      }
+    }
+  },
+  "tools": {
+    "cash-gap": {
+      "input": {
+        "opening": 30000,
+        "reserve": 20000,
+        "months": [
+          {
+            "inflow": 65000,
+            "outflow": 80000
+          },
+          {
+            "inflow": 70000,
+            "outflow": 88000
+          },
+          {
+            "inflow": 105000,
+            "outflow": 75000
+          }
+        ],
+        "receipts": -10,
+        "costs": 5
+      },
+      "output": {
+        "baseline": {
+          "rows": [
+            {
+              "month": 1,
+              "opening": 30000,
+              "inflow": 65000,
+              "outflow": 80000,
+              "balance": 15000
+            },
+            {
+              "month": 2,
+              "opening": 15000,
+              "inflow": 70000,
+              "outflow": 88000,
+              "balance": -3000
+            },
+            {
+              "month": 3,
+              "opening": -3000,
+              "inflow": 105000,
+              "outflow": 75000,
+              "balance": 27000
+            }
+          ],
+          "lowest": -3000,
+          "month": 2,
+          "gap": 23000,
+          "reserve": 20000,
+          "ending": 27000,
+          "openingGap": 0
+        },
+        "scenario": {
+          "rows": [
+            {
+              "month": 1,
+              "opening": 30000,
+              "inflow": 58500,
+              "outflow": 84000,
+              "balance": 4500
+            },
+            {
+              "month": 2,
+              "opening": 4500,
+              "inflow": 63000,
+              "outflow": 92400,
+              "balance": -24900
+            },
+            {
+              "month": 3,
+              "opening": -24900,
+              "inflow": 94500,
+              "outflow": 78750,
+              "balance": -9150
+            }
+          ],
+          "lowest": -24900,
+          "month": 2,
+          "gap": 44900,
+          "reserve": 20000,
+          "ending": -9150,
+          "openingGap": 0
+        }
+      }
+    },
+    "document-checklist": {
+      "input": {
+        "purpose": "working",
+        "age": "operating",
+        "states": {
+          "objective": "ready",
+          "bank": "review",
+          "pl": "missing"
+        }
+      },
+      "output": [
+        {
+          "id": "objective",
+          "name": "Funding purpose and amount",
+          "detail": "Explain how funds will be used and the desired timing.",
+          "status": "ready"
+        },
+        {
+          "id": "bank",
+          "name": "Recent business bank statements",
+          "detail": "Use original statements; confirm the actual lender’s date range.",
+          "status": "review"
+        },
+        {
+          "id": "pl",
+          "name": "Profit and loss statement",
+          "detail": "Reconcile reporting periods and material figures.",
+          "status": "missing"
+        },
+        {
+          "id": "balance",
+          "name": "Balance sheet",
+          "detail": "Review cash, liabilities and owner equity.",
+          "status": "review"
+        },
+        {
+          "id": "debt",
+          "name": "Current debt schedule",
+          "detail": "Include payment obligations and relevant balances.",
+          "status": "review"
+        },
+        {
+          "id": "tax",
+          "name": "Tax returns / filing records",
+          "detail": "Confirm which business and personal returns the lender requires.",
+          "status": "review"
+        },
+        {
+          "id": "ar",
+          "name": "Accounts receivable and payable",
+          "detail": "Prepare aging reports where relevant.",
+          "status": "review"
+        },
+        {
+          "id": "cash",
+          "name": "Cash flow forecast",
+          "detail": "Document assumptions and repayment timing.",
+          "status": "review"
+        },
+        {
+          "id": "owner",
+          "name": "Entity and ownership documents",
+          "detail": "Prepare documents requested by the lender using an authorized secure channel.",
+          "status": "review"
+        }
+      ]
+    },
+    "workflow-builder": {
+      "input": {
+        "workflow": "forecast",
+        "mode": "existing"
+      },
+      "output": {
+        "name": "Cash flow forecasting",
+        "tools": [
+          "Existing accounting tools",
+          "QuickBooks / Intuit Intelligence if available",
+          "LivePlan or Fathom for structured planning"
+        ],
+        "steps": [
+          "Start with verified opening cash and historical records.",
+          "Record expected collections, costs and minimum reserve.",
+          "Model baseline and downside scenarios.",
+          "Review timing, repayment obligations and assumptions with a qualified reviewer."
+        ],
+        "prompt": "Using the following verified opening cash, expected inflows and outflows, calculate ending cash month by month. Show the lowest balance and gap against the entered reserve. Compare downside assumptions. Do not treat the gap as a recommended loan amount. Inputs: [sanitized summary].",
+        "environment": "Use existing software first"
+      }
+    },
+    "tool-roi": {
+      "input": {
+        "cost": 49,
+        "hours": 5,
+        "rate": 35,
+        "setup": 150,
+        "months": 12
+      },
+      "output": {
+        "benefit": 175,
+        "net": 126,
+        "totalCost": 738,
+        "totalBenefit": 2100,
+        "totalNet": 1362,
+        "breakEvenHours": 1.4,
+        "payback": 1.1904761904761905,
+        "roi": 184.55284552845526
+      }
+    },
+    "data-safety": {
+      "input": {
+        "states": {
+          "authorization": "yes",
+          "policy": "unknown",
+          "minimize": "yes"
+        }
+      },
+      "output": {
+        "results": [
+          {
+            "id": "authorization",
+            "name": "Authorized tool and account",
+            "detail": "Confirm that the account and service are approved for this information.",
+            "status": "confirmed"
+          },
+          {
+            "id": "policy",
+            "name": "Retention and training",
+            "detail": "Review retention, deletion, sharing and model-training settings.",
+            "status": "unknown"
+          },
+          {
+            "id": "minimize",
+            "name": "Data minimization",
+            "detail": "Remove unnecessary account numbers, personal identifiers and unrelated information.",
+            "status": "confirmed"
+          },
+          {
+            "id": "consent",
+            "name": "Borrower authorization",
+            "detail": "Confirm permission and applicable organizational data-handling requirements.",
+            "status": "unknown"
+          },
+          {
+            "id": "access",
+            "name": "Access controls",
+            "detail": "Restrict access to people who need it and use approved secure channels.",
+            "status": "unknown"
+          },
+          {
+            "id": "records",
+            "name": "Source verification",
+            "detail": "Keep originals and reconcile calculations before relying on results.",
+            "status": "unknown"
+          }
+        ],
+        "confirmed": 2,
+        "unresolved": 4
+      }
+    },
+    "financing-explorer": {
+      "input": {
+        "purpose": "working",
+        "timing": "planned"
+      },
+      "output": {
+        "timing": "Planned / flexible",
+        "structures": [
+          {
+            "name": "Business line of credit",
+            "question": "Does draw and repayment timing match collections?"
+          },
+          {
+            "name": "Working capital financing",
+            "question": "What is total cost, payment frequency and effect on cash flow?"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data-safety input",
+  "type": "object",
+  "properties": {
+    "states": {
+      "type": "object",
+      "properties": {
+        "authorization": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "no",
+            "yes"
+          ]
+        },
+        "policy": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "no",
+            "yes"
+          ]
+        },
+        "minimize": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "no",
+            "yes"
+          ]
+        },
+        "consent": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "no",
+            "yes"
+          ]
+        },
+        "access": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "no",
+            "yes"
+          ]
+        },
+        "records": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "no",
+            "yes"
+          ]
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "states"
+  ],
+  "additionalProperties": false
+}

@@ -1,6 +1,6 @@
 {
   "name": "ai-funding-prep-lab",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,6 +9,7 @@
     "check": "node --test tests/*.test.js && node scripts/check.mjs",
     "build": "node scripts/build.mjs",
     "generate:resources": "node scripts/generate-resources.mjs",
-    "generate:workspace": "node scripts/generate-workspace.mjs"
+    "generate:workspace": "node scripts/generate-workspace.mjs",
+    "generate:developer": "node scripts/generate-developer.mjs"
   }
 }

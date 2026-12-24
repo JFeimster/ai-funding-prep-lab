@@ -1,6 +1,6 @@
 <img width="1200" height="825" alt="screenshot-compressed" src="https://github.com/user-attachments/assets/97a99db7-5ac6-4651-996d-27b969f62932" />
 
-# AI Funding Prep Lab — v1.5.0
+# AI Funding Prep Lab — v1.6.0
 
 **Get the numbers straight. Then seek capital.** A static, local-first collection of six interactive tools from Moonshine Capital's [AI Tools for Business Funding](https://www.distilledfunding.com/post/ai-tools-for-business-funding) article. Independently branded, built to embed and link from Wix, newsletters, groups and video descriptions. The home page reuses the approved article workflow illustration.
 
@@ -81,3 +81,8 @@ Browse `/resources/`, `/templates/`, `/prompts/` and `/playbooks/` for 18 prepar
 ## v1.5 Preparation Workspace
 
 Use `/workspace/` and `/reports/` to save six preparation steps in memory and export a validated JSON package, Markdown, TXT or a print-ready report. Switching between these two views preserves the current tab session; leaving or refreshing does not. Download JSON before leaving. No automatic storage, uploads or financial data transfer. See [workspace documentation](docs/preparation-workspace-v1.5.md).
+
+
+## v1.6 Developer Resource Center
+
+Use `/developers/` and `/integrations/` for the local JavaScript SDK, TypeScript declarations, 13 JSON schemas, six operation examples, a machine-readable registry and deterministic developer ZIP. No hosted API or data transfer. Run `npm run generate:developer` after intentional contract changes. See [developer documentation](docs/developer-center-v1.6.md).

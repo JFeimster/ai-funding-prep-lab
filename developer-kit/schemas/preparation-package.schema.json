@@ -1,0 +1,1467 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Preparation package (v1.5 contract, schemaVersion 1)",
+  "description": "Use parsePackage for runtime validation and the UTF-8 64 KiB size limit. Null steps are incomplete.",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "provenance": {
+      "type": "string",
+      "enum": [
+        "user",
+        "synthetic"
+      ]
+    },
+    "steps": {
+      "type": "object",
+      "properties": {
+        "cash-gap": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "opening": {
+                  "type": "number",
+                  "minimum": -1000000000000,
+                  "maximum": 1000000000000
+                },
+                "reserve": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1000000000000
+                },
+                "months": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "inflow": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1000000000000
+                      },
+                      "outflow": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1000000000000
+                      }
+                    },
+                    "required": [
+                      "inflow",
+                      "outflow"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "minItems": 1,
+                  "maxItems": 12
+                },
+                "receipts": {
+                  "type": "number",
+                  "minimum": -100,
+                  "maximum": 100
+                },
+                "costs": {
+                  "type": "number",
+                  "minimum": -100,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "opening",
+                "reserve",
+                "months",
+                "receipts",
+                "costs"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "document-checklist": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "purpose": {
+                  "type": "string",
+                  "enum": [
+                    "working",
+                    "equipment",
+                    "expansion",
+                    "acquisition",
+                    "startup",
+                    "inventory"
+                  ]
+                },
+                "age": {
+                  "type": "string",
+                  "enum": [
+                    "startup",
+                    "operating"
+                  ]
+                },
+                "states": {
+                  "type": "object",
+                  "properties": {
+                    "objective": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    },
+                    "bank": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    },
+                    "pl": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    },
+                    "balance": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    },
+                    "debt": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    },
+                    "tax": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    },
+                    "ar": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    },
+                    "cash": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    },
+                    "quote": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    },
+                    "plan": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    },
+                    "deal": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    },
+                    "inventory": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    },
+                    "owner": {
+                      "type": "string",
+                      "enum": [
+                        "ready",
+                        "missing",
+                        "review"
+                      ]
+                    }
+                  },
+                  "required": [],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "purpose",
+                "age",
+                "states"
+              ],
+              "additionalProperties": false,
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "purpose": {
+                        "const": "working"
+                      },
+                      "age": {
+                        "const": "startup"
+                      }
+                    },
+                    "required": [
+                      "purpose",
+                      "age"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "states": {
+                        "type": "object",
+                        "properties": {
+                          "objective": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "cash": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "plan": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "owner": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "purpose": {
+                        "const": "working"
+                      },
+                      "age": {
+                        "const": "operating"
+                      }
+                    },
+                    "required": [
+                      "purpose",
+                      "age"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "states": {
+                        "type": "object",
+                        "properties": {
+                          "objective": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "bank": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "pl": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "balance": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "debt": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "tax": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "ar": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "cash": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "owner": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "purpose": {
+                        "const": "equipment"
+                      },
+                      "age": {
+                        "const": "startup"
+                      }
+                    },
+                    "required": [
+                      "purpose",
+                      "age"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "states": {
+                        "type": "object",
+                        "properties": {
+                          "objective": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "cash": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "quote": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "plan": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "owner": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "purpose": {
+                        "const": "equipment"
+                      },
+                      "age": {
+                        "const": "operating"
+                      }
+                    },
+                    "required": [
+                      "purpose",
+                      "age"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "states": {
+                        "type": "object",
+                        "properties": {
+                          "objective": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "bank": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "pl": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "balance": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "debt": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "tax": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "ar": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "cash": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "quote": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "owner": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "purpose": {
+                        "const": "expansion"
+                      },
+                      "age": {
+                        "const": "startup"
+                      }
+                    },
+                    "required": [
+                      "purpose",
+                      "age"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "states": {
+                        "type": "object",
+                        "properties": {
+                          "objective": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "cash": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "plan": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "owner": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "purpose": {
+                        "const": "expansion"
+                      },
+                      "age": {
+                        "const": "operating"
+                      }
+                    },
+                    "required": [
+                      "purpose",
+                      "age"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "states": {
+                        "type": "object",
+                        "properties": {
+                          "objective": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "bank": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "pl": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "balance": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "debt": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "tax": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "ar": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "cash": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "plan": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "owner": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "purpose": {
+                        "const": "acquisition"
+                      },
+                      "age": {
+                        "const": "startup"
+                      }
+                    },
+                    "required": [
+                      "purpose",
+                      "age"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "states": {
+                        "type": "object",
+                        "properties": {
+                          "objective": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "cash": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "plan": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "deal": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "owner": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "purpose": {
+                        "const": "acquisition"
+                      },
+                      "age": {
+                        "const": "operating"
+                      }
+                    },
+                    "required": [
+                      "purpose",
+                      "age"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "states": {
+                        "type": "object",
+                        "properties": {
+                          "objective": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "bank": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "pl": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "balance": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "debt": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "tax": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "ar": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "cash": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "plan": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "deal": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "owner": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "purpose": {
+                        "const": "startup"
+                      },
+                      "age": {
+                        "const": "startup"
+                      }
+                    },
+                    "required": [
+                      "purpose",
+                      "age"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "states": {
+                        "type": "object",
+                        "properties": {
+                          "objective": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "cash": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "plan": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "owner": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "purpose": {
+                        "const": "startup"
+                      },
+                      "age": {
+                        "const": "operating"
+                      }
+                    },
+                    "required": [
+                      "purpose",
+                      "age"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "states": {
+                        "type": "object",
+                        "properties": {
+                          "objective": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "bank": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "pl": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "balance": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "debt": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "tax": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "ar": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "cash": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "plan": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "owner": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "purpose": {
+                        "const": "inventory"
+                      },
+                      "age": {
+                        "const": "startup"
+                      }
+                    },
+                    "required": [
+                      "purpose",
+                      "age"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "states": {
+                        "type": "object",
+                        "properties": {
+                          "objective": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "ar": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "cash": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "plan": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "inventory": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "owner": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "purpose": {
+                        "const": "inventory"
+                      },
+                      "age": {
+                        "const": "operating"
+                      }
+                    },
+                    "required": [
+                      "purpose",
+                      "age"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "states": {
+                        "type": "object",
+                        "properties": {
+                          "objective": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "bank": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "pl": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "balance": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "debt": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "tax": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "ar": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "cash": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "inventory": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          },
+                          "owner": {
+                            "type": "string",
+                            "enum": [
+                              "ready",
+                              "missing",
+                              "review"
+                            ]
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "workflow-builder": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "workflow": {
+                  "type": "string",
+                  "enum": [
+                    "analysis",
+                    "forecast",
+                    "documents",
+                    "planning",
+                    "research"
+                  ]
+                },
+                "mode": {
+                  "type": "string",
+                  "enum": [
+                    "existing",
+                    "new",
+                    "broker"
+                  ]
+                }
+              },
+              "required": [
+                "workflow",
+                "mode"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "tool-roi": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "cost": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1000000000000
+                },
+                "hours": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 744
+                },
+                "rate": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1000000000000
+                },
+                "setup": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1000000000000
+                },
+                "months": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 60
+                }
+              },
+              "required": [
+                "cost",
+                "hours",
+                "rate",
+                "setup",
+                "months"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "data-safety": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "states": {
+                  "type": "object",
+                  "properties": {
+                    "authorization": {
+                      "type": "string",
+                      "enum": [
+                        "unknown",
+                        "no",
+                        "yes"
+                      ]
+                    },
+                    "policy": {
+                      "type": "string",
+                      "enum": [
+                        "unknown",
+                        "no",
+                        "yes"
+                      ]
+                    },
+                    "minimize": {
+                      "type": "string",
+                      "enum": [
+                        "unknown",
+                        "no",
+                        "yes"
+                      ]
+                    },
+                    "consent": {
+                      "type": "string",
+                      "enum": [
+                        "unknown",
+                        "no",
+                        "yes"
+                      ]
+                    },
+                    "access": {
+                      "type": "string",
+                      "enum": [
+                        "unknown",
+                        "no",
+                        "yes"
+                      ]
+                    },
+                    "records": {
+                      "type": "string",
+                      "enum": [
+                        "unknown",
+                        "no",
+                        "yes"
+                      ]
+                    }
+                  },
+                  "required": [],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "states"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "financing-explorer": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "purpose": {
+                  "type": "string",
+                  "enum": [
+                    "working",
+                    "equipment",
+                    "expansion",
+                    "acquisition",
+                    "startup",
+                    "inventory"
+                  ]
+                },
+                "timing": {
+                  "type": "string",
+                  "enum": [
+                    "soon",
+                    "planned",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "purpose",
+                "timing"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "required": [
+        "cash-gap",
+        "document-checklist",
+        "workflow-builder",
+        "tool-roi",
+        "data-safety",
+        "financing-explorer"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "provenance",
+    "steps"
+  ],
+  "additionalProperties": false
+}

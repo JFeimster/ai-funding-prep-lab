@@ -1,0 +1,15 @@
+# AI Funding Prep Lab
+
+> Free local educational tools and preparation resources. No hosted calculation API, approval prediction, personalized financing recommendation or automatic financial data transfer.
+
+## Tools and preparation
+- [All tools](https://ai-funding-prep-lab.vercel.app/): Six browser-based preparation tools.
+- [Workspace](https://ai-funding-prep-lab.vercel.app/workspace/): In-memory preparation session.
+- [Reports](https://ai-funding-prep-lab.vercel.app/reports/): Consolidated report and portable package.
+- [Resources](https://ai-funding-prep-lab.vercel.app/resources/): Templates, prompts and playbooks.
+- [Developer center](https://ai-funding-prep-lab.vercel.app/developers/): Local SDK and contracts.
+- [Integrations](https://ai-funding-prep-lab.vercel.app/integrations/): Browser integration examples.
+- [Capability registry](https://ai-funding-prep-lab.vercel.app/developer-kit/capabilities.json): Six local operations, input/output schema references.
+- [Preparation package schema](https://ai-funding-prep-lab.vercel.app/developer-kit/schemas/preparation-package.schema.json): Version 1 package contract.
+
+This optional index is a convenience for machine readers, not an indexing or citation guarantee.

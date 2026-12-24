@@ -1,0 +1,72 @@
+{
+  "version": "1.6.0",
+  "execution": "local-es-module",
+  "hostedApi": false,
+  "networkRequiredForCalculation": false,
+  "packageSchemaVersion": 1,
+  "maxPackageBytes": 65536,
+  "sdk": "../assets/js/developer-sdk.js",
+  "packageSchema": "schemas/preparation-package.schema.json",
+  "tools": [
+    {
+      "id": "cash-gap",
+      "title": "Cash flow and reserve",
+      "description": "Model baseline and downside cash balances.",
+      "operation": "calculate",
+      "inputSchema": "schemas/cash-gap.input.schema.json",
+      "outputSchema": "schemas/cash-gap.output.schema.json",
+      "publicRoute": "/cash-gap/",
+      "resourceRoute": "/resources/?topic=cash-gap"
+    },
+    {
+      "id": "document-checklist",
+      "title": "Document preparation",
+      "description": "Identify missing and unreviewed records.",
+      "operation": "calculate",
+      "inputSchema": "schemas/document-checklist.input.schema.json",
+      "outputSchema": "schemas/document-checklist.output.schema.json",
+      "publicRoute": "/document-checklist/",
+      "resourceRoute": "/resources/?topic=document-checklist"
+    },
+    {
+      "id": "workflow-builder",
+      "title": "AI workflow",
+      "description": "Select a task, environment and verification process.",
+      "operation": "calculate",
+      "inputSchema": "schemas/workflow-builder.input.schema.json",
+      "outputSchema": "schemas/workflow-builder.output.schema.json",
+      "publicRoute": "/workflow-builder/",
+      "resourceRoute": "/resources/?topic=workflow-builder"
+    },
+    {
+      "id": "tool-roi",
+      "title": "Software economics",
+      "description": "Model measured time value and subscription costs.",
+      "operation": "calculate",
+      "inputSchema": "schemas/tool-roi.input.schema.json",
+      "outputSchema": "schemas/tool-roi.output.schema.json",
+      "publicRoute": "/tool-roi/",
+      "resourceRoute": "/resources/?topic=tool-roi"
+    },
+    {
+      "id": "data-safety",
+      "title": "Data safety",
+      "description": "Review authorization, access and source verification.",
+      "operation": "calculate",
+      "inputSchema": "schemas/data-safety.input.schema.json",
+      "outputSchema": "schemas/data-safety.output.schema.json",
+      "publicRoute": "/data-safety/",
+      "resourceRoute": "/resources/?topic=data-safety"
+    },
+    {
+      "id": "financing-explorer",
+      "title": "Financing research",
+      "description": "Prepare questions, not approval predictions.",
+      "operation": "calculate",
+      "inputSchema": "schemas/financing-explorer.input.schema.json",
+      "outputSchema": "schemas/financing-explorer.output.schema.json",
+      "publicRoute": "/financing-explorer/",
+      "resourceRoute": "/resources/?topic=financing-explorer"
+    }
+  ]
+}
