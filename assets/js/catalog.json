@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "cash-gap",
+    "title": "Cash Gap & Scenario Planner",
+    "description": "Model monthly cash balances, compare a downside scenario and identify a potential reserve shortfall.",
+    "access": "free",
+    "embed": true,
+    "source": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "related": "https://www.distilledfunding.com/post/ai-cash-flow-stress-test-for-local-businesses"
+  },
+  {
+    "slug": "document-checklist",
+    "title": "Lender-Ready Document Checklist",
+    "description": "Build a tailored preparation checklist and mark available, missing or unreviewed documents.",
+    "access": "free",
+    "embed": true,
+    "source": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "related": "https://www.distilledfunding.com/post/ai-funding-data-room"
+  },
+  {
+    "slug": "workflow-builder",
+    "title": "AI Funding Workflow Builder",
+    "description": "Select a business task and get a practical tool stack, verification steps and a reusable AI prompt.",
+    "access": "free",
+    "embed": true,
+    "source": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "related": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+  },
+  {
+    "slug": "tool-roi",
+    "title": "AI Tool Subscription ROI Calculator",
+    "description": "Estimate subscription economics using measured hours saved, setup costs and your own labor-value assumptions.",
+    "access": "free",
+    "embed": true,
+    "source": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "related": "https://www.distilledfunding.com/post/best-chatgpt-apps-for-finance"
+  },
+  {
+    "slug": "data-safety",
+    "title": "AI Financial Data Safety Checker",
+    "description": "Review authorization, retention, privacy and source-verification controls before sharing financial information.",
+    "access": "free",
+    "embed": true,
+    "source": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "related": "https://www.distilledfunding.com/post/ai-funding-data-room"
+  },
+  {
+    "slug": "financing-explorer",
+    "title": "Financing Structure Explorer",
+    "description": "Explore financing categories and prepare questions based on the intended use of capital.",
+    "access": "free",
+    "embed": true,
+    "source": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "related": "https://www.distilledfunding.com/post/ai-tools-for-business-funding"
+  }
+]

@@ -1,0 +1,59 @@
+# AI Funding Prep Lab — v1.0.0
+
+**Get the numbers straight. Then seek capital.** A static, local-first collection of six interactive tools from Moonshine Capital's [AI Tools for Business Funding](https://www.distilledfunding.com/post/ai-tools-for-business-funding) article. Independently branded, built to embed and link from Wix, newsletters, groups and video descriptions. The home page reuses the approved article workflow illustration.
+
+## Start locally
+
+No runtime packages, keys, database, sign-up, AI API or external service required to run the tools. Node.js 20+ (22+ recommended) is only needed for the included local preview, tests and static packaging. Do not open the HTML with file://; ES modules and absolute asset routes require HTTP.
+
+```powershell
+Set-Location -LiteralPath 'C:\Users\jason\OneDrive\Desktop\Moonshine Capital\Engineering as Marketing Tools\ai-funding-prep-lab'
+npm.cmd run check
+npm.cmd start
+```
+
+Open http://127.0.0.1:8080/. Ctrl+C stops the preview. `npm.cmd run build` copies only public assets to `dist/`; no package install is needed.
+
+## Tools
+
+| Route | Actual functionality |
+|---|---|
+| `/cash-gap/` | 1–12 months, rolling cash balances, baseline and downside scenario, reserve gap, SVG chart, TXT/CSV/print |
+| `/document-checklist/` | Purpose/stage-specific checklist, per-document statuses, next-action report, TXT/CSV/print |
+| `/workflow-builder/` | Five task-based tool/verification workflows, environment-specific guidance, copy-ready prompt, TXT/print |
+| `/tool-roi/` | Recurring cost, hours saved, hourly value, setup, horizon, modeled net benefit, break-even, payback and ROI |
+| `/data-safety/` | Six privacy/verification controls, confirmed and unresolved statuses, action report |
+| `/financing-explorer/` | Six use-of-funds categories, relevant financing structures and provider questions |
+
+All modules generate copyable, downloadable TXT and print-ready reports. Cash Gap and Document Checklist also export CSV. Print / Save PDF invokes the browser's print dialog (choose Save as PDF). Reports may contain the numbers entered; handle exports appropriately. There is no persistence or automatic submission. The calculator uses month-end balances and separately flags an opening reserve deficit; it does not model intramonth shortages. Baseline example: $15,000, -$3,000, $27,000; $23,000 gap against $20,000 reserve. The gap is not a recommended borrowing amount.
+
+## Funding destination and attribution
+
+`assets/js/config.js` contains the shared destination: https://tally.so/r/mDEJB5, verified as the HTML embed in the published source article. All six tools link there, with allowlisted UTM campaign labels; no entered financial numbers or document statuses are sent. Confirm Tally captures these UTM fields before relying on attribution reporting. No tracking SDK is included. URLs in static HTML provide the same fallback destination if JS fails; update those links too if changing the form. No form submission occurs until the user navigates and submits the existing Tally form themselves.
+
+## Embed and distribution
+
+Every tool route supports `?embed=1` to hide the standalone header/footer and sharing controls. Each page generates its own iframe code based on the current origin. On a live deployment, copy that code into a Wix HTML embed, or use the embed URL as a site embed. Use a fixed outer height to start, adjust after previewing, and allow inner scrolling. Wix groups should use a linked thumbnail or direct link unless an interactive embed is confirmed supported. Clipboard and downloads may depend on the iframe sandbox; open the standalone page if restricted. The child can send `DF_EMBED_HEIGHT` via postMessage to a verified permitted parent. Parent pages must check origin, source and path and implement their own resize listener; this is optional, not automatic. The production CSP allows the site itself, Distilled Funding domains, and Wix/Wixsite subdomains as frame ancestors. Test the actual ancestor chain before release. Other partner domains require deliberate allowlisting, not a public wildcard.
+
+Example (replace `YOUR-VERCEL-HOST` with the actual deployed hostname):
+
+```html
+<iframe src="https://YOUR-VERCEL-HOST/cash-gap/?embed=1&amp;utm_source=wix&amp;utm_medium=blog" title="Cash Gap &amp; Scenario Planner" width="100%" height="1100" loading="lazy" style="border:0;max-width:100%"></iframe>
+```
+
+## GitHub and Vercel
+
+1. Create an empty GitHub repository named `ai-funding-prep-lab` (do not initialize with README or license if pushing the local project).
+2. From this project folder, run `git init -b main`, `git add .`, `git commit -m "Launch AI Funding Prep Lab v1.0.0"`, `git remote add origin https://github.com/JFeimster/ai-funding-prep-lab.git`, and `git push -u origin main` only once the intended repo exists and you have reviewed the files.
+3. Import the repository in Vercel. Framework preset: Other. Root: repository root. Build command: `node scripts/build.mjs`. Output directory: `dist`. Install: no dependencies (skip install if desired). No environment variables. `vercel.json` enables Git deployments from main only and includes restrictive security headers.
+4. Verify all six live routes, embed modes, mobile layouts and CTA links. Do not publish the local URL in a newsletter.
+
+## Design and boundaries
+
+Dark plum, amber and pale mint editorial theme derived from the published article assets. Self-hosted CSS, SVG and approved PNG; no external font or library. `assets/js/engine.js` is a pure logic module. `assets/js/app.js` renders the interfaces. `assets/js/catalog.json` is a reusable tool inventory. All access is public in this release: no simulated subscription gate or protected premium data. Wix membership and actual entitlement enforcement can be added independently after validating demand.
+
+Educational purposes only. No approval scoring, eligibility guarantee, lender pricing estimates, document uploads or credit decisions. Check source records and actual lender requirements. Vendor examples are from the source article; verify current features, terms, privacy and pricing before purchasing. No affiliate links are inserted without verified destinations and disclosures.
+
+## QA
+
+`npm.cmd run check` runs 11 engine tests and checks the six page routes and shared files. `npm.cmd run build` stages the deployable site. Manual preview is required on the actual Windows browser, Wix and deployed Vercel host. No Windows PowerShell runtime or deploy credentials are needed by the generated app. This release does not create GitHub repositories, deploy, create Wix groups, or submit Tally forms.

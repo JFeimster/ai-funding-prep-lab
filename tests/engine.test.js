@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {cashPlan,toolROI,checklist,workflows,safety,structures,purposes} from '../assets/js/engine.js';
+const sample={opening:30000,reserve:20000,months:[{inflow:65000,outflow:80000},{inflow:70000,outflow:88000},{inflow:105000,outflow:75000}]};
+test('article baseline: 15k, -3k, 27k; 23k gap',()=>{const r=cashPlan(sample);assert.deepEqual(r.rows.map(x=>x.balance),[15000,-3000,27000]);assert.equal(r.gap,23000);assert.equal(r.month,2);});
+test('downside scenario: consistent roll-forward',()=>{const r=cashPlan({...sample,receipts:-10,costs:5});assert.equal(r.rows[1].opening,r.rows[0].balance);assert.equal(r.lowest,-24900);assert.equal(r.gap,44900);});
+test('no shortfall above reserve',()=>assert.equal(cashPlan({opening:100,reserve:10,months:[{inflow:0,outflow:0}]}).gap,0));
+test('opening deficit separate from month-end deficit',()=>{const r=cashPlan({opening:0,reserve:10,months:[{inflow:30,outflow:0}]});assert.equal(r.openingGap,10);assert.equal(r.gap,0);});
+test('cash inputs validation',()=>{assert.throws(()=>cashPlan({...sample,months:[{inflow:-1,outflow:0}]}));assert.throws(()=>cashPlan({...sample,reserve:-1}));assert.throws(()=>cashPlan({...sample,receipts:-101}));assert.throws(()=>cashPlan({...sample,months:[]}));});
+test('ROI recurring and setup math',()=>{const r=toolROI({cost:49,hours:5,rate:35,setup:150,months:12});assert.equal(r.net,126);assert.equal(r.totalNet,1362);assert.equal(r.totalCost,738);assert.equal(r.payback,150/126);});
+test('ROI zero cost and no positive net edge cases',()=>{assert.equal(toolROI({cost:0,hours:0,rate:0,setup:0}).roi,null);assert.equal(toolROI({cost:50,hours:0,rate:20,setup:100}).payback,null);assert.throws(()=>toolROI({cost:1,hours:900,rate:20,setup:0}));});
+test('checklist changes with purpose and stage, retains statuses',()=>{const x=checklist('equipment','operating',{quote:'ready'});assert.equal(x.find(d=>d.id==='quote').status,'ready');assert(x.some(d=>d.id==='bank'));const y=checklist('startup','startup');assert(y.some(d=>d.id==='plan'));assert(!y.some(d=>d.id==='bank'));assert.throws(()=>checklist('invalid','startup'));});
+test('workflow templates and controls cover each task',()=>{assert.equal(Object.keys(workflows).length,5);for(const w of Object.values(workflows)){assert(w.prompt.length>100);assert(w.steps.length>=4);assert(w.tools.length>=2);}});
+test('data-safety unknown remains unresolved',()=>{assert.equal(safety().unresolved,6);assert.equal(safety({authorization:'yes',policy:'no'}).confirmed,1);assert.equal(safety({authorization:'yes',policy:'no'}).unresolved,5);});
+test('financing explorer covers all use cases',()=>{for(const k of Object.keys(purposes))assert(structures[k].length>=2);});
