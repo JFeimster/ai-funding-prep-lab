@@ -1,4 +1,3 @@
-import {shareURL,iframeHTML} from './distribution.js';
-import {config} from './config.js';
-const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
-export function material(t,c){const link=shareURL(t.slug,c);const lead={blog:'Try this interactive resource:',group:'Community resource:',newsletter:'This week’s practical tool:',linkedin:'A practical business finance resource:',youtube:'Companion tool:',partner:'Share this resource with clients:',website:'Explore this free tool:'};const u=new URL('/resources/'+t.slug+'/',config.origin);u.search=new URL(link).search;return {link,copy:`${lead[c]||lead.blog} ${t.title}. ${t.description} Free, no signup. Educational only. ${link}`,card:`<a href="${esc(link)}"><img src="${config.origin+t.master}" alt="${esc(t.title)} conceptual illustration" width="1200" style="max-width:100%;height:auto"></a><p>Conceptual artwork, not a product screenshot.</p>`,widget:iframeHTML(u.href,t.title+' resource',650)+`\n<a href="${esc(link)}">Open free tool</a>`};}
+import {campaignMaterial} from './campaign-studio.js';
+// Retain the v1.2 public helper contract used by build-time kits and tests.
+export function material(t,c){return campaignMaterial(t,{channel:c,format:'master'});}

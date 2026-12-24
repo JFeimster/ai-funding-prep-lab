@@ -7,3 +7,5 @@ for(const dir of ['assets','cash-gap','document-checklist','workflow-builder','t
 console.log('Static deployment ready in dist/ (8 pages, 404, assets).');
 
 await import('./publisher-build.mjs');
+
+await import('./validate-v13.mjs');

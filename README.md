@@ -1,6 +1,6 @@
 <img width="1200" height="825" alt="screenshot-compressed" src="https://github.com/user-attachments/assets/97a99db7-5ac6-4651-996d-27b969f62932" />
 
-# AI Funding Prep Lab — v1.1.0
+# AI Funding Prep Lab — v1.3.0
 
 **Get the numbers straight. Then seek capital.** A static, local-first collection of six interactive tools from Moonshine Capital's [AI Tools for Business Funding](https://www.distilledfunding.com/post/ai-tools-for-business-funding) article. Independently branded, built to embed and link from Wix, newsletters, groups and video descriptions. The home page reuses the approved article workflow illustration.
 
@@ -67,3 +67,8 @@ Use /embeds/ for channel-specific links and fixed-height iframe markup. Canonica
 ## v1.2 Publisher and partner distribution
 
 Visit /publisher/ for ten master graphics, fifty derivatives, tracked copy, resource widgets and ZIP kits. Run npm.cmd run build to generate the archives. Existing iframe policy and Tally destination remain unchanged. Promotional artwork is conceptual, not product screenshots.
+
+
+## v1.3 Campaign Studio
+
+The existing `/publisher/` route now includes audience-specific campaigns, asset filtering, partner campaign tags, existing PCC public ID forwarding, configurable widgets and selective ZIP exports. The six original tools retain their calculation engines and gain contextual next actions. Run `npm run check` and `npm run build` before previewing. See [distribution activation guide](docs/activation-v1.3.md). No financial input is transmitted; verify Tally attribution capture and actual Wix embedding separately.
