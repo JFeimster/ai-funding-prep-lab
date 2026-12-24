@@ -1,0 +1,889 @@
+{
+  "version": "1.4.0",
+  "resources": [
+    {
+      "id": "cash-flow-worksheet",
+      "kind": "template",
+      "title": "Monthly cash flow worksheet",
+      "tool": "cash-gap",
+      "summary": "Organize verified receipts, payments and reserve targets before modeling a cash gap.",
+      "sections": [
+        {
+          "heading": "Instructions",
+          "lines": [
+            "Use one currency and one reporting basis throughout. Enter opening cash from a reconciled account balance.",
+            "Use actual expected cash receipt and payment dates, not invoice dates. Separate transfers to avoid double counting.",
+            "Closing cash = opening cash + cash receipts - cash payments. Carry each closing balance into the next period. Reserve gap = max(0, reserve target - closing cash)."
+          ]
+        },
+        {
+          "heading": "Review",
+          "lines": [
+            "Compare totals against source statements and identify missing or uncertain entries. Run a downside case separately.",
+            "The monthly reserve gap is not a borrowing recommendation and does not capture intramonth shortfalls."
+          ]
+        }
+      ],
+      "table": {
+        "columns": [
+          "period",
+          "opening_cash",
+          "cash_receipts",
+          "cash_payments",
+          "reserve_target",
+          "closing_cash",
+          "reserve_gap",
+          "source_or_assumption"
+        ],
+        "rows": [
+          [
+            "Month 01",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Month 02",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Month 03",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Month 04",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Month 05",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Month 06",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "document-inventory",
+      "kind": "template",
+      "title": "Funding document inventory",
+      "tool": "document-checklist",
+      "summary": "Track what is available, missing, outdated or awaiting verification.",
+      "sections": [
+        {
+          "heading": "Instructions",
+          "lines": [
+            "Keep this index locally; do not enter account numbers, credentials or document contents.",
+            "Confirm each provider’s actual requirements and relevant statement periods. Mark unavailable items honestly."
+          ]
+        },
+        {
+          "heading": "Review",
+          "lines": [
+            "Reconcile legal entity names, dates and statement periods. Resolve missing pages or discrepancies before sharing.",
+            "Use an approved secure channel when a provider actually requests documents."
+          ]
+        }
+      ],
+      "table": {
+        "columns": [
+          "document",
+          "period_or_date",
+          "status",
+          "owner",
+          "next_action"
+        ],
+        "rows": [
+          [
+            "Business registration",
+            "",
+            "unreviewed",
+            "",
+            ""
+          ],
+          [
+            "Business bank statements",
+            "",
+            "unreviewed",
+            "",
+            ""
+          ],
+          [
+            "Profit and loss statement",
+            "",
+            "unreviewed",
+            "",
+            ""
+          ],
+          [
+            "Balance sheet",
+            "",
+            "unreviewed",
+            "",
+            ""
+          ],
+          [
+            "Debt schedule",
+            "",
+            "unreviewed",
+            "",
+            ""
+          ],
+          [
+            "Tax returns if requested",
+            "",
+            "unreviewed",
+            "",
+            ""
+          ],
+          [
+            "Use-of-funds explanation",
+            "",
+            "unreviewed",
+            "",
+            ""
+          ],
+          [
+            "Ownership information if requested",
+            "",
+            "unreviewed",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "workflow-brief",
+      "kind": "template",
+      "title": "AI task and verification brief",
+      "tool": "workflow-builder",
+      "summary": "Define a bounded AI task, accepted inputs and human review before running it.",
+      "sections": [
+        {
+          "heading": "Instructions",
+          "lines": [
+            "Write a single task and expected output. Identify an accountable reviewer and a source of truth.",
+            "Use synthetic, redacted or authorized minimum necessary data. Do not provide credentials or raw bank statements to an unapproved service."
+          ]
+        },
+        {
+          "heading": "Review",
+          "lines": [
+            "Require source references, explicit unknowns and reproducible calculations. Record human acceptance before using output for a funding conversation."
+          ]
+        }
+      ],
+      "table": {
+        "columns": [
+          "field",
+          "entry",
+          "verification"
+        ],
+        "rows": [
+          [
+            "Task",
+            "",
+            ""
+          ],
+          [
+            "Intended output",
+            "",
+            ""
+          ],
+          [
+            "Approved inputs",
+            "",
+            ""
+          ],
+          [
+            "Excluded data",
+            "",
+            ""
+          ],
+          [
+            "Source of truth",
+            "",
+            ""
+          ],
+          [
+            "Tool or environment",
+            "",
+            ""
+          ],
+          [
+            "Acceptance checks",
+            "",
+            ""
+          ],
+          [
+            "Reviewer",
+            "",
+            ""
+          ],
+          [
+            "Open questions",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "subscription-economics",
+      "kind": "template",
+      "title": "AI subscription economics worksheet",
+      "tool": "tool-roi",
+      "summary": "Compare a proposed AI subscription against measured labor savings and setup costs.",
+      "sections": [
+        {
+          "heading": "Instructions",
+          "lines": [
+            "Measure baseline and trial minutes for the same task and quality standard. Include review and rework time.",
+            "Monthly gross benefit = verified net hours saved × hourly value. Monthly net benefit = gross benefit - recurring costs.",
+            "Payback months = setup cost / monthly net benefit only if net benefit is positive. Treat time savings as modeled value, not realized cash."
+          ]
+        },
+        {
+          "heading": "Review",
+          "lines": [
+            "Run conservative and optimistic scenarios separately. Recheck quality and adoption before renewal."
+          ]
+        }
+      ],
+      "table": {
+        "columns": [
+          "scenario",
+          "hours_saved_month",
+          "hourly_value",
+          "monthly_cost",
+          "setup_cost",
+          "horizon_months",
+          "monthly_net_benefit",
+          "source"
+        ],
+        "rows": [
+          [
+            "Conservative",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Expected",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Optimistic",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "data-sharing-review",
+      "kind": "template",
+      "title": "Financial data sharing review",
+      "tool": "data-safety",
+      "summary": "Document authorization, minimum data and vendor controls before sharing information.",
+      "sections": [
+        {
+          "heading": "Instructions",
+          "lines": [
+            "Record only policy references and review results, not actual sensitive data. Verify who owns the information and who may authorize use.",
+            "Check retention, training use, sharing, deletion, account access and verification controls for the actual service and plan."
+          ]
+        },
+        {
+          "heading": "Review",
+          "lines": [
+            "Unknown controls remain unresolved; do not assume a checkbox equals compliance. Escalate to an authorized reviewer before any sensitive-data transfer."
+          ]
+        }
+      ],
+      "table": {
+        "columns": [
+          "control",
+          "evidence_reference",
+          "status",
+          "reviewer",
+          "next_action"
+        ],
+        "rows": [
+          [
+            "Authorization",
+            "",
+            "unknown",
+            "",
+            ""
+          ],
+          [
+            "Data minimization",
+            "",
+            "unknown",
+            "",
+            ""
+          ],
+          [
+            "Retention/deletion",
+            "",
+            "unknown",
+            "",
+            ""
+          ],
+          [
+            "Training use",
+            "",
+            "unknown",
+            "",
+            ""
+          ],
+          [
+            "Access controls",
+            "",
+            "unknown",
+            "",
+            ""
+          ],
+          [
+            "Output verification",
+            "",
+            "unknown",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "financing-comparison",
+      "kind": "template",
+      "title": "Financing offer comparison worksheet",
+      "tool": "financing-explorer",
+      "summary": "Compare written offers using consistent cost, timing and repayment assumptions.",
+      "sections": [
+        {
+          "heading": "Instructions",
+          "lines": [
+            "Enter actual written terms only; leave unknown items blank. Compare usable net proceeds, total repayment, fees and repayment schedule over the same horizon.",
+            "Identify collateral, guarantees, renewal restrictions, prepayment terms and variable costs. Ask the provider to clarify unclear terms."
+          ]
+        },
+        {
+          "heading": "Review",
+          "lines": [
+            "Do not infer APR from a factor rate without the timing and cash flows needed for an appropriate calculation. Compare affordability with conservative cash flow. This is not an approval or recommendation."
+          ]
+        }
+      ],
+      "table": {
+        "columns": [
+          "offer_label",
+          "gross_amount",
+          "fees_withheld",
+          "net_proceeds",
+          "total_repayment",
+          "frequency",
+          "term",
+          "security_or_guarantee",
+          "prepayment_terms",
+          "source"
+        ],
+        "rows": [
+          [
+            "Offer A",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Offer B",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Offer C",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cash-flow-reconciliation",
+      "kind": "prompt",
+      "title": "Cash flow reconciliation prompt",
+      "tool": "cash-gap",
+      "summary": "Ask AI to identify gaps between an authorized cash-flow summary and verified records.",
+      "sections": [
+        {
+          "heading": "Prompt",
+          "lines": [
+            "Act as a reconciliation assistant, not a lender. Use only the approved redacted cash summary supplied below. Separate observed facts from assumptions.",
+            "Check that opening cash plus receipts minus payments equals closing cash for each month. Identify transfers, inconsistent signs, missing periods and unexplained differences. Do not invent missing values.",
+            "Return a table: period | source reference | observed value | expected value | difference | next verification step. Then list unresolved items and a conservative scenario assumption list."
+          ]
+        },
+        {
+          "heading": "Input placeholders",
+          "lines": [
+            "[Reporting periods and currency]",
+            "[Redacted summary with source references]",
+            "[Reserve target and assumptions, if known]"
+          ]
+        },
+        {
+          "heading": "Acceptance checks",
+          "lines": [
+            "Verify arithmetic independently against the Cash Gap tool. Treat differences as questions, not accusations. Do not predict approval or suggest a borrowing amount."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "document-gap-review",
+      "kind": "prompt",
+      "title": "Document gap review prompt",
+      "tool": "document-checklist",
+      "summary": "Turn a redacted document index into a prioritized preparation checklist.",
+      "sections": [
+        {
+          "heading": "Prompt",
+          "lines": [
+            "You are a document organization assistant. Compare the supplied redacted inventory with the actual provider checklist, if supplied. Do not infer universal requirements.",
+            "Flag missing, stale, inconsistent or unclear entries without inventing documents or dates. Separate requested requirements from optional preparation ideas.",
+            "Return a table: item | requested source | status | missing detail | next action | responsible role. End with questions requiring human verification."
+          ]
+        },
+        {
+          "heading": "Input placeholders",
+          "lines": [
+            "[Redacted inventory with periods and status]",
+            "[Provider checklist, if available]"
+          ]
+        },
+        {
+          "heading": "Acceptance checks",
+          "lines": [
+            "Review every proposed requirement against the original provider source. Do not upload or send documents or account details."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bounded-workflow-design",
+      "kind": "prompt",
+      "title": "AI workflow design prompt",
+      "tool": "workflow-builder",
+      "summary": "Design a narrow, repeatable preparation workflow with explicit verification gates.",
+      "sections": [
+        {
+          "heading": "Prompt",
+          "lines": [
+            "Design a workflow for the task below. Use only named available tools and approved input classes. Do not invent integrations or capabilities.",
+            "For each step specify input, action, output, source reference, human check and stop condition. Distinguish manual steps from automatable steps.",
+            "Return a numbered workflow and a reusable prompt for the AI step. If a required tool or permission is unknown, mark the dependency unresolved."
+          ]
+        },
+        {
+          "heading": "Input placeholders",
+          "lines": [
+            "[Task and desired result]",
+            "[Available tools and permission constraints]",
+            "[Data classes and accountable reviewer]"
+          ]
+        },
+        {
+          "heading": "Acceptance checks",
+          "lines": [
+            "Test with synthetic data first. Require explicit authorization before any external write, document transfer or application submission."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roi-assumption-review",
+      "kind": "prompt",
+      "title": "AI ROI assumptions review prompt",
+      "tool": "tool-roi",
+      "summary": "Challenge optimistic savings estimates before purchasing or renewing AI software.",
+      "sections": [
+        {
+          "heading": "Prompt",
+          "lines": [
+            "Review the supplied trial measurements and cost assumptions. Distinguish observed timings from estimates. Include human review, error correction, setup and recurring costs.",
+            "Compute modeled monthly gross and net value and payback only if net benefit is positive. Show units and equations; explain why no payback exists if net benefit is nonpositive.",
+            "Return conservative, expected and optimistic scenarios plus the measurements needed to resolve uncertainty. Do not claim cash savings, guaranteed ROI or a purchase recommendation."
+          ]
+        },
+        {
+          "heading": "Input placeholders",
+          "lines": [
+            "[Task timings and task volume]",
+            "[Review time, hourly value, recurring fees, setup cost]"
+          ]
+        },
+        {
+          "heading": "Acceptance checks",
+          "lines": [
+            "Recalculate in the ROI tool with the same assumptions. Confirm the comparison uses equivalent work quality."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "privacy-control-review",
+      "kind": "prompt",
+      "title": "AI financial privacy control review prompt",
+      "tool": "data-safety",
+      "summary": "Summarize verified vendor policies without assuming unknown protections.",
+      "sections": [
+        {
+          "heading": "Prompt",
+          "lines": [
+            "Review only the approved public policy excerpts and non-sensitive context supplied. For each control distinguish documented, ambiguous and missing evidence.",
+            "Return a table: control | quoted short evidence or section reference | status | unresolved question | owner. Cover consent, retention, training use, access, sharing and output verification.",
+            "Do not infer legal compliance, permission to upload or policy terms not supplied. Recommend questions for an authorized reviewer, not external actions."
+          ]
+        },
+        {
+          "heading": "Input placeholders",
+          "lines": [
+            "[Vendor policy excerpts with dates and URLs]",
+            "[Permitted data classes and intended use]"
+          ]
+        },
+        {
+          "heading": "Acceptance checks",
+          "lines": [
+            "Verify current terms for the actual plan. Unresolved controls remain unresolved. Never include credentials, personal financial records or raw statements."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "offer-question-builder",
+      "kind": "prompt",
+      "title": "Financing offer question builder",
+      "tool": "financing-explorer",
+      "summary": "Extract comparable written terms and prepare questions about missing details.",
+      "sections": [
+        {
+          "heading": "Prompt",
+          "lines": [
+            "Review the supplied redacted written financing offers. Do not select a winner or predict approval. Extract gross amount, net proceeds, fees, total repayment, timing, guarantees and prepayment terms exactly as stated.",
+            "Return a comparison table with source references. Use unknown for missing terms. Identify which offers cannot be compared on a common cost or timing basis and why.",
+            "List targeted questions for each provider. Do not convert a factor rate into APR without sufficient cash-flow timing data."
+          ]
+        },
+        {
+          "heading": "Input placeholders",
+          "lines": [
+            "[Redacted written offer terms]",
+            "[Use of funds and cash-flow constraints]"
+          ]
+        },
+        {
+          "heading": "Acceptance checks",
+          "lines": [
+            "Confirm every term with the written offer and provider. Independently review affordability and seek qualified advice where appropriate."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cash-gap-preparation",
+      "kind": "playbook",
+      "title": "Cash gap preparation playbook",
+      "tool": "cash-gap",
+      "summary": "Move from reconciled records to an evidence-backed cash-gap scenario.",
+      "sections": [
+        {
+          "heading": "Inputs",
+          "lines": [
+            "Reconciled opening cash, expected cash receipts and payments, reporting currency, reserve target."
+          ]
+        },
+        {
+          "heading": "Steps",
+          "lines": [
+            "Gather records and separate transfers.",
+            "Populate the cash flow worksheet using dates when cash actually moves.",
+            "Reconcile monthly totals and mark uncertain assumptions.",
+            "Model baseline and downside in Cash Gap & Scenario Planner.",
+            "Review opening deficits separately and investigate intramonth timing risks."
+          ]
+        },
+        {
+          "heading": "Deliverable",
+          "lines": [
+            "Export the report and record the source periods, assumptions, uncertainty and next review date."
+          ]
+        },
+        {
+          "heading": "Stop condition",
+          "lines": [
+            "Stop if opening cash or material movements cannot be reconciled. Do not treat the modeled shortfall as an approval or requested loan amount."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "document-room-preparation",
+      "kind": "playbook",
+      "title": "Lender-ready document room playbook",
+      "tool": "document-checklist",
+      "summary": "Build an orderly inventory before requesting or sharing financing documents.",
+      "sections": [
+        {
+          "heading": "Inputs",
+          "lines": [
+            "Actual provider checklist when available, redacted inventory, authorized document owner."
+          ]
+        },
+        {
+          "heading": "Steps",
+          "lines": [
+            "Confirm purpose and business stage.",
+            "Run Document Checklist and compare it with actual provider requirements.",
+            "Record available, missing and outdated items with owners.",
+            "Reconcile business names, dates and statement coverage.",
+            "Use a secure, authorized delivery channel only after confirming the request."
+          ]
+        },
+        {
+          "heading": "Deliverable",
+          "lines": [
+            "Local document index and unresolved-item list; do not include actual documents in this package."
+          ]
+        },
+        {
+          "heading": "Stop condition",
+          "lines": [
+            "Stop before transmitting any document without permission or when recipient identity is uncertain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-assisted-preparation",
+      "kind": "playbook",
+      "title": "AI-assisted preparation workflow",
+      "tool": "workflow-builder",
+      "summary": "Run a bounded AI preparation task with source-grounded review.",
+      "sections": [
+        {
+          "heading": "Inputs",
+          "lines": [
+            "Defined business task, approved input classes, verified source records, reviewer."
+          ]
+        },
+        {
+          "heading": "Steps",
+          "lines": [
+            "Choose the task in Workflow Builder.",
+            "Complete the AI task and verification brief.",
+            "Check the environment using Data Safety Checker.",
+            "Run the prompt with synthetic or approved redacted inputs.",
+            "Compare the output against original sources and record corrections."
+          ]
+        },
+        {
+          "heading": "Deliverable",
+          "lines": [
+            "Verified prompt, workflow and human-reviewed output; preserve unresolved questions."
+          ]
+        },
+        {
+          "heading": "Stop condition",
+          "lines": [
+            "Stop if the tool requests credentials, unsupported actions or unapproved sensitive information."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software-trial-evaluation",
+      "kind": "playbook",
+      "title": "AI software trial evaluation playbook",
+      "tool": "tool-roi",
+      "summary": "Evaluate subscription value with measured, quality-adjusted work.",
+      "sections": [
+        {
+          "heading": "Inputs",
+          "lines": [
+            "Representative repeatable task, baseline time, trial time, recurring and setup costs."
+          ]
+        },
+        {
+          "heading": "Steps",
+          "lines": [
+            "Measure baseline work including review.",
+            "Test the same task with approved non-sensitive data.",
+            "Measure trial work including review and rework.",
+            "Enter verified assumptions in Tool ROI Calculator.",
+            "Compare conservative and expected results; set a review date before renewal."
+          ]
+        },
+        {
+          "heading": "Deliverable",
+          "lines": [
+            "Measurement log, modeled economics and an explicit unresolved-risk list."
+          ]
+        },
+        {
+          "heading": "Stop condition",
+          "lines": [
+            "Do not claim measured savings when the trial is incomplete or quality is not comparable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safe-ai-data-handling",
+      "kind": "playbook",
+      "title": "Safe AI financial data handling playbook",
+      "tool": "data-safety",
+      "summary": "Review authorization and data handling before an AI-assisted financial task.",
+      "sections": [
+        {
+          "heading": "Inputs",
+          "lines": [
+            "Data classification, authorized reviewer, current vendor terms, approved task."
+          ]
+        },
+        {
+          "heading": "Steps",
+          "lines": [
+            "Classify information and remove unnecessary sensitive fields.",
+            "Confirm authority to use the remaining data.",
+            "Check vendor plan-specific retention, training, sharing and access controls.",
+            "Run Data Safety Checker and identify unresolved controls.",
+            "Use synthetic data until blockers are resolved; review output against sources."
+          ]
+        },
+        {
+          "heading": "Deliverable",
+          "lines": [
+            "Local review record with policy references and approved boundaries, not sensitive records."
+          ]
+        },
+        {
+          "heading": "Stop condition",
+          "lines": [
+            "Any unresolved material permission or retention question blocks sensitive-data transfer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "financing-conversation-prep",
+      "kind": "playbook",
+      "title": "Financing conversation preparation playbook",
+      "tool": "financing-explorer",
+      "summary": "Prepare questions, a funding purpose and a comparable offer review.",
+      "sections": [
+        {
+          "heading": "Inputs",
+          "lines": [
+            "Use of funds, reconciled cash-flow summary, actual written offers if available."
+          ]
+        },
+        {
+          "heading": "Steps",
+          "lines": [
+            "Describe the business purpose and timing without assuming a product.",
+            "Use Financing Structure Explorer to identify categories and questions.",
+            "Compare written terms using the offer worksheet.",
+            "Stress-test repayment timing against conservative cash flow.",
+            "Prepare unresolved questions and choose whether to discuss them with a provider."
+          ]
+        },
+        {
+          "heading": "Deliverable",
+          "lines": [
+            "Use-of-funds summary, written term comparison and provider question list."
+          ]
+        },
+        {
+          "heading": "Stop condition",
+          "lines": [
+            "Do not invent pricing or eligibility, submit an application or accept an offer without explicit authorization."
+          ]
+        }
+      ]
+    }
+  ]
+}

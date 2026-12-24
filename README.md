@@ -1,6 +1,6 @@
 <img width="1200" height="825" alt="screenshot-compressed" src="https://github.com/user-attachments/assets/97a99db7-5ac6-4651-996d-27b969f62932" />
 
-# AI Funding Prep Lab — v1.3.0
+# AI Funding Prep Lab — v1.4.0
 
 **Get the numbers straight. Then seek capital.** A static, local-first collection of six interactive tools from Moonshine Capital's [AI Tools for Business Funding](https://www.distilledfunding.com/post/ai-tools-for-business-funding) article. Independently branded, built to embed and link from Wix, newsletters, groups and video descriptions. The home page reuses the approved article workflow illustration.
 
@@ -71,3 +71,8 @@ Visit /publisher/ for ten master graphics, fifty derivatives, tracked copy, reso
 ## v1.3 Campaign Studio
 
 The existing `/publisher/` route now includes audience-specific campaigns, asset filtering, partner campaign tags, existing PCC public ID forwarding, configurable widgets and selective ZIP exports. The six original tools retain their calculation engines and gain contextual next actions. Run `npm run check` and `npm run build` before previewing. See [distribution activation guide](docs/activation-v1.3.md). No financial input is transmitted; verify Tally attribution capture and actual Wix embedding separately.
+
+
+## v1.4 Resource Library
+
+Browse `/resources/`, `/templates/`, `/prompts/` and `/playbooks/` for 18 preparation resources. `npm run generate:resources` regenerates collection pages from the canonical resource registry. Run `npm run check` and `npm run build` before `npm start`; the build creates 78 individual downloads, four new ZIP bundles and a SHA-256 manifest while preserving both existing marketing ZIPs. See [Resource Library documentation](docs/resource-library-v1.4.md). The six tools, privacy boundaries, attribution and Wix embed standard remain unchanged.
