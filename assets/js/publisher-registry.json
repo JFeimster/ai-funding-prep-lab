@@ -1,0 +1,166 @@
+[
+  {
+    "slug": "cash-gap",
+    "title": "Cash Gap & Scenario Planner",
+    "description": "Model monthly cash balances, compare a downside scenario and identify a potential reserve shortfall.",
+    "access": "free",
+    "embed": true,
+    "source": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "related": "https://www.distilledfunding.com/post/ai-cash-flow-stress-test-for-local-businesses",
+    "master": "/assets/promotional/01-funding-prep-lab-cash-gap-16x9.webp",
+    "derivatives": {
+      "og": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-og.png",
+      "square": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-square.webp",
+      "portrait": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-portrait.webp",
+      "thumb": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-thumb.webp",
+      "social": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-social.png"
+    },
+    "route": "/cash-gap/"
+  },
+  {
+    "slug": "document-checklist",
+    "title": "Lender-Ready Document Checklist",
+    "description": "Build a tailored preparation checklist and mark available, missing or unreviewed documents.",
+    "access": "free",
+    "embed": true,
+    "source": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "related": "https://www.distilledfunding.com/post/ai-funding-data-room",
+    "master": "/assets/promotional/02-funding-prep-lab-document-checklist-16x9.webp",
+    "derivatives": {
+      "og": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-og.png",
+      "square": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-square.webp",
+      "portrait": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-portrait.webp",
+      "thumb": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-thumb.webp",
+      "social": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-social.png"
+    },
+    "route": "/document-checklist/"
+  },
+  {
+    "slug": "workflow-builder",
+    "title": "AI Funding Workflow Builder",
+    "description": "Select a business task and get a practical tool stack, verification steps and a reusable AI prompt.",
+    "access": "free",
+    "embed": true,
+    "source": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "related": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding",
+    "master": "/assets/promotional/03-funding-prep-lab-workflow-builder-16x9.webp",
+    "derivatives": {
+      "og": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-og.png",
+      "square": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-square.webp",
+      "portrait": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-portrait.webp",
+      "thumb": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-thumb.webp",
+      "social": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-social.png"
+    },
+    "route": "/workflow-builder/"
+  },
+  {
+    "slug": "tool-roi",
+    "title": "AI Tool Subscription ROI Calculator",
+    "description": "Estimate subscription economics using measured hours saved, setup costs and your own labor-value assumptions.",
+    "access": "free",
+    "embed": true,
+    "source": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "related": "https://www.distilledfunding.com/post/best-chatgpt-apps-for-finance",
+    "master": "/assets/promotional/04-funding-prep-lab-tool-roi-16x9.webp",
+    "derivatives": {
+      "og": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-og.png",
+      "square": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-square.webp",
+      "portrait": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-portrait.webp",
+      "thumb": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-thumb.webp",
+      "social": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-social.png"
+    },
+    "route": "/tool-roi/"
+  },
+  {
+    "slug": "data-safety",
+    "title": "AI Financial Data Safety Checker",
+    "description": "Review authorization, retention, privacy and source-verification controls before sharing financial information.",
+    "access": "free",
+    "embed": true,
+    "source": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "related": "https://www.distilledfunding.com/post/ai-funding-data-room",
+    "master": "/assets/promotional/05-funding-prep-lab-data-safety-16x9.webp",
+    "derivatives": {
+      "og": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-og.png",
+      "square": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-square.webp",
+      "portrait": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-portrait.webp",
+      "thumb": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-thumb.webp",
+      "social": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-social.png"
+    },
+    "route": "/data-safety/"
+  },
+  {
+    "slug": "financing-explorer",
+    "title": "Financing Structure Explorer",
+    "description": "Explore financing categories and prepare questions based on the intended use of capital.",
+    "access": "free",
+    "embed": true,
+    "source": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "related": "https://www.distilledfunding.com/post/ai-tools-for-business-funding",
+    "master": "/assets/promotional/06-funding-prep-lab-financing-explorer-16x9.webp",
+    "derivatives": {
+      "og": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-og.png",
+      "square": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-square.webp",
+      "portrait": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-portrait.webp",
+      "thumb": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-thumb.webp",
+      "social": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-social.png"
+    },
+    "route": "/financing-explorer/"
+  },
+  {
+    "slug": "master-cover",
+    "title": "Master Product Cover",
+    "description": "Explore six free business funding preparation tools.",
+    "master": "/assets/promotional/07-funding-prep-lab-master-cover-16x9.webp",
+    "derivatives": {
+      "og": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-og.png",
+      "square": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-square.webp",
+      "portrait": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-portrait.webp",
+      "thumb": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-thumb.webp",
+      "social": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-social.png"
+    },
+    "route": "/"
+  },
+  {
+    "slug": "toolkit-overview",
+    "title": "Complete Toolkit Overview",
+    "description": "Explore six free business funding preparation tools.",
+    "master": "/assets/promotional/08-funding-prep-lab-toolkit-overview-16x9.webp",
+    "derivatives": {
+      "og": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-og.png",
+      "square": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-square.webp",
+      "portrait": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-portrait.webp",
+      "thumb": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-thumb.webp",
+      "social": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-social.png"
+    },
+    "route": "/"
+  },
+  {
+    "slug": "publisher-kit",
+    "title": "Publisher Distribution Kit",
+    "description": "Explore six free business funding preparation tools.",
+    "master": "/assets/promotional/09-funding-prep-lab-publisher-kit-16x9.webp",
+    "derivatives": {
+      "og": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-og.png",
+      "square": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-square.webp",
+      "portrait": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-portrait.webp",
+      "thumb": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-thumb.webp",
+      "social": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-social.png"
+    },
+    "route": "/publisher/"
+  },
+  {
+    "slug": "partner-kit",
+    "title": "Partner Marketing Kit",
+    "description": "Explore six free business funding preparation tools.",
+    "master": "/assets/promotional/10-funding-prep-lab-partner-kit-16x9.webp",
+    "derivatives": {
+      "og": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-og.png",
+      "square": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-square.webp",
+      "portrait": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-portrait.webp",
+      "thumb": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-thumb.webp",
+      "social": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-social.png"
+    },
+    "route": "/publisher/"
+  }
+]

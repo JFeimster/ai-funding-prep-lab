@@ -1,0 +1,1 @@
+import {campaign} from './distribution.js';const a=document.getElementById('resource-link');const u=new URL(a.href);for(const [k,v] of campaign(new URLSearchParams(location.search)))u.searchParams.set(k,v);a.href=u.href;

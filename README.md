@@ -63,3 +63,7 @@ Educational purposes only. No approval scoring, eligibility guarantee, lender pr
 ## v1.1 distribution update
 
 Use /embeds/ for channel-specific links and fixed-height iframe markup. Canonical URLs, Open Graph metadata and sitemap use https://ai-funding-prep-lab.vercel.app. Original calculations and artwork are unchanged. Campaign handling is browser-side and limited to allowlisted labels; verify Tally field capture separately. If local port 8080 is occupied, set PORT to 4175 before starting.
+
+## v1.2 Publisher and partner distribution
+
+Visit /publisher/ for ten master graphics, fifty derivatives, tracked copy, resource widgets and ZIP kits. Run npm.cmd run build to generate the archives. Existing iframe policy and Tally destination remain unchanged. Promotional artwork is conceptual, not product screenshots.
