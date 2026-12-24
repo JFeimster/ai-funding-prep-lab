@@ -1,6 +1,6 @@
 <img width="1200" height="825" alt="screenshot-compressed" src="https://github.com/user-attachments/assets/97a99db7-5ac6-4651-996d-27b969f62932" />
 
-# AI Funding Prep Lab — v1.4.0
+# AI Funding Prep Lab — v1.5.0
 
 **Get the numbers straight. Then seek capital.** A static, local-first collection of six interactive tools from Moonshine Capital's [AI Tools for Business Funding](https://www.distilledfunding.com/post/ai-tools-for-business-funding) article. Independently branded, built to embed and link from Wix, newsletters, groups and video descriptions. The home page reuses the approved article workflow illustration.
 
@@ -76,3 +76,8 @@ The existing `/publisher/` route now includes audience-specific campaigns, asset
 ## v1.4 Resource Library
 
 Browse `/resources/`, `/templates/`, `/prompts/` and `/playbooks/` for 18 preparation resources. `npm run generate:resources` regenerates collection pages from the canonical resource registry. Run `npm run check` and `npm run build` before `npm start`; the build creates 78 individual downloads, four new ZIP bundles and a SHA-256 manifest while preserving both existing marketing ZIPs. See [Resource Library documentation](docs/resource-library-v1.4.md). The six tools, privacy boundaries, attribution and Wix embed standard remain unchanged.
+
+
+## v1.5 Preparation Workspace
+
+Use `/workspace/` and `/reports/` to save six preparation steps in memory and export a validated JSON package, Markdown, TXT or a print-ready report. Switching between these two views preserves the current tab session; leaving or refreshing does not. Download JSON before leaving. No automatic storage, uploads or financial data transfer. See [workspace documentation](docs/preparation-workspace-v1.5.md).
