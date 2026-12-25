@@ -35,4 +35,10 @@
 - [Derived discovery index](https://ai-funding-prep-lab.vercel.app/assets/js/discovery-index.json)
 - [Download integrity manifest](https://ai-funding-prep-lab.vercel.app/downloads/integrity.json)
 
+## Professional toolkit
+- [Professional toolkit](https://ai-funding-prep-lab.vercel.app/professional/)
+- [Broker workflows](https://ai-funding-prep-lab.vercel.app/brokers/)
+- [Client preparation](https://ai-funding-prep-lab.vercel.app/client-preparation/)
+- [Client handoff](https://ai-funding-prep-lab.vercel.app/handoff/)
+
 This optional index is a convenience for machine readers, not an indexing or citation guarantee.

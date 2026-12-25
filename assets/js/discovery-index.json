@@ -1,12 +1,13 @@
 {
-  "version": "1.9.0",
+  "version": "1.10.0",
   "derivedFrom": [
     "assets/js/catalog.json",
     "assets/js/resource-library.json",
     "developer-kit/capabilities.json",
     "ai-kit/registry.json",
     "assets/js/scenario-registry.json",
-    "assets/js/publisher-registry.json"
+    "assets/js/publisher-registry.json",
+    "assets/js/professional-model.js"
   ],
   "items": [
     {
@@ -1966,6 +1967,112 @@
         {
           "href": "/assets/js/publisher-registry.json",
           "label": "Distribution artwork registry"
+        }
+      ]
+    },
+    {
+      "id": "professional:professional",
+      "kind": "Professional",
+      "title": "Professional Funding Preparation Toolkit",
+      "summary": "A local toolkit for brokers, consultants and advisors: prepare, review and hand off a client conversation.",
+      "topic": "professional",
+      "href": "/professional/",
+      "files": []
+    },
+    {
+      "id": "professional:brokers",
+      "kind": "Professional",
+      "title": "Broker Workflow Playbooks",
+      "summary": "Five guided workflows with clear review gates and reusable client communication templates.",
+      "topic": "professional",
+      "href": "/brokers/",
+      "files": []
+    },
+    {
+      "id": "professional:client-preparation",
+      "kind": "Professional",
+      "title": "Client Preparation & Document Requests",
+      "summary": "Build a purpose-specific document request, capital-use worksheet and financing conversation brief.",
+      "topic": "professional",
+      "href": "/client-preparation/",
+      "files": []
+    },
+    {
+      "id": "professional:handoff",
+      "kind": "Professional",
+      "title": "Portable Client Handoff Builder",
+      "summary": "Import an existing preparation package locally and generate a private, reviewable handoff report.",
+      "topic": "professional",
+      "href": "/handoff/",
+      "files": []
+    },
+    {
+      "id": "professional-flow:intake",
+      "kind": "Professional",
+      "title": "Initial intake and scope",
+      "summary": "Establish purpose, timing, records and permission before requesting sensitive information.",
+      "topic": "professional",
+      "href": "/brokers/",
+      "files": [
+        {
+          "href": "/professional/playbooks/intake.md",
+          "label": "Initial intake and scope · Playbook"
+        }
+      ]
+    },
+    {
+      "id": "professional-flow:cash-review",
+      "kind": "Professional",
+      "title": "Cash flow and capacity review",
+      "summary": "Understand timing pressure using reconciled cash assumptions.",
+      "topic": "professional",
+      "href": "/brokers/",
+      "files": [
+        {
+          "href": "/professional/playbooks/cash-review.md",
+          "label": "Cash flow and capacity review · Playbook"
+        }
+      ]
+    },
+    {
+      "id": "professional-flow:records",
+      "kind": "Professional",
+      "title": "Document readiness",
+      "summary": "Collect only relevant records in approved systems.",
+      "topic": "professional",
+      "href": "/brokers/",
+      "files": [
+        {
+          "href": "/professional/playbooks/records.md",
+          "label": "Document readiness · Playbook"
+        }
+      ]
+    },
+    {
+      "id": "professional-flow:research",
+      "kind": "Professional",
+      "title": "Financing conversation",
+      "summary": "Prepare questions about suitable structures without making a lending decision.",
+      "topic": "professional",
+      "href": "/brokers/",
+      "files": [
+        {
+          "href": "/professional/playbooks/research.md",
+          "label": "Financing conversation · Playbook"
+        }
+      ]
+    },
+    {
+      "id": "professional-flow:handoff",
+      "kind": "Professional",
+      "title": "Client handoff and next action",
+      "summary": "Provide a reviewable summary with clearly identified unknowns.",
+      "topic": "professional",
+      "href": "/brokers/",
+      "files": [
+        {
+          "href": "/professional/playbooks/handoff.md",
+          "label": "Client handoff and next action · Playbook"
         }
       ]
     }
@@ -4202,6 +4309,46 @@
       "kind": "Registry",
       "topic": "publisher",
       "href": "/assets/js/publisher-registry.json"
+    },
+    {
+      "id": "/professional/playbooks/intake.md",
+      "title": "Initial intake and scope · Playbook",
+      "summary": "Download Initial intake and scope · Playbook",
+      "kind": "Professional",
+      "topic": "professional",
+      "href": "/professional/playbooks/intake.md"
+    },
+    {
+      "id": "/professional/playbooks/cash-review.md",
+      "title": "Cash flow and capacity review · Playbook",
+      "summary": "Download Cash flow and capacity review · Playbook",
+      "kind": "Professional",
+      "topic": "professional",
+      "href": "/professional/playbooks/cash-review.md"
+    },
+    {
+      "id": "/professional/playbooks/records.md",
+      "title": "Document readiness · Playbook",
+      "summary": "Download Document readiness · Playbook",
+      "kind": "Professional",
+      "topic": "professional",
+      "href": "/professional/playbooks/records.md"
+    },
+    {
+      "id": "/professional/playbooks/research.md",
+      "title": "Financing conversation · Playbook",
+      "summary": "Download Financing conversation · Playbook",
+      "kind": "Professional",
+      "topic": "professional",
+      "href": "/professional/playbooks/research.md"
+    },
+    {
+      "id": "/professional/playbooks/handoff.md",
+      "title": "Client handoff and next action · Playbook",
+      "summary": "Download Client handoff and next action · Playbook",
+      "kind": "Professional",
+      "topic": "professional",
+      "href": "/professional/playbooks/handoff.md"
     }
   ]
 }
