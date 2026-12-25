@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "funding-prep-local": {
+      "command": "node",
+      "args": ["C:/REPLACE-WITH-EXTRACTED-KIT/ai-kit/mcp/server.mjs"]
+    }
+  }
+}

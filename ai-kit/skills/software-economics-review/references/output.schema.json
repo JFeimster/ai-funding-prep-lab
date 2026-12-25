@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "tool-roi output",
+  "type": "object",
+  "properties": {
+    "benefit": {
+      "type": "number"
+    },
+    "net": {
+      "type": "number"
+    },
+    "totalCost": {
+      "type": "number"
+    },
+    "totalBenefit": {
+      "type": "number"
+    },
+    "totalNet": {
+      "type": "number"
+    },
+    "breakEvenHours": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "payback": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "roi": {
+      "type": [
+        "number",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "benefit",
+    "net",
+    "totalCost",
+    "totalBenefit",
+    "totalNet",
+    "breakEvenHours",
+    "payback",
+    "roi"
+  ],
+  "additionalProperties": false
+}

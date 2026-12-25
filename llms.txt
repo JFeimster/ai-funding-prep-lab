@@ -12,4 +12,10 @@
 - [Capability registry](https://ai-funding-prep-lab.vercel.app/developer-kit/capabilities.json): Six local operations, input/output schema references.
 - [Preparation package schema](https://ai-funding-prep-lab.vercel.app/developer-kit/schemas/preparation-package.schema.json): Version 1 package contract.
 
+## AI capabilities
+- [Skills](https://ai-funding-prep-lab.vercel.app/skills/): Portable Agent Skills.
+- [Agents](https://ai-funding-prep-lab.vercel.app/agents/): Reviewed role instructions.
+- [Automation recipes](https://ai-funding-prep-lab.vercel.app/automations/): Human-orchestrated YAML workflows.
+- [AI capability registry](https://ai-funding-prep-lab.vercel.app/ai-kit/registry.json): Local SDK references.
+
 This optional index is a convenience for machine readers, not an indexing or citation guarantee.

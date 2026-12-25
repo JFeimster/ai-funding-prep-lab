@@ -1,0 +1,111 @@
+{
+  "name": "prep_tool_roi",
+  "title": "Software Economics Review",
+  "description": "Model the economics of a software subscription using measured hours and explicit assumptions. Educational only. Time value does not equal guaranteed cash savings or additional revenue.",
+  "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "tool-roi input",
+    "type": "object",
+    "properties": {
+      "cost": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1000000000000
+      },
+      "hours": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 744
+      },
+      "rate": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1000000000000
+      },
+      "setup": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1000000000000
+      },
+      "months": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 60
+      }
+    },
+    "required": [
+      "cost",
+      "hours",
+      "rate",
+      "setup",
+      "months"
+    ],
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "result": {
+        "title": "tool-roi output",
+        "type": "object",
+        "properties": {
+          "benefit": {
+            "type": "number"
+          },
+          "net": {
+            "type": "number"
+          },
+          "totalCost": {
+            "type": "number"
+          },
+          "totalBenefit": {
+            "type": "number"
+          },
+          "totalNet": {
+            "type": "number"
+          },
+          "breakEvenHours": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "payback": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "roi": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "benefit",
+          "net",
+          "totalCost",
+          "totalBenefit",
+          "totalNet",
+          "breakEvenHours",
+          "payback",
+          "roi"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "result"
+    ],
+    "additionalProperties": false
+  },
+  "annotations": {
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false
+  }
+}

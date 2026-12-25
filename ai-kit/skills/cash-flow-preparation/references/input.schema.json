@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "cash-gap input",
+  "type": "object",
+  "properties": {
+    "opening": {
+      "type": "number",
+      "minimum": -1000000000000,
+      "maximum": 1000000000000
+    },
+    "reserve": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1000000000000
+    },
+    "months": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "inflow": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1000000000000
+          },
+          "outflow": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1000000000000
+          }
+        },
+        "required": [
+          "inflow",
+          "outflow"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 12
+    },
+    "receipts": {
+      "type": "number",
+      "minimum": -100,
+      "maximum": 100
+    },
+    "costs": {
+      "type": "number",
+      "minimum": -100,
+      "maximum": 100
+    }
+  },
+  "required": [
+    "opening",
+    "reserve",
+    "months",
+    "receipts",
+    "costs"
+  ],
+  "additionalProperties": false
+}

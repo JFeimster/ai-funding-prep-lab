@@ -1,0 +1,69 @@
+{
+  "provenance": "synthetic",
+  "tool": "document-checklist",
+  "input": {
+    "purpose": "working",
+    "age": "operating",
+    "states": {
+      "objective": "ready",
+      "bank": "review",
+      "pl": "missing"
+    }
+  },
+  "output": [
+    {
+      "id": "objective",
+      "name": "Funding purpose and amount",
+      "detail": "Explain how funds will be used and the desired timing.",
+      "status": "ready"
+    },
+    {
+      "id": "bank",
+      "name": "Recent business bank statements",
+      "detail": "Use original statements; confirm the actual lender’s date range.",
+      "status": "review"
+    },
+    {
+      "id": "pl",
+      "name": "Profit and loss statement",
+      "detail": "Reconcile reporting periods and material figures.",
+      "status": "missing"
+    },
+    {
+      "id": "balance",
+      "name": "Balance sheet",
+      "detail": "Review cash, liabilities and owner equity.",
+      "status": "review"
+    },
+    {
+      "id": "debt",
+      "name": "Current debt schedule",
+      "detail": "Include payment obligations and relevant balances.",
+      "status": "review"
+    },
+    {
+      "id": "tax",
+      "name": "Tax returns / filing records",
+      "detail": "Confirm which business and personal returns the lender requires.",
+      "status": "review"
+    },
+    {
+      "id": "ar",
+      "name": "Accounts receivable and payable",
+      "detail": "Prepare aging reports where relevant.",
+      "status": "review"
+    },
+    {
+      "id": "cash",
+      "name": "Cash flow forecast",
+      "detail": "Document assumptions and repayment timing.",
+      "status": "review"
+    },
+    {
+      "id": "owner",
+      "name": "Entity and ownership documents",
+      "detail": "Prepare documents requested by the lender using an authorized secure channel.",
+      "status": "review"
+    }
+  ]
+}

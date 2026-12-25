@@ -1,0 +1,12 @@
+schemaVersion: 1
+id: "software-economics-review"
+title: "Software Economics Review"
+execution: "human-orchestrated"
+hostedExecution: false
+tool: "tool-roi"
+mcpTool: "prep_tool_roi"
+inputSchema: "../../developer-kit/schemas/tool-roi.input.schema.json"
+outputSchema: "../../developer-kit/schemas/tool-roi.output.schema.json"
+steps: [{"id":"step-1","instruction":"Collect recurring cost and one-time training/setup expense; confirm the evaluation horizon.","requiresHumanReview":true},{"id":"step-2","instruction":"Measure net hours saved after review, rework and adoption time. Ask for a defensible hourly value; distinguish time value from cash savings.","requiresHumanReview":true},{"id":"step-3","instruction":"Run tool-roi on those explicit assumptions. Treat unavailable break-even or payback as not applicable, not zero.","requiresHumanReview":false},{"id":"step-4","instruction":"Compare results against existing software and a realistic lower-adoption case using the same engine. Identify assumptions with the greatest effect.","requiresHumanReview":true},{"id":"step-5","instruction":"Discuss actual budget and pilot measurement before a purchasing decision; do not promise returns.","requiresHumanReview":true}]
+deliverables: ["Recurring modeled net value and horizon economics","Break-even hours, payback and modeled ROI where applicable","Assumptions, sensitivity and pilot measurement plan"]
+boundary: "Time value does not equal guaranteed cash savings or additional revenue."

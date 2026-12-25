@@ -1,0 +1,12 @@
+schemaVersion: 1
+id: "financial-data-safety-review"
+title: "Financial Data Safety Review"
+execution: "human-orchestrated"
+hostedExecution: false
+tool: "data-safety"
+mcpTool: "prep_data_safety"
+inputSchema: "../../developer-kit/schemas/data-safety.input.schema.json"
+outputSchema: "../../developer-kit/schemas/data-safety.output.schema.json"
+steps: [{"id":"step-1","instruction":"Identify the intended data category and approved tool/account without collecting the data itself.","requiresHumanReview":true},{"id":"step-2","instruction":"Confirm current retention, deletion, sharing and training settings with an authorized reviewer; remove unnecessary identifiers.","requiresHumanReview":true},{"id":"step-3","instruction":"Check borrower authorization, least-privilege access and source-record verification. Mark unverified controls unknown rather than yes.","requiresHumanReview":false},{"id":"step-4","instruction":"Call data-safety with the status map. Review unresolved and unknown controls and identify corrective actions before sharing.","requiresHumanReview":true},{"id":"step-5","instruction":"Escalate unresolved policy or consent questions to the responsible reviewer. Keep actual financial records in the approved secure system.","requiresHumanReview":true}]
+deliverables: ["Six controls with confirmed/unresolved/unknown status","Required corrective actions before sharing","Escalation or human review questions"]
+boundary: "A completed checklist is not permission to disclose information or a legal, security or compliance certification."

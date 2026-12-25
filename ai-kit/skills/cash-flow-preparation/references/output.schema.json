@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "cash-gap output",
+  "type": "object",
+  "properties": {
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "month": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 12
+              },
+              "opening": {
+                "type": "number"
+              },
+              "inflow": {
+                "type": "number"
+              },
+              "outflow": {
+                "type": "number"
+              },
+              "balance": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "month",
+              "opening",
+              "inflow",
+              "outflow",
+              "balance"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "maxItems": 12
+        },
+        "lowest": {
+          "type": "number"
+        },
+        "month": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "gap": {
+          "type": "number",
+          "minimum": 0
+        },
+        "reserve": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000000
+        },
+        "ending": {
+          "type": "number"
+        },
+        "openingGap": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "rows",
+        "lowest",
+        "month",
+        "gap",
+        "reserve",
+        "ending",
+        "openingGap"
+      ],
+      "additionalProperties": false
+    },
+    "scenario": {
+      "type": "object",
+      "properties": {
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "month": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 12
+              },
+              "opening": {
+                "type": "number"
+              },
+              "inflow": {
+                "type": "number"
+              },
+              "outflow": {
+                "type": "number"
+              },
+              "balance": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "month",
+              "opening",
+              "inflow",
+              "outflow",
+              "balance"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "maxItems": 12
+        },
+        "lowest": {
+          "type": "number"
+        },
+        "month": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "gap": {
+          "type": "number",
+          "minimum": 0
+        },
+        "reserve": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000000
+        },
+        "ending": {
+          "type": "number"
+        },
+        "openingGap": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "rows",
+        "lowest",
+        "month",
+        "gap",
+        "reserve",
+        "ending",
+        "openingGap"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "baseline",
+    "scenario"
+  ],
+  "additionalProperties": false
+}

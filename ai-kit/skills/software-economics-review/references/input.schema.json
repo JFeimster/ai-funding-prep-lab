@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "tool-roi input",
+  "type": "object",
+  "properties": {
+    "cost": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1000000000000
+    },
+    "hours": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 744
+    },
+    "rate": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1000000000000
+    },
+    "setup": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1000000000000
+    },
+    "months": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 60
+    }
+  },
+  "required": [
+    "cost",
+    "hours",
+    "rate",
+    "setup",
+    "months"
+  ],
+  "additionalProperties": false
+}

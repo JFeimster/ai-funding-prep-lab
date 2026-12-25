@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "financing-explorer output",
+  "type": "object",
+  "properties": {
+    "timing": {
+      "type": "string",
+      "enum": [
+        "Near-term need",
+        "Planned / flexible",
+        "Not yet determined"
+      ]
+    },
+    "structures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "question"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "timing",
+    "structures"
+  ],
+  "additionalProperties": false
+}

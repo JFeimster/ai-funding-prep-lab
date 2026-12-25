@@ -1,0 +1,21 @@
+{
+  "provenance": "synthetic",
+  "tool": "tool-roi",
+  "input": {
+    "cost": 49,
+    "hours": 5,
+    "rate": 35,
+    "setup": 150,
+    "months": 12
+  },
+  "output": {
+    "benefit": 175,
+    "net": 126,
+    "totalCost": 738,
+    "totalBenefit": 2100,
+    "totalNet": 1362,
+    "breakEvenHours": 1.4,
+    "payback": 1.1904761904761905,
+    "roi": 184.55284552845526
+  }
+}

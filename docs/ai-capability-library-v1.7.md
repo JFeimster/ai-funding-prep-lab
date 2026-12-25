@@ -1,0 +1,7 @@
+# AI Capability Library v1.7
+
+The `/skills/`, `/agents/` and `/automations/` pages expose six preparation tasks from the v1.6 developer SDK. `ai-kit/registry.json` is the authored content registry. `scripts/ai-capability-files.mjs` derives six skill directories, agent instructions in MD/TXT/JSON, YAML workflow recipes and MCP-compatible JSON tool definitions. Run `npm run generate:ai` after intentional content changes; `npm run check` and `npm run build` validate generated outputs, protocol calls and deterministic ZIPs.
+
+The original SDK, v1.6 schemas and workspace package version are unchanged. The optional `ai-kit/mcp/server.mjs` is a dependency-free local stdio reference adapter for legacy 2025-11-25 and 2025-06-18 protocol versions. See `ai-kit/README.md` for the smoke test and client configuration example. No hosted endpoint, automatic execution of YAML recipes, plugin installation, financial submission, or paid AI request is introduced. Hosts may log or transmit inputs; use synthetic or authorized minimized summaries.
+
+The production build publishes `downloads/ai-capabilities/ai-capability-kit.zip`, six individual skill ZIPs and a SHA-256 manifest. Each skill ZIP contains the skill directory and three reference files. The full archive additionally contains the original SDK and schemas so it can execute offline with Node.js 20+. Existing resource, developer, publisher and partner downloads remain intact.

@@ -1,0 +1,88 @@
+{
+  "provenance": "synthetic",
+  "tool": "cash-gap",
+  "input": {
+    "opening": 30000,
+    "reserve": 20000,
+    "months": [
+      {
+        "inflow": 65000,
+        "outflow": 80000
+      },
+      {
+        "inflow": 70000,
+        "outflow": 88000
+      },
+      {
+        "inflow": 105000,
+        "outflow": 75000
+      }
+    ],
+    "receipts": -10,
+    "costs": 5
+  },
+  "output": {
+    "baseline": {
+      "rows": [
+        {
+          "month": 1,
+          "opening": 30000,
+          "inflow": 65000,
+          "outflow": 80000,
+          "balance": 15000
+        },
+        {
+          "month": 2,
+          "opening": 15000,
+          "inflow": 70000,
+          "outflow": 88000,
+          "balance": -3000
+        },
+        {
+          "month": 3,
+          "opening": -3000,
+          "inflow": 105000,
+          "outflow": 75000,
+          "balance": 27000
+        }
+      ],
+      "lowest": -3000,
+      "month": 2,
+      "gap": 23000,
+      "reserve": 20000,
+      "ending": 27000,
+      "openingGap": 0
+    },
+    "scenario": {
+      "rows": [
+        {
+          "month": 1,
+          "opening": 30000,
+          "inflow": 58500,
+          "outflow": 84000,
+          "balance": 4500
+        },
+        {
+          "month": 2,
+          "opening": 4500,
+          "inflow": 63000,
+          "outflow": 92400,
+          "balance": -24900
+        },
+        {
+          "month": 3,
+          "opening": -24900,
+          "inflow": 94500,
+          "outflow": 78750,
+          "balance": -9150
+        }
+      ],
+      "lowest": -24900,
+      "month": 2,
+      "gap": 44900,
+      "reserve": 20000,
+      "ending": -9150,
+      "openingGap": 0
+    }
+  }
+}

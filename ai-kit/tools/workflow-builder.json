@@ -1,0 +1,93 @@
+{
+  "name": "prep_workflow_builder",
+  "title": "AI Funding Workflow Design",
+  "description": "Select a practical AI-assisted funding task and produce verification steps and a reusable prompt. Educational only. No live AI model is called by the SDK. Do not imply vendor endorsements, current pricing or guaranteed accuracy.",
+  "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "workflow-builder input",
+    "type": "object",
+    "properties": {
+      "workflow": {
+        "type": "string",
+        "enum": [
+          "analysis",
+          "forecast",
+          "documents",
+          "planning",
+          "research"
+        ]
+      },
+      "mode": {
+        "type": "string",
+        "enum": [
+          "existing",
+          "new",
+          "broker"
+        ]
+      }
+    },
+    "required": [
+      "workflow",
+      "mode"
+    ],
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "result": {
+        "title": "workflow-builder output",
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "tools": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "environment": {
+            "type": "string",
+            "enum": [
+              "Use existing software first",
+              "Evaluate a new tool",
+              "Broker / team processing"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "tools",
+          "steps",
+          "prompt",
+          "environment"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "result"
+    ],
+    "additionalProperties": false
+  },
+  "annotations": {
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false
+  }
+}

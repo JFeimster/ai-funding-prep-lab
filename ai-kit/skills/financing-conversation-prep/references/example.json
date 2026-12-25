@@ -1,0 +1,21 @@
+{
+  "provenance": "synthetic",
+  "tool": "financing-explorer",
+  "input": {
+    "purpose": "working",
+    "timing": "planned"
+  },
+  "output": {
+    "timing": "Planned / flexible",
+    "structures": [
+      {
+        "name": "Business line of credit",
+        "question": "Does draw and repayment timing match collections?"
+      },
+      {
+        "name": "Working capital financing",
+        "question": "What is total cost, payment frequency and effect on cash flow?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "workflow-builder input",
+  "type": "object",
+  "properties": {
+    "workflow": {
+      "type": "string",
+      "enum": [
+        "analysis",
+        "forecast",
+        "documents",
+        "planning",
+        "research"
+      ]
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "existing",
+        "new",
+        "broker"
+      ]
+    }
+  },
+  "required": [
+    "workflow",
+    "mode"
+  ],
+  "additionalProperties": false
+}

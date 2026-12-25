@@ -1,0 +1,12 @@
+schemaVersion: 1
+id: "ai-funding-workflow-design"
+title: "AI Funding Workflow Design"
+execution: "human-orchestrated"
+hostedExecution: false
+tool: "workflow-builder"
+mcpTool: "prep_workflow_builder"
+inputSchema: "../../developer-kit/schemas/workflow-builder.input.schema.json"
+outputSchema: "../../developer-kit/schemas/workflow-builder.output.schema.json"
+steps: [{"id":"step-1","instruction":"Clarify the actual business task and bottleneck; distinguish financial analysis, forecasting, documents, planning and lender research.","requiresHumanReview":true},{"id":"step-2","instruction":"Identify existing software and authorized data environment before suggesting additional tools. Use sanitized facts or synthetic summaries.","requiresHumanReview":true},{"id":"step-3","instruction":"Call workflow-builder to retrieve task-specific tools to investigate, procedure and prompt. Verify current provider features, terms and pricing independently.","requiresHumanReview":false},{"id":"step-4","instruction":"Adapt the prompt only to verified facts and the agreed task. Keep placeholders for missing facts; do not insert private identifiers or unapproved data.","requiresHumanReview":true},{"id":"step-5","instruction":"Add a human review checkpoint and explicit reconciliation steps before using any AI output in a funding discussion.","requiresHumanReview":true}]
+deliverables: ["Task-specific tool options and procedure","Copy-ready sanitized prompt","Verification checkpoints and open questions"]
+boundary: "No live AI model is called by the SDK. Do not imply vendor endorsements, current pricing or guaranteed accuracy."

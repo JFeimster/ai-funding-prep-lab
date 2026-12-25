@@ -1,0 +1,151 @@
+{
+  "name": "prep_data_safety",
+  "title": "Financial Data Safety Review",
+  "description": "Review six data-handling controls before sharing financial or borrower information. Educational only. A completed checklist is not permission to disclose information or a legal, security or compliance certification.",
+  "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "data-safety input",
+    "type": "object",
+    "properties": {
+      "states": {
+        "type": "object",
+        "properties": {
+          "authorization": {
+            "type": "string",
+            "enum": [
+              "unknown",
+              "no",
+              "yes"
+            ]
+          },
+          "policy": {
+            "type": "string",
+            "enum": [
+              "unknown",
+              "no",
+              "yes"
+            ]
+          },
+          "minimize": {
+            "type": "string",
+            "enum": [
+              "unknown",
+              "no",
+              "yes"
+            ]
+          },
+          "consent": {
+            "type": "string",
+            "enum": [
+              "unknown",
+              "no",
+              "yes"
+            ]
+          },
+          "access": {
+            "type": "string",
+            "enum": [
+              "unknown",
+              "no",
+              "yes"
+            ]
+          },
+          "records": {
+            "type": "string",
+            "enum": [
+              "unknown",
+              "no",
+              "yes"
+            ]
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "states"
+    ],
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "result": {
+        "title": "data-safety output",
+        "type": "object",
+        "properties": {
+          "results": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "enum": [
+                    "authorization",
+                    "policy",
+                    "minimize",
+                    "consent",
+                    "access",
+                    "records"
+                  ]
+                },
+                "name": {
+                  "type": "string"
+                },
+                "detail": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "confirmed",
+                    "unresolved",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "name",
+                "detail",
+                "status"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 6,
+            "maxItems": 6
+          },
+          "confirmed": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 6
+          },
+          "unresolved": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 6
+          }
+        },
+        "required": [
+          "results",
+          "confirmed",
+          "unresolved"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "result"
+    ],
+    "additionalProperties": false
+  },
+  "annotations": {
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false
+  }
+}

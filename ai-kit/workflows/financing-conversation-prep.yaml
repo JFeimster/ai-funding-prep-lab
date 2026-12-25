@@ -1,0 +1,12 @@
+schemaVersion: 1
+id: "financing-conversation-prep"
+title: "Financing Conversation Preparation"
+execution: "human-orchestrated"
+hostedExecution: false
+tool: "financing-explorer"
+mcpTool: "prep_financing_explorer"
+inputSchema: "../../developer-kit/schemas/financing-explorer.input.schema.json"
+outputSchema: "../../developer-kit/schemas/financing-explorer.output.schema.json"
+steps: [{"id":"step-1","instruction":"Clarify the intended use of capital and whether timing is near-term, planned or unknown. Do not infer borrower eligibility.","requiresHumanReview":true},{"id":"step-2","instruction":"Call financing-explorer to identify educational structures and questions; do not treat these as product recommendations.","requiresHumanReview":true},{"id":"step-3","instruction":"Request current written provider terms, total cost, repayment frequency, collateral, guarantees, prepayment and required documents.","requiresHumanReview":false},{"id":"step-4","instruction":"Compare terms using verified cash-flow assumptions and downside scenarios; flag unknowns instead of inventing rates or offers.","requiresHumanReview":true},{"id":"step-5","instruction":"Prepare a neutral provider discussion agenda. Any application or financial commitment requires the operator’s separate decision.","requiresHumanReview":true}]
+deliverables: ["Structures to investigate","Provider-specific questions and unanswered terms","Timing considerations and next preparation actions"]
+boundary: "No rate quote, approval probability, individualized credit advice or application submission is performed."

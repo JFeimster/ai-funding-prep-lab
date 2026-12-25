@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "financing-explorer input",
+  "type": "object",
+  "properties": {
+    "purpose": {
+      "type": "string",
+      "enum": [
+        "working",
+        "equipment",
+        "expansion",
+        "acquisition",
+        "startup",
+        "inventory"
+      ]
+    },
+    "timing": {
+      "type": "string",
+      "enum": [
+        "soon",
+        "planned",
+        "unknown"
+      ]
+    }
+  },
+  "required": [
+    "purpose",
+    "timing"
+  ],
+  "additionalProperties": false
+}

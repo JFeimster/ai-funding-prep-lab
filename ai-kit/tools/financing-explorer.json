@@ -1,0 +1,91 @@
+{
+  "name": "prep_financing_explorer",
+  "title": "Financing Conversation Preparation",
+  "description": "Explore financing structures and prepare questions for a provider based on purpose and timing. Educational only. No rate quote, approval probability, individualized credit advice or application submission is performed.",
+  "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "financing-explorer input",
+    "type": "object",
+    "properties": {
+      "purpose": {
+        "type": "string",
+        "enum": [
+          "working",
+          "equipment",
+          "expansion",
+          "acquisition",
+          "startup",
+          "inventory"
+        ]
+      },
+      "timing": {
+        "type": "string",
+        "enum": [
+          "soon",
+          "planned",
+          "unknown"
+        ]
+      }
+    },
+    "required": [
+      "purpose",
+      "timing"
+    ],
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "result": {
+        "title": "financing-explorer output",
+        "type": "object",
+        "properties": {
+          "timing": {
+            "type": "string",
+            "enum": [
+              "Near-term need",
+              "Planned / flexible",
+              "Not yet determined"
+            ]
+          },
+          "structures": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "question": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "name",
+                "question"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "timing",
+          "structures"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "result"
+    ],
+    "additionalProperties": false
+  },
+  "annotations": {
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "provenance": "synthetic",
+  "tool": "data-safety",
+  "input": {
+    "states": {
+      "authorization": "yes",
+      "policy": "unknown",
+      "minimize": "yes"
+    }
+  },
+  "output": {
+    "results": [
+      {
+        "id": "authorization",
+        "name": "Authorized tool and account",
+        "detail": "Confirm that the account and service are approved for this information.",
+        "status": "confirmed"
+      },
+      {
+        "id": "policy",
+        "name": "Retention and training",
+        "detail": "Review retention, deletion, sharing and model-training settings.",
+        "status": "unknown"
+      },
+      {
+        "id": "minimize",
+        "name": "Data minimization",
+        "detail": "Remove unnecessary account numbers, personal identifiers and unrelated information.",
+        "status": "confirmed"
+      },
+      {
+        "id": "consent",
+        "name": "Borrower authorization",
+        "detail": "Confirm permission and applicable organizational data-handling requirements.",
+        "status": "unknown"
+      },
+      {
+        "id": "access",
+        "name": "Access controls",
+        "detail": "Restrict access to people who need it and use approved secure channels.",
+        "status": "unknown"
+      },
+      {
+        "id": "records",
+        "name": "Source verification",
+        "detail": "Keep originals and reconcile calculations before relying on results.",
+        "status": "unknown"
+      }
+    ],
+    "confirmed": 2,
+    "unresolved": 4
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "provenance": "synthetic",
+  "tool": "workflow-builder",
+  "input": {
+    "workflow": "forecast",
+    "mode": "existing"
+  },
+  "output": {
+    "name": "Cash flow forecasting",
+    "tools": [
+      "Existing accounting tools",
+      "QuickBooks / Intuit Intelligence if available",
+      "LivePlan or Fathom for structured planning"
+    ],
+    "steps": [
+      "Start with verified opening cash and historical records.",
+      "Record expected collections, costs and minimum reserve.",
+      "Model baseline and downside scenarios.",
+      "Review timing, repayment obligations and assumptions with a qualified reviewer."
+    ],
+    "prompt": "Using the following verified opening cash, expected inflows and outflows, calculate ending cash month by month. Show the lowest balance and gap against the entered reserve. Compare downside assumptions. Do not treat the gap as a recommended loan amount. Inputs: [sanitized summary].",
+    "environment": "Use existing software first"
+  }
+}

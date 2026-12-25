@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "workflow-builder output",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "prompt": {
+      "type": "string"
+    },
+    "environment": {
+      "type": "string",
+      "enum": [
+        "Use existing software first",
+        "Evaluate a new tool",
+        "Broker / team processing"
+      ]
+    }
+  },
+  "required": [
+    "name",
+    "tools",
+    "steps",
+    "prompt",
+    "environment"
+  ],
+  "additionalProperties": false
+}

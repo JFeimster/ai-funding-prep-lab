@@ -1,0 +1,12 @@
+schemaVersion: 1
+id: "cash-flow-preparation"
+title: "Cash Flow Preparation"
+execution: "human-orchestrated"
+hostedExecution: false
+tool: "cash-gap"
+mcpTool: "prep_cash_gap"
+inputSchema: "../../developer-kit/schemas/cash-gap.input.schema.json"
+outputSchema: "../../developer-kit/schemas/cash-gap.output.schema.json"
+steps: [{"id":"step-1","instruction":"Confirm one currency and reporting basis; reconcile opening cash to source records. Remove duplicate transfers and nonoperating receipts from operating revenue.","requiresHumanReview":true},{"id":"step-2","instruction":"Collect 1–12 months of expected cash receipts and payments, including existing debt obligations. Distinguish invoice dates from cash settlement dates. Ask for missing fields; never silently use zero.","requiresHumanReview":true},{"id":"step-3","instruction":"Record baseline assumptions and explicitly supplied downside receipt and cost percentage changes. Use the cash-gap operation to calculate both cases.","requiresHumanReview":false},{"id":"step-4","instruction":"Check every closing balance against opening balance plus receipts minus payments; reconcile the lowest month and reserve gap to the supplied target.","requiresHumanReview":true},{"id":"step-5","instruction":"Explain opening shortfall separately from projected month-end shortfall. Flag intramonth timing, repayment costs and assumptions that the model does not capture.","requiresHumanReview":true}]
+deliverables: ["Baseline and downside monthly cash balances","Lowest month, reserve gap and opening shortfall","Assumptions, source reconciliation and unresolved questions"]
+boundary: "A reserve gap is not a recommended loan amount; do not estimate approval or invent collections."

@@ -1,0 +1,154 @@
+{
+  "version": "1.7.0",
+  "sourceContract": "../developer-kit/capabilities.json",
+  "sdk": "../assets/js/developer-sdk.js",
+  "execution": "local-sdk",
+  "hostedApi": false,
+  "workflowsAre": "human-orchestrated recipes; no automation runtime",
+  "capabilities": [
+    {
+      "id": "cash-flow-preparation",
+      "tool": "cash-gap",
+      "title": "Cash Flow Preparation",
+      "description": "Build a reconciled monthly baseline and downside reserve-gap analysis from authorized summaries.",
+      "inputs": "Monthly opening cash, reserve target, projected collections/payments, and percentage assumptions.",
+      "procedure": [
+        "Confirm one currency and reporting basis; reconcile opening cash to source records. Remove duplicate transfers and nonoperating receipts from operating revenue.",
+        "Collect 1–12 months of expected cash receipts and payments, including existing debt obligations. Distinguish invoice dates from cash settlement dates. Ask for missing fields; never silently use zero.",
+        "Record baseline assumptions and explicitly supplied downside receipt and cost percentage changes. Use the cash-gap operation to calculate both cases.",
+        "Check every closing balance against opening balance plus receipts minus payments; reconcile the lowest month and reserve gap to the supplied target.",
+        "Explain opening shortfall separately from projected month-end shortfall. Flag intramonth timing, repayment costs and assumptions that the model does not capture."
+      ],
+      "deliverables": [
+        "Baseline and downside monthly cash balances",
+        "Lowest month, reserve gap and opening shortfall",
+        "Assumptions, source reconciliation and unresolved questions"
+      ],
+      "boundary": "A reserve gap is not a recommended loan amount; do not estimate approval or invent collections.",
+      "mcpName": "prep_cash_gap",
+      "inputSchema": "../developer-kit/schemas/cash-gap.input.schema.json",
+      "outputSchema": "../developer-kit/schemas/cash-gap.output.schema.json",
+      "resourceRoute": "/resources/?topic=cash-gap"
+    },
+    {
+      "id": "document-readiness-review",
+      "tool": "document-checklist",
+      "title": "Document Readiness Review",
+      "description": "Prepare a purpose- and stage-specific document inventory without reading or uploading actual documents.",
+      "inputs": "Funding purpose, business stage, and applicable document availability statuses.",
+      "procedure": [
+        "Confirm the funding purpose and whether the business is operating or pre-revenue. Ask the provider for its actual requirements and reporting periods.",
+        "Use the document-checklist operation with an empty states object to determine applicable document IDs. Do not request the contents of bank statements, tax returns or personal IDs.",
+        "Ask the operator to mark only applicable records ready, missing or review; ready means marked available, not verified or accepted.",
+        "Rerun with those statuses; reconcile the checklist to the actual lender request and assign an owner or follow-up outside this tool for missing items.",
+        "Prioritize originals and material reconciliations. Share records only through authorized secure channels, not the agent conversation."
+      ],
+      "deliverables": [
+        "Applicable document inventory and statuses",
+        "Missing or review actions",
+        "Provider-specific requirements still to confirm"
+      ],
+      "boundary": "The checklist is educational preparation, not an eligibility or lender acceptance determination.",
+      "mcpName": "prep_document_checklist",
+      "inputSchema": "../developer-kit/schemas/document-checklist.input.schema.json",
+      "outputSchema": "../developer-kit/schemas/document-checklist.output.schema.json",
+      "resourceRoute": "/resources/?topic=document-checklist"
+    },
+    {
+      "id": "ai-funding-workflow-design",
+      "tool": "workflow-builder",
+      "title": "AI Funding Workflow Design",
+      "description": "Select a practical AI-assisted funding task and produce verification steps and a reusable prompt.",
+      "inputs": "One supported workflow task and environment (existing software, new evaluation, or broker/team).",
+      "procedure": [
+        "Clarify the actual business task and bottleneck; distinguish financial analysis, forecasting, documents, planning and lender research.",
+        "Identify existing software and authorized data environment before suggesting additional tools. Use sanitized facts or synthetic summaries.",
+        "Call workflow-builder to retrieve task-specific tools to investigate, procedure and prompt. Verify current provider features, terms and pricing independently.",
+        "Adapt the prompt only to verified facts and the agreed task. Keep placeholders for missing facts; do not insert private identifiers or unapproved data.",
+        "Add a human review checkpoint and explicit reconciliation steps before using any AI output in a funding discussion."
+      ],
+      "deliverables": [
+        "Task-specific tool options and procedure",
+        "Copy-ready sanitized prompt",
+        "Verification checkpoints and open questions"
+      ],
+      "boundary": "No live AI model is called by the SDK. Do not imply vendor endorsements, current pricing or guaranteed accuracy.",
+      "mcpName": "prep_workflow_builder",
+      "inputSchema": "../developer-kit/schemas/workflow-builder.input.schema.json",
+      "outputSchema": "../developer-kit/schemas/workflow-builder.output.schema.json",
+      "resourceRoute": "/resources/?topic=workflow-builder"
+    },
+    {
+      "id": "software-economics-review",
+      "tool": "tool-roi",
+      "title": "Software Economics Review",
+      "description": "Model the economics of a software subscription using measured hours and explicit assumptions.",
+      "inputs": "Monthly cost, measured monthly hours saved, hourly value, setup cost and integer horizon of 1–60 months.",
+      "procedure": [
+        "Collect recurring cost and one-time training/setup expense; confirm the evaluation horizon.",
+        "Measure net hours saved after review, rework and adoption time. Ask for a defensible hourly value; distinguish time value from cash savings.",
+        "Run tool-roi on those explicit assumptions. Treat unavailable break-even or payback as not applicable, not zero.",
+        "Compare results against existing software and a realistic lower-adoption case using the same engine. Identify assumptions with the greatest effect.",
+        "Discuss actual budget and pilot measurement before a purchasing decision; do not promise returns."
+      ],
+      "deliverables": [
+        "Recurring modeled net value and horizon economics",
+        "Break-even hours, payback and modeled ROI where applicable",
+        "Assumptions, sensitivity and pilot measurement plan"
+      ],
+      "boundary": "Time value does not equal guaranteed cash savings or additional revenue.",
+      "mcpName": "prep_tool_roi",
+      "inputSchema": "../developer-kit/schemas/tool-roi.input.schema.json",
+      "outputSchema": "../developer-kit/schemas/tool-roi.output.schema.json",
+      "resourceRoute": "/resources/?topic=tool-roi"
+    },
+    {
+      "id": "financial-data-safety-review",
+      "tool": "data-safety",
+      "title": "Financial Data Safety Review",
+      "description": "Review six data-handling controls before sharing financial or borrower information.",
+      "inputs": "Statuses (yes, no, unknown) for authorized account, retention/training, minimization, consent, access and verification.",
+      "procedure": [
+        "Identify the intended data category and approved tool/account without collecting the data itself.",
+        "Confirm current retention, deletion, sharing and training settings with an authorized reviewer; remove unnecessary identifiers.",
+        "Check borrower authorization, least-privilege access and source-record verification. Mark unverified controls unknown rather than yes.",
+        "Call data-safety with the status map. Review unresolved and unknown controls and identify corrective actions before sharing.",
+        "Escalate unresolved policy or consent questions to the responsible reviewer. Keep actual financial records in the approved secure system."
+      ],
+      "deliverables": [
+        "Six controls with confirmed/unresolved/unknown status",
+        "Required corrective actions before sharing",
+        "Escalation or human review questions"
+      ],
+      "boundary": "A completed checklist is not permission to disclose information or a legal, security or compliance certification.",
+      "mcpName": "prep_data_safety",
+      "inputSchema": "../developer-kit/schemas/data-safety.input.schema.json",
+      "outputSchema": "../developer-kit/schemas/data-safety.output.schema.json",
+      "resourceRoute": "/resources/?topic=data-safety"
+    },
+    {
+      "id": "financing-conversation-prep",
+      "tool": "financing-explorer",
+      "title": "Financing Conversation Preparation",
+      "description": "Explore financing structures and prepare questions for a provider based on purpose and timing.",
+      "inputs": "Supported use of funds and funding timing category.",
+      "procedure": [
+        "Clarify the intended use of capital and whether timing is near-term, planned or unknown. Do not infer borrower eligibility.",
+        "Call financing-explorer to identify educational structures and questions; do not treat these as product recommendations.",
+        "Request current written provider terms, total cost, repayment frequency, collateral, guarantees, prepayment and required documents.",
+        "Compare terms using verified cash-flow assumptions and downside scenarios; flag unknowns instead of inventing rates or offers.",
+        "Prepare a neutral provider discussion agenda. Any application or financial commitment requires the operator’s separate decision."
+      ],
+      "deliverables": [
+        "Structures to investigate",
+        "Provider-specific questions and unanswered terms",
+        "Timing considerations and next preparation actions"
+      ],
+      "boundary": "No rate quote, approval probability, individualized credit advice or application submission is performed.",
+      "mcpName": "prep_financing_explorer",
+      "inputSchema": "../developer-kit/schemas/financing-explorer.input.schema.json",
+      "outputSchema": "../developer-kit/schemas/financing-explorer.output.schema.json",
+      "resourceRoute": "/resources/?topic=financing-explorer"
+    }
+  ]
+}
