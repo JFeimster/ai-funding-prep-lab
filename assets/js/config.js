@@ -9,5 +9,5 @@ export const config = Object.freeze({
   // Only campaign labels are passed to the existing form. No financial inputs.
   campaignKeys: ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],
   origin: 'https://ai-funding-prep-lab.vercel.app',
-  version: '1.7.0'
+  version: '1.8.0'
 });

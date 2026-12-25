@@ -1,0 +1,12 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+import {scenarioData,scenarioPages} from './scenario-pages.mjs';
+import {scenarioFiles} from '../assets/js/scenario-model.js';
+import {calculate,toolIds,parsePackage} from '../assets/js/developer-sdk.js';
+import {zipFiles,inspectZip} from '../assets/js/zip-store.js';
+const out=new URL('../dist/',import.meta.url),dest=new URL('downloads/scenarios/',out),data=await scenarioData(),hash=b=>createHash('sha256').update(b).digest('hex');
+for(const [p,s] of Object.entries(scenarioPages(data)))assert.equal(await readFile(new URL(p,out),'utf8'),s,'Scenario page mismatch: '+p);
+const all={};for(const r of data.scenarios){const files=scenarioFiles(r);assert.deepEqual(parsePackage(files[r.id+'.json']),r.package);const calls={provenance:'synthetic',scenario:r.id,note:'For local MCP tool invocation tests after client initialization; not an installed workflow. No real data.',calls:toolIds.map((id,i)=>({request:{jsonrpc:'2.0',id:i+1,method:'tools/call',params:{name:data.capabilities.find(c=>c.tool===id).mcpName,arguments:r.package.steps[id]}},expectedResult:calculate(id,r.package.steps[id])}))};Object.assign(all,files,{[r.id+'.mcp.json']:JSON.stringify(calls,null,2)+'\n'});}
+assert.equal(Object.keys(all).length,72);await mkdir(dest,{recursive:true});const manifest={version:'1.8.0',provenance:'synthetic',scenarios:data.scenarios.length,files:[]};for(const [name,content] of Object.entries(all)){await writeFile(new URL(name,dest),content);manifest.files.push({name,bytes:Buffer.byteLength(content),sha256:hash(content)});}
+const bytes=new Uint8Array(await zipFiles(all).arrayBuffer());assert.deepEqual(inspectZip(bytes),Object.keys(all));assert.deepEqual(bytes,new Uint8Array(await zipFiles(all).arrayBuffer()));await writeFile(new URL('scenario-kit.zip',dest),bytes);manifest.archive={name:'scenario-kit.zip',bytes:bytes.length,sha256:hash(bytes),entries:Object.keys(all).length};for(const f of [...manifest.files,manifest.archive]){const b=await readFile(new URL(f.name,dest));assert.equal(b.length,f.bytes);assert.equal(hash(b),f.sha256);}await writeFile(new URL('manifest.json',dest),JSON.stringify(manifest,null,2)+'\n');console.log('v1.8 scenario lab verified: 12 synthetic packages, 15 pages, 72 downloads, 72-entry deterministic CRC-validated ZIP.');

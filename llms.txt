@@ -18,4 +18,10 @@
 - [Automation recipes](https://ai-funding-prep-lab.vercel.app/automations/): Human-orchestrated YAML workflows.
 - [AI capability registry](https://ai-funding-prep-lab.vercel.app/ai-kit/registry.json): Local SDK references.
 
+## Synthetic business examples
+- [Scenario Lab](https://ai-funding-prep-lab.vercel.app/scenarios/): Twelve editable fictional preparation examples.
+- [Industry guides](https://ai-funding-prep-lab.vercel.app/industries/): Sector-specific preparation questions.
+- [Illustrative cases](https://ai-funding-prep-lab.vercel.app/case-studies/): Modeled outcomes, not customer results.
+- [Scenario registry](https://ai-funding-prep-lab.vercel.app/assets/js/scenario-registry.json): Canonical synthetic version 1 packages.
+
 This optional index is a convenience for machine readers, not an indexing or citation guarantee.

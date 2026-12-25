@@ -1,0 +1,902 @@
+{
+  "version": "1.8.0",
+  "provenance": "synthetic",
+  "scenarios": [
+    {
+      "id": "trucking-logistics",
+      "industry": "Trucking & logistics",
+      "title": "Delayed freight settlements and fleet maintenance",
+      "context": "A fictional three-truck carrier pays fuel, drivers and maintenance before brokers settle invoices. A repair and slower collections compress available cash.",
+      "assumptions": [
+        "Month 1 includes a scheduled repair; month 2 retains elevated operating costs; month 3 assumes receivables settle. Outflows include existing truck payments.",
+        "All figures are fictional USD estimates over three months. The scenario applies the same percentage change to every month. Software ROI inputs are hypothetical measured-time assumptions, not vendor pricing or realized savings. Document and safety statuses are illustrative; no real records were reviewed."
+      ],
+      "records": "Reconcile settlement dates and fuel-card charges; request aging of unpaid loads; document repair quotes and existing equipment debt.",
+      "guide": "Compare cash collection dates against fuel, payroll and maintenance due dates before discussing working-capital structures.",
+      "package": {
+        "schemaVersion": 1,
+        "provenance": "synthetic",
+        "steps": {
+          "cash-gap": {
+            "opening": 32000,
+            "reserve": 20000,
+            "months": [
+              {
+                "inflow": 52000,
+                "outflow": 63000
+              },
+              {
+                "inflow": 56000,
+                "outflow": 62000
+              },
+              {
+                "inflow": 76000,
+                "outflow": 58000
+              }
+            ],
+            "receipts": -12,
+            "costs": 8
+          },
+          "document-checklist": {
+            "purpose": "working",
+            "age": "operating",
+            "states": {
+              "objective": "ready",
+              "owner": "review",
+              "cash": "review",
+              "bank": "review",
+              "pl": "missing"
+            }
+          },
+          "workflow-builder": {
+            "workflow": "forecast",
+            "mode": "broker"
+          },
+          "tool-roi": {
+            "cost": 89,
+            "hours": 6,
+            "rate": 38,
+            "setup": 240,
+            "months": 12
+          },
+          "data-safety": {
+            "states": {
+              "authorization": "unknown",
+              "policy": "unknown",
+              "minimize": "yes",
+              "consent": "unknown",
+              "access": "unknown",
+              "records": "unknown"
+            }
+          },
+          "financing-explorer": {
+            "purpose": "working",
+            "timing": "soon"
+          }
+        }
+      }
+    },
+    {
+      "id": "construction-contractor",
+      "industry": "Construction contractor",
+      "title": "Mobilization before progress payments",
+      "context": "A fictional commercial subcontractor starts two jobs, pays labor and materials weekly, and receives progress payments later. Retainage is excluded from immediate receipts.",
+      "assumptions": [
+        "Month 1 includes mobilization and material deposits; month 2 reflects payroll and subcontractors; month 3 assumes approved progress billing clears.",
+        "All figures are fictional USD estimates over three months. The scenario applies the same percentage change to every month. Software ROI inputs are hypothetical measured-time assumptions, not vendor pricing or realized savings. Document and safety statuses are illustrative; no real records were reviewed."
+      ],
+      "records": "Verify signed contracts, progress-billing schedule, retainage and payables; reconcile payroll and supplier commitments.",
+      "guide": "Review payment timing and bid assumptions before comparing a revolving line with other working-capital categories.",
+      "package": {
+        "schemaVersion": 1,
+        "provenance": "synthetic",
+        "steps": {
+          "cash-gap": {
+            "opening": 48000,
+            "reserve": 30000,
+            "months": [
+              {
+                "inflow": 68000,
+                "outflow": 105000
+              },
+              {
+                "inflow": 105000,
+                "outflow": 121000
+              },
+              {
+                "inflow": 162000,
+                "outflow": 98000
+              }
+            ],
+            "receipts": -15,
+            "costs": 10
+          },
+          "document-checklist": {
+            "purpose": "working",
+            "age": "operating",
+            "states": {
+              "objective": "ready",
+              "owner": "review",
+              "cash": "review",
+              "bank": "review",
+              "pl": "missing"
+            }
+          },
+          "workflow-builder": {
+            "workflow": "forecast",
+            "mode": "existing"
+          },
+          "tool-roi": {
+            "cost": 75,
+            "hours": 8,
+            "rate": 45,
+            "setup": 300,
+            "months": 12
+          },
+          "data-safety": {
+            "states": {
+              "authorization": "unknown",
+              "policy": "unknown",
+              "minimize": "yes",
+              "consent": "unknown",
+              "access": "unknown",
+              "records": "unknown"
+            }
+          },
+          "financing-explorer": {
+            "purpose": "working",
+            "timing": "soon"
+          }
+        }
+      }
+    },
+    {
+      "id": "ecommerce-dtc",
+      "industry": "E-commerce / DTC",
+      "title": "Inventory orders before seasonal sales",
+      "context": "A fictional direct-to-consumer store orders inventory in advance of a seasonal campaign while platform payouts and returns affect actual cash.",
+      "assumptions": [
+        "Month 1 includes purchase-order deposits; month 2 includes advertising and freight; month 3 assumes campaign collections net of returns.",
+        "All figures are fictional USD estimates over three months. The scenario applies the same percentage change to every month. Software ROI inputs are hypothetical measured-time assumptions, not vendor pricing or realized savings. Document and safety statuses are illustrative; no real records were reviewed."
+      ],
+      "records": "Reconcile marketplace settlements, returns, chargebacks and inventory aging; obtain supplier payment terms and fulfillment costs.",
+      "guide": "Compare inventory turnover and repayment timing rather than using projected gross sales as available cash.",
+      "package": {
+        "schemaVersion": 1,
+        "provenance": "synthetic",
+        "steps": {
+          "cash-gap": {
+            "opening": 75000,
+            "reserve": 40000,
+            "months": [
+              {
+                "inflow": 95000,
+                "outflow": 155000
+              },
+              {
+                "inflow": 115000,
+                "outflow": 144000
+              },
+              {
+                "inflow": 205000,
+                "outflow": 125000
+              }
+            ],
+            "receipts": -18,
+            "costs": 7
+          },
+          "document-checklist": {
+            "purpose": "inventory",
+            "age": "operating",
+            "states": {
+              "objective": "ready",
+              "owner": "review",
+              "cash": "review",
+              "bank": "review",
+              "pl": "missing",
+              "inventory": "review"
+            }
+          },
+          "workflow-builder": {
+            "workflow": "planning",
+            "mode": "existing"
+          },
+          "tool-roi": {
+            "cost": 129,
+            "hours": 12,
+            "rate": 40,
+            "setup": 450,
+            "months": 12
+          },
+          "data-safety": {
+            "states": {
+              "authorization": "unknown",
+              "policy": "unknown",
+              "minimize": "yes",
+              "consent": "unknown",
+              "access": "unknown",
+              "records": "unknown"
+            }
+          },
+          "financing-explorer": {
+            "purpose": "inventory",
+            "timing": "planned"
+          }
+        }
+      }
+    },
+    {
+      "id": "restaurant",
+      "industry": "Restaurant",
+      "title": "Equipment repair during a slow season",
+      "context": "A fictional neighborhood restaurant faces refrigeration replacement during a slower trading period. Rent, payroll, vendors and existing payments continue.",
+      "assumptions": [
+        "Month 1 includes an equipment-related cash expense; months 2–3 assume no additional major repair; receipts reflect expected deposits, not menu revenue.",
+        "All figures are fictional USD estimates over three months. The scenario applies the same percentage change to every month. Software ROI inputs are hypothetical measured-time assumptions, not vendor pricing or realized savings. Document and safety statuses are illustrative; no real records were reviewed."
+      ],
+      "records": "Gather equipment quote, merchant settlement records, labor schedules and vendor invoices; confirm lease and existing obligations.",
+      "guide": "Separate equipment useful life from short-term liquidity needs and compare actual repayment obligations.",
+      "package": {
+        "schemaVersion": 1,
+        "provenance": "synthetic",
+        "steps": {
+          "cash-gap": {
+            "opening": 26000,
+            "reserve": 18000,
+            "months": [
+              {
+                "inflow": 65000,
+                "outflow": 79000
+              },
+              {
+                "inflow": 70000,
+                "outflow": 73000
+              },
+              {
+                "inflow": 86000,
+                "outflow": 69000
+              }
+            ],
+            "receipts": -10,
+            "costs": 6
+          },
+          "document-checklist": {
+            "purpose": "equipment",
+            "age": "operating",
+            "states": {
+              "objective": "ready",
+              "owner": "review",
+              "cash": "review",
+              "bank": "review",
+              "pl": "missing",
+              "quote": "review"
+            }
+          },
+          "workflow-builder": {
+            "workflow": "forecast",
+            "mode": "existing"
+          },
+          "tool-roi": {
+            "cost": 49,
+            "hours": 4,
+            "rate": 30,
+            "setup": 150,
+            "months": 12
+          },
+          "data-safety": {
+            "states": {
+              "authorization": "unknown",
+              "policy": "unknown",
+              "minimize": "yes",
+              "consent": "unknown",
+              "access": "unknown",
+              "records": "unknown"
+            }
+          },
+          "financing-explorer": {
+            "purpose": "equipment",
+            "timing": "soon"
+          }
+        }
+      }
+    },
+    {
+      "id": "independent-contractor",
+      "industry": "Independent contractor / gig worker",
+      "title": "Irregular client payments and operating expenses",
+      "context": "A fictional self-employed delivery and freelance operator has uneven client deposits and vehicle costs. Household spending is excluded from the business model.",
+      "assumptions": [
+        "Month 1 includes vehicle maintenance; month 2 assumes a delayed invoice; month 3 assumes that invoice clears. Business and personal cash are not combined.",
+        "All figures are fictional USD estimates over three months. The scenario applies the same percentage change to every month. Software ROI inputs are hypothetical measured-time assumptions, not vendor pricing or realized savings. Document and safety statuses are illustrative; no real records were reviewed."
+      ],
+      "records": "Reconcile platform statements, business receipts, mileage and tax reserves; distinguish transfers from earned revenue.",
+      "guide": "Review realistic cash availability and total payment obligations; provider requirements vary for self-employed applicants.",
+      "package": {
+        "schemaVersion": 1,
+        "provenance": "synthetic",
+        "steps": {
+          "cash-gap": {
+            "opening": 6500,
+            "reserve": 4000,
+            "months": [
+              {
+                "inflow": 4500,
+                "outflow": 7200
+              },
+              {
+                "inflow": 5800,
+                "outflow": 6100
+              },
+              {
+                "inflow": 9600,
+                "outflow": 5700
+              }
+            ],
+            "receipts": -20,
+            "costs": 5
+          },
+          "document-checklist": {
+            "purpose": "working",
+            "age": "operating",
+            "states": {
+              "objective": "ready",
+              "owner": "review",
+              "cash": "review",
+              "bank": "review",
+              "pl": "missing"
+            }
+          },
+          "workflow-builder": {
+            "workflow": "analysis",
+            "mode": "existing"
+          },
+          "tool-roi": {
+            "cost": 19,
+            "hours": 2,
+            "rate": 25,
+            "setup": 40,
+            "months": 12
+          },
+          "data-safety": {
+            "states": {
+              "authorization": "unknown",
+              "policy": "unknown",
+              "minimize": "yes",
+              "consent": "unknown",
+              "access": "unknown",
+              "records": "unknown"
+            }
+          },
+          "financing-explorer": {
+            "purpose": "working",
+            "timing": "soon"
+          }
+        }
+      }
+    },
+    {
+      "id": "professional-services",
+      "industry": "Professional services",
+      "title": "Hiring before client invoices settle",
+      "context": "A fictional consulting firm adds two employees for contracted work while clients pay on longer terms. Payroll precedes collections.",
+      "assumptions": [
+        "Outflows include employer payroll costs and existing debt; month 3 assumes milestone collection, not a guaranteed contract conversion.",
+        "All figures are fictional USD estimates over three months. The scenario applies the same percentage change to every month. Software ROI inputs are hypothetical measured-time assumptions, not vendor pricing or realized savings. Document and safety statuses are illustrative; no real records were reviewed."
+      ],
+      "records": "Check contract start dates, utilization, payroll commitments and receivable aging; separate signed work from pipeline.",
+      "guide": "Test whether downside collections cover the new payroll and any proposed debt before discussing growth capital.",
+      "package": {
+        "schemaVersion": 1,
+        "provenance": "synthetic",
+        "steps": {
+          "cash-gap": {
+            "opening": 55000,
+            "reserve": 35000,
+            "months": [
+              {
+                "inflow": 84000,
+                "outflow": 98000
+              },
+              {
+                "inflow": 92000,
+                "outflow": 109000
+              },
+              {
+                "inflow": 132000,
+                "outflow": 104000
+              }
+            ],
+            "receipts": -15,
+            "costs": 8
+          },
+          "document-checklist": {
+            "purpose": "expansion",
+            "age": "operating",
+            "states": {
+              "objective": "ready",
+              "owner": "review",
+              "cash": "review",
+              "bank": "review",
+              "pl": "missing",
+              "plan": "review"
+            }
+          },
+          "workflow-builder": {
+            "workflow": "planning",
+            "mode": "existing"
+          },
+          "tool-roi": {
+            "cost": 85,
+            "hours": 9,
+            "rate": 65,
+            "setup": 400,
+            "months": 12
+          },
+          "data-safety": {
+            "states": {
+              "authorization": "unknown",
+              "policy": "unknown",
+              "minimize": "yes",
+              "consent": "unknown",
+              "access": "unknown",
+              "records": "unknown"
+            }
+          },
+          "financing-explorer": {
+            "purpose": "expansion",
+            "timing": "planned"
+          }
+        }
+      }
+    },
+    {
+      "id": "b2b-saas",
+      "industry": "B2B SaaS",
+      "title": "Growth spending and cash runway",
+      "context": "A fictional subscription software business invests in engineering and acquisition. Monthly recurring revenue is not interchangeable with cash collections.",
+      "assumptions": [
+        "Receipts assume subscription cash deposits; payments include payroll, hosting, acquisition and debt. No future fundraise proceeds are included.",
+        "All figures are fictional USD estimates over three months. The scenario applies the same percentage change to every month. Software ROI inputs are hypothetical measured-time assumptions, not vendor pricing or realized savings. Document and safety statuses are illustrative; no real records were reviewed."
+      ],
+      "records": "Reconcile recurring revenue to bank collections, churn, deferred revenue and burn; distinguish committed expenses from optional spend.",
+      "guide": "Compare cash runway under downside assumptions and evaluate financing repayment terms separately from growth targets.",
+      "package": {
+        "schemaVersion": 1,
+        "provenance": "synthetic",
+        "steps": {
+          "cash-gap": {
+            "opening": 180000,
+            "reserve": 90000,
+            "months": [
+              {
+                "inflow": 85000,
+                "outflow": 128000
+              },
+              {
+                "inflow": 91000,
+                "outflow": 137000
+              },
+              {
+                "inflow": 101000,
+                "outflow": 142000
+              }
+            ],
+            "receipts": -15,
+            "costs": 10
+          },
+          "document-checklist": {
+            "purpose": "expansion",
+            "age": "operating",
+            "states": {
+              "objective": "ready",
+              "owner": "review",
+              "cash": "review",
+              "bank": "review",
+              "pl": "missing",
+              "plan": "review"
+            }
+          },
+          "workflow-builder": {
+            "workflow": "planning",
+            "mode": "existing"
+          },
+          "tool-roi": {
+            "cost": 190,
+            "hours": 14,
+            "rate": 75,
+            "setup": 800,
+            "months": 12
+          },
+          "data-safety": {
+            "states": {
+              "authorization": "unknown",
+              "policy": "unknown",
+              "minimize": "yes",
+              "consent": "unknown",
+              "access": "unknown",
+              "records": "unknown"
+            }
+          },
+          "financing-explorer": {
+            "purpose": "expansion",
+            "timing": "planned"
+          }
+        }
+      }
+    },
+    {
+      "id": "business-acquisition",
+      "industry": "Business acquisition",
+      "title": "Purchase preparation and transition liquidity",
+      "context": "A fictional acquisition team models a potential target after closing, using assumed operating receipts and transition payments. This is not a completed transaction or approved deal.",
+      "assumptions": [
+        "Opening cash is a hypothetical post-close operating balance; purchase price and acquisition financing are not modeled. Transition spending and existing operating obligations are included.",
+        "All figures are fictional USD estimates over three months. The scenario applies the same percentage change to every month. Software ROI inputs are hypothetical measured-time assumptions, not vendor pricing or realized savings. Document and safety statuses are illustrative; no real records were reviewed."
+      ],
+      "records": "Obtain seller financials, purchase terms, due diligence, working-capital assumptions and independent verification; separately model acquisition debt and closing costs.",
+      "guide": "Use the cash flow model as a question generator; verify current lender requirements, buyer contribution and transaction structure.",
+      "package": {
+        "schemaVersion": 1,
+        "provenance": "synthetic",
+        "steps": {
+          "cash-gap": {
+            "opening": 150000,
+            "reserve": 80000,
+            "months": [
+              {
+                "inflow": 90000,
+                "outflow": 135000
+              },
+              {
+                "inflow": 100000,
+                "outflow": 130000
+              },
+              {
+                "inflow": 112000,
+                "outflow": 98000
+              }
+            ],
+            "receipts": -20,
+            "costs": 12
+          },
+          "document-checklist": {
+            "purpose": "acquisition",
+            "age": "operating",
+            "states": {
+              "objective": "ready",
+              "owner": "review",
+              "cash": "review",
+              "bank": "review",
+              "pl": "missing",
+              "deal": "missing",
+              "plan": "review"
+            }
+          },
+          "workflow-builder": {
+            "workflow": "research",
+            "mode": "broker"
+          },
+          "tool-roi": {
+            "cost": 99,
+            "hours": 8,
+            "rate": 60,
+            "setup": 300,
+            "months": 12
+          },
+          "data-safety": {
+            "states": {
+              "authorization": "unknown",
+              "policy": "unknown",
+              "minimize": "yes",
+              "consent": "unknown",
+              "access": "unknown",
+              "records": "unknown"
+            }
+          },
+          "financing-explorer": {
+            "purpose": "acquisition",
+            "timing": "planned"
+          }
+        }
+      }
+    },
+    {
+      "id": "retail-business",
+      "industry": "Retail business",
+      "title": "Seasonal stock purchases before collections",
+      "context": "A fictional specialty retailer buys holiday merchandise ahead of sales and faces fixed rent and staff costs.",
+      "assumptions": [
+        "Month 1 includes inventory deposits; month 2 includes remaining supplier payments; month 3 assumes sales convert to collected cash net of returns.",
+        "All figures are fictional USD estimates over three months. The scenario applies the same percentage change to every month. Software ROI inputs are hypothetical measured-time assumptions, not vendor pricing or realized savings. Document and safety statuses are illustrative; no real records were reviewed."
+      ],
+      "records": "Validate sales and settlement timing, inventory counts, vendor terms and markdown assumptions; reconcile card deposits.",
+      "guide": "Compare repayment frequency to the seasonal cash cycle, not just the peak-month revenue forecast.",
+      "package": {
+        "schemaVersion": 1,
+        "provenance": "synthetic",
+        "steps": {
+          "cash-gap": {
+            "opening": 42000,
+            "reserve": 26000,
+            "months": [
+              {
+                "inflow": 73000,
+                "outflow": 105000
+              },
+              {
+                "inflow": 88000,
+                "outflow": 92000
+              },
+              {
+                "inflow": 142000,
+                "outflow": 85000
+              }
+            ],
+            "receipts": -14,
+            "costs": 9
+          },
+          "document-checklist": {
+            "purpose": "inventory",
+            "age": "operating",
+            "states": {
+              "objective": "ready",
+              "owner": "review",
+              "cash": "review",
+              "bank": "review",
+              "pl": "missing",
+              "inventory": "review"
+            }
+          },
+          "workflow-builder": {
+            "workflow": "forecast",
+            "mode": "existing"
+          },
+          "tool-roi": {
+            "cost": 59,
+            "hours": 5,
+            "rate": 32,
+            "setup": 180,
+            "months": 12
+          },
+          "data-safety": {
+            "states": {
+              "authorization": "unknown",
+              "policy": "unknown",
+              "minimize": "yes",
+              "consent": "unknown",
+              "access": "unknown",
+              "records": "unknown"
+            }
+          },
+          "financing-explorer": {
+            "purpose": "inventory",
+            "timing": "planned"
+          }
+        }
+      }
+    },
+    {
+      "id": "manufacturing",
+      "industry": "Manufacturing",
+      "title": "Equipment and production ramp-up",
+      "context": "A fictional small manufacturer prepares to add machinery for an existing order pipeline. Installation and production ramp-up consume cash.",
+      "assumptions": [
+        "Month 1 includes setup and deposits; month 2 includes increased materials and labor; month 3 assumes shipments convert to collections. New proposed debt is excluded.",
+        "All figures are fictional USD estimates over three months. The scenario applies the same percentage change to every month. Software ROI inputs are hypothetical measured-time assumptions, not vendor pricing or realized savings. Document and safety statuses are illustrative; no real records were reviewed."
+      ],
+      "records": "Obtain machine quote, installation timeline, customer orders, production capacity, collateral records and current debt schedule.",
+      "guide": "Model additional financing payments separately and check downtime, collection delays and reserve policy before committing.",
+      "package": {
+        "schemaVersion": 1,
+        "provenance": "synthetic",
+        "steps": {
+          "cash-gap": {
+            "opening": 125000,
+            "reserve": 70000,
+            "months": [
+              {
+                "inflow": 140000,
+                "outflow": 198000
+              },
+              {
+                "inflow": 152000,
+                "outflow": 174000
+              },
+              {
+                "inflow": 198000,
+                "outflow": 156000
+              }
+            ],
+            "receipts": -12,
+            "costs": 12
+          },
+          "document-checklist": {
+            "purpose": "equipment",
+            "age": "operating",
+            "states": {
+              "objective": "ready",
+              "owner": "review",
+              "cash": "review",
+              "bank": "review",
+              "pl": "missing",
+              "quote": "review"
+            }
+          },
+          "workflow-builder": {
+            "workflow": "planning",
+            "mode": "broker"
+          },
+          "tool-roi": {
+            "cost": 150,
+            "hours": 12,
+            "rate": 55,
+            "setup": 650,
+            "months": 12
+          },
+          "data-safety": {
+            "states": {
+              "authorization": "unknown",
+              "policy": "unknown",
+              "minimize": "yes",
+              "consent": "unknown",
+              "access": "unknown",
+              "records": "unknown"
+            }
+          },
+          "financing-explorer": {
+            "purpose": "equipment",
+            "timing": "planned"
+          }
+        }
+      }
+    },
+    {
+      "id": "healthcare-practice",
+      "industry": "Healthcare practice",
+      "title": "Reimbursement delays and equipment",
+      "context": "A fictional outpatient practice faces equipment expenditure while insurance collections lag. No patient-level information is used.",
+      "assumptions": [
+        "Month 1 includes an equipment deposit; month 2 assumes slower reimbursements; month 3 assumes a portion of aged receivables clears. Payments include staffing and rent.",
+        "All figures are fictional USD estimates over three months. The scenario applies the same percentage change to every month. Software ROI inputs are hypothetical measured-time assumptions, not vendor pricing or realized savings. Document and safety statuses are illustrative; no real records were reviewed."
+      ],
+      "records": "Use aggregate reimbursement and aging reports, vendor quotes and cash statements; exclude patient identifiers and protected health information.",
+      "guide": "Ask about repayment timing, equipment terms and existing obligations using only authorized aggregate financial data.",
+      "package": {
+        "schemaVersion": 1,
+        "provenance": "synthetic",
+        "steps": {
+          "cash-gap": {
+            "opening": 64000,
+            "reserve": 40000,
+            "months": [
+              {
+                "inflow": 98000,
+                "outflow": 132000
+              },
+              {
+                "inflow": 105000,
+                "outflow": 118000
+              },
+              {
+                "inflow": 155000,
+                "outflow": 112000
+              }
+            ],
+            "receipts": -18,
+            "costs": 6
+          },
+          "document-checklist": {
+            "purpose": "equipment",
+            "age": "operating",
+            "states": {
+              "objective": "ready",
+              "owner": "review",
+              "cash": "review",
+              "bank": "review",
+              "pl": "missing",
+              "quote": "review"
+            }
+          },
+          "workflow-builder": {
+            "workflow": "forecast",
+            "mode": "existing"
+          },
+          "tool-roi": {
+            "cost": 115,
+            "hours": 7,
+            "rate": 50,
+            "setup": 350,
+            "months": 12
+          },
+          "data-safety": {
+            "states": {
+              "authorization": "unknown",
+              "policy": "unknown",
+              "minimize": "yes",
+              "consent": "unknown",
+              "access": "unknown",
+              "records": "unknown"
+            }
+          },
+          "financing-explorer": {
+            "purpose": "equipment",
+            "timing": "soon"
+          }
+        }
+      }
+    },
+    {
+      "id": "startup",
+      "industry": "Startup",
+      "title": "Pre-revenue setup and runway",
+      "context": "A fictional new service company uses initial owner capital for setup, then assumes modest collections as customers begin paying. No additional investor funds or loan proceeds are assumed.",
+      "assumptions": [
+        "Months 1–3 include setup, staffing and acquisition costs. Expected receipts are unverified assumptions rather than contracted sales.",
+        "All figures are fictional USD estimates over three months. The scenario applies the same percentage change to every month. Software ROI inputs are hypothetical measured-time assumptions, not vendor pricing or realized savings. Document and safety statuses are illustrative; no real records were reviewed."
+      ],
+      "records": "Document owner funding, business plan, vendor quotes, expense commitments and milestones; distinguish forecast assumptions from verified results.",
+      "guide": "Evaluate runway and alternative operating plans; confirm actual startup-oriented program requirements without assuming approval.",
+      "package": {
+        "schemaVersion": 1,
+        "provenance": "synthetic",
+        "steps": {
+          "cash-gap": {
+            "opening": 55000,
+            "reserve": 25000,
+            "months": [
+              {
+                "inflow": 0,
+                "outflow": 18000
+              },
+              {
+                "inflow": 5000,
+                "outflow": 22000
+              },
+              {
+                "inflow": 12000,
+                "outflow": 26000
+              }
+            ],
+            "receipts": -30,
+            "costs": 10
+          },
+          "document-checklist": {
+            "purpose": "startup",
+            "age": "startup",
+            "states": {
+              "objective": "ready",
+              "owner": "review",
+              "cash": "review",
+              "plan": "review"
+            }
+          },
+          "workflow-builder": {
+            "workflow": "planning",
+            "mode": "existing"
+          },
+          "tool-roi": {
+            "cost": 39,
+            "hours": 3,
+            "rate": 35,
+            "setup": 120,
+            "months": 12
+          },
+          "data-safety": {
+            "states": {
+              "authorization": "unknown",
+              "policy": "unknown",
+              "minimize": "yes",
+              "consent": "unknown",
+              "access": "unknown",
+              "records": "unknown"
+            }
+          },
+          "financing-explorer": {
+            "purpose": "startup",
+            "timing": "planned"
+          }
+        }
+      }
+    }
+  ]
+}
