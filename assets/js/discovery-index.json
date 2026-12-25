@@ -1,0 +1,4207 @@
+{
+  "version": "1.9.0",
+  "derivedFrom": [
+    "assets/js/catalog.json",
+    "assets/js/resource-library.json",
+    "developer-kit/capabilities.json",
+    "ai-kit/registry.json",
+    "assets/js/scenario-registry.json",
+    "assets/js/publisher-registry.json"
+  ],
+  "items": [
+    {
+      "id": "tool:cash-gap",
+      "kind": "Tool",
+      "title": "Cash Gap & Scenario Planner",
+      "summary": "Model monthly cash balances, compare a downside scenario and identify a potential reserve shortfall.",
+      "topic": "cash-gap",
+      "href": "/cash-gap/",
+      "files": []
+    },
+    {
+      "id": "tool:document-checklist",
+      "kind": "Tool",
+      "title": "Lender-Ready Document Checklist",
+      "summary": "Build a tailored preparation checklist and mark available, missing or unreviewed documents.",
+      "topic": "document-checklist",
+      "href": "/document-checklist/",
+      "files": []
+    },
+    {
+      "id": "tool:workflow-builder",
+      "kind": "Tool",
+      "title": "AI Funding Workflow Builder",
+      "summary": "Select a business task and get a practical tool stack, verification steps and a reusable AI prompt.",
+      "topic": "workflow-builder",
+      "href": "/workflow-builder/",
+      "files": []
+    },
+    {
+      "id": "tool:tool-roi",
+      "kind": "Tool",
+      "title": "AI Tool Subscription ROI Calculator",
+      "summary": "Estimate subscription economics using measured hours saved, setup costs and your own labor-value assumptions.",
+      "topic": "tool-roi",
+      "href": "/tool-roi/",
+      "files": []
+    },
+    {
+      "id": "tool:data-safety",
+      "kind": "Tool",
+      "title": "AI Financial Data Safety Checker",
+      "summary": "Review authorization, retention, privacy and source-verification controls before sharing financial information.",
+      "topic": "data-safety",
+      "href": "/data-safety/",
+      "files": []
+    },
+    {
+      "id": "tool:financing-explorer",
+      "kind": "Tool",
+      "title": "Financing Structure Explorer",
+      "summary": "Explore financing categories and prepare questions based on the intended use of capital.",
+      "topic": "financing-explorer",
+      "href": "/financing-explorer/",
+      "files": []
+    },
+    {
+      "id": "resource:cash-flow-worksheet",
+      "kind": "Template",
+      "title": "Monthly cash flow worksheet",
+      "summary": "Organize verified receipts, payments and reserve targets before modeling a cash gap.",
+      "topic": "cash-gap",
+      "href": "/templates/?topic=cash-gap",
+      "files": [
+        {
+          "href": "/downloads/preparation/cash-flow-worksheet.md",
+          "label": "Monthly cash flow worksheet · MD"
+        },
+        {
+          "href": "/downloads/preparation/cash-flow-worksheet.txt",
+          "label": "Monthly cash flow worksheet · TXT"
+        },
+        {
+          "href": "/downloads/preparation/cash-flow-worksheet.json",
+          "label": "Monthly cash flow worksheet · JSON"
+        },
+        {
+          "href": "/downloads/preparation/cash-flow-worksheet.yaml",
+          "label": "Monthly cash flow worksheet · YAML"
+        },
+        {
+          "href": "/downloads/preparation/cash-flow-worksheet.csv",
+          "label": "Monthly cash flow worksheet · CSV"
+        }
+      ]
+    },
+    {
+      "id": "resource:document-inventory",
+      "kind": "Template",
+      "title": "Funding document inventory",
+      "summary": "Track what is available, missing, outdated or awaiting verification.",
+      "topic": "document-checklist",
+      "href": "/templates/?topic=document-checklist",
+      "files": [
+        {
+          "href": "/downloads/preparation/document-inventory.md",
+          "label": "Funding document inventory · MD"
+        },
+        {
+          "href": "/downloads/preparation/document-inventory.txt",
+          "label": "Funding document inventory · TXT"
+        },
+        {
+          "href": "/downloads/preparation/document-inventory.json",
+          "label": "Funding document inventory · JSON"
+        },
+        {
+          "href": "/downloads/preparation/document-inventory.yaml",
+          "label": "Funding document inventory · YAML"
+        },
+        {
+          "href": "/downloads/preparation/document-inventory.csv",
+          "label": "Funding document inventory · CSV"
+        }
+      ]
+    },
+    {
+      "id": "resource:workflow-brief",
+      "kind": "Template",
+      "title": "AI task and verification brief",
+      "summary": "Define a bounded AI task, accepted inputs and human review before running it.",
+      "topic": "workflow-builder",
+      "href": "/templates/?topic=workflow-builder",
+      "files": [
+        {
+          "href": "/downloads/preparation/workflow-brief.md",
+          "label": "AI task and verification brief · MD"
+        },
+        {
+          "href": "/downloads/preparation/workflow-brief.txt",
+          "label": "AI task and verification brief · TXT"
+        },
+        {
+          "href": "/downloads/preparation/workflow-brief.json",
+          "label": "AI task and verification brief · JSON"
+        },
+        {
+          "href": "/downloads/preparation/workflow-brief.yaml",
+          "label": "AI task and verification brief · YAML"
+        },
+        {
+          "href": "/downloads/preparation/workflow-brief.csv",
+          "label": "AI task and verification brief · CSV"
+        }
+      ]
+    },
+    {
+      "id": "resource:subscription-economics",
+      "kind": "Template",
+      "title": "AI subscription economics worksheet",
+      "summary": "Compare a proposed AI subscription against measured labor savings and setup costs.",
+      "topic": "tool-roi",
+      "href": "/templates/?topic=tool-roi",
+      "files": [
+        {
+          "href": "/downloads/preparation/subscription-economics.md",
+          "label": "AI subscription economics worksheet · MD"
+        },
+        {
+          "href": "/downloads/preparation/subscription-economics.txt",
+          "label": "AI subscription economics worksheet · TXT"
+        },
+        {
+          "href": "/downloads/preparation/subscription-economics.json",
+          "label": "AI subscription economics worksheet · JSON"
+        },
+        {
+          "href": "/downloads/preparation/subscription-economics.yaml",
+          "label": "AI subscription economics worksheet · YAML"
+        },
+        {
+          "href": "/downloads/preparation/subscription-economics.csv",
+          "label": "AI subscription economics worksheet · CSV"
+        }
+      ]
+    },
+    {
+      "id": "resource:data-sharing-review",
+      "kind": "Template",
+      "title": "Financial data sharing review",
+      "summary": "Document authorization, minimum data and vendor controls before sharing information.",
+      "topic": "data-safety",
+      "href": "/templates/?topic=data-safety",
+      "files": [
+        {
+          "href": "/downloads/preparation/data-sharing-review.md",
+          "label": "Financial data sharing review · MD"
+        },
+        {
+          "href": "/downloads/preparation/data-sharing-review.txt",
+          "label": "Financial data sharing review · TXT"
+        },
+        {
+          "href": "/downloads/preparation/data-sharing-review.json",
+          "label": "Financial data sharing review · JSON"
+        },
+        {
+          "href": "/downloads/preparation/data-sharing-review.yaml",
+          "label": "Financial data sharing review · YAML"
+        },
+        {
+          "href": "/downloads/preparation/data-sharing-review.csv",
+          "label": "Financial data sharing review · CSV"
+        }
+      ]
+    },
+    {
+      "id": "resource:financing-comparison",
+      "kind": "Template",
+      "title": "Financing offer comparison worksheet",
+      "summary": "Compare written offers using consistent cost, timing and repayment assumptions.",
+      "topic": "financing-explorer",
+      "href": "/templates/?topic=financing-explorer",
+      "files": [
+        {
+          "href": "/downloads/preparation/financing-comparison.md",
+          "label": "Financing offer comparison worksheet · MD"
+        },
+        {
+          "href": "/downloads/preparation/financing-comparison.txt",
+          "label": "Financing offer comparison worksheet · TXT"
+        },
+        {
+          "href": "/downloads/preparation/financing-comparison.json",
+          "label": "Financing offer comparison worksheet · JSON"
+        },
+        {
+          "href": "/downloads/preparation/financing-comparison.yaml",
+          "label": "Financing offer comparison worksheet · YAML"
+        },
+        {
+          "href": "/downloads/preparation/financing-comparison.csv",
+          "label": "Financing offer comparison worksheet · CSV"
+        }
+      ]
+    },
+    {
+      "id": "resource:cash-flow-reconciliation",
+      "kind": "Prompt",
+      "title": "Cash flow reconciliation prompt",
+      "summary": "Ask AI to identify gaps between an authorized cash-flow summary and verified records.",
+      "topic": "cash-gap",
+      "href": "/prompts/?topic=cash-gap",
+      "files": [
+        {
+          "href": "/downloads/preparation/cash-flow-reconciliation.md",
+          "label": "Cash flow reconciliation prompt · MD"
+        },
+        {
+          "href": "/downloads/preparation/cash-flow-reconciliation.txt",
+          "label": "Cash flow reconciliation prompt · TXT"
+        },
+        {
+          "href": "/downloads/preparation/cash-flow-reconciliation.json",
+          "label": "Cash flow reconciliation prompt · JSON"
+        },
+        {
+          "href": "/downloads/preparation/cash-flow-reconciliation.yaml",
+          "label": "Cash flow reconciliation prompt · YAML"
+        }
+      ]
+    },
+    {
+      "id": "resource:document-gap-review",
+      "kind": "Prompt",
+      "title": "Document gap review prompt",
+      "summary": "Turn a redacted document index into a prioritized preparation checklist.",
+      "topic": "document-checklist",
+      "href": "/prompts/?topic=document-checklist",
+      "files": [
+        {
+          "href": "/downloads/preparation/document-gap-review.md",
+          "label": "Document gap review prompt · MD"
+        },
+        {
+          "href": "/downloads/preparation/document-gap-review.txt",
+          "label": "Document gap review prompt · TXT"
+        },
+        {
+          "href": "/downloads/preparation/document-gap-review.json",
+          "label": "Document gap review prompt · JSON"
+        },
+        {
+          "href": "/downloads/preparation/document-gap-review.yaml",
+          "label": "Document gap review prompt · YAML"
+        }
+      ]
+    },
+    {
+      "id": "resource:bounded-workflow-design",
+      "kind": "Prompt",
+      "title": "AI workflow design prompt",
+      "summary": "Design a narrow, repeatable preparation workflow with explicit verification gates.",
+      "topic": "workflow-builder",
+      "href": "/prompts/?topic=workflow-builder",
+      "files": [
+        {
+          "href": "/downloads/preparation/bounded-workflow-design.md",
+          "label": "AI workflow design prompt · MD"
+        },
+        {
+          "href": "/downloads/preparation/bounded-workflow-design.txt",
+          "label": "AI workflow design prompt · TXT"
+        },
+        {
+          "href": "/downloads/preparation/bounded-workflow-design.json",
+          "label": "AI workflow design prompt · JSON"
+        },
+        {
+          "href": "/downloads/preparation/bounded-workflow-design.yaml",
+          "label": "AI workflow design prompt · YAML"
+        }
+      ]
+    },
+    {
+      "id": "resource:roi-assumption-review",
+      "kind": "Prompt",
+      "title": "AI ROI assumptions review prompt",
+      "summary": "Challenge optimistic savings estimates before purchasing or renewing AI software.",
+      "topic": "tool-roi",
+      "href": "/prompts/?topic=tool-roi",
+      "files": [
+        {
+          "href": "/downloads/preparation/roi-assumption-review.md",
+          "label": "AI ROI assumptions review prompt · MD"
+        },
+        {
+          "href": "/downloads/preparation/roi-assumption-review.txt",
+          "label": "AI ROI assumptions review prompt · TXT"
+        },
+        {
+          "href": "/downloads/preparation/roi-assumption-review.json",
+          "label": "AI ROI assumptions review prompt · JSON"
+        },
+        {
+          "href": "/downloads/preparation/roi-assumption-review.yaml",
+          "label": "AI ROI assumptions review prompt · YAML"
+        }
+      ]
+    },
+    {
+      "id": "resource:privacy-control-review",
+      "kind": "Prompt",
+      "title": "AI financial privacy control review prompt",
+      "summary": "Summarize verified vendor policies without assuming unknown protections.",
+      "topic": "data-safety",
+      "href": "/prompts/?topic=data-safety",
+      "files": [
+        {
+          "href": "/downloads/preparation/privacy-control-review.md",
+          "label": "AI financial privacy control review prompt · MD"
+        },
+        {
+          "href": "/downloads/preparation/privacy-control-review.txt",
+          "label": "AI financial privacy control review prompt · TXT"
+        },
+        {
+          "href": "/downloads/preparation/privacy-control-review.json",
+          "label": "AI financial privacy control review prompt · JSON"
+        },
+        {
+          "href": "/downloads/preparation/privacy-control-review.yaml",
+          "label": "AI financial privacy control review prompt · YAML"
+        }
+      ]
+    },
+    {
+      "id": "resource:offer-question-builder",
+      "kind": "Prompt",
+      "title": "Financing offer question builder",
+      "summary": "Extract comparable written terms and prepare questions about missing details.",
+      "topic": "financing-explorer",
+      "href": "/prompts/?topic=financing-explorer",
+      "files": [
+        {
+          "href": "/downloads/preparation/offer-question-builder.md",
+          "label": "Financing offer question builder · MD"
+        },
+        {
+          "href": "/downloads/preparation/offer-question-builder.txt",
+          "label": "Financing offer question builder · TXT"
+        },
+        {
+          "href": "/downloads/preparation/offer-question-builder.json",
+          "label": "Financing offer question builder · JSON"
+        },
+        {
+          "href": "/downloads/preparation/offer-question-builder.yaml",
+          "label": "Financing offer question builder · YAML"
+        }
+      ]
+    },
+    {
+      "id": "resource:cash-gap-preparation",
+      "kind": "Playbook",
+      "title": "Cash gap preparation playbook",
+      "summary": "Move from reconciled records to an evidence-backed cash-gap scenario.",
+      "topic": "cash-gap",
+      "href": "/playbooks/?topic=cash-gap",
+      "files": [
+        {
+          "href": "/downloads/preparation/cash-gap-preparation.md",
+          "label": "Cash gap preparation playbook · MD"
+        },
+        {
+          "href": "/downloads/preparation/cash-gap-preparation.txt",
+          "label": "Cash gap preparation playbook · TXT"
+        },
+        {
+          "href": "/downloads/preparation/cash-gap-preparation.json",
+          "label": "Cash gap preparation playbook · JSON"
+        },
+        {
+          "href": "/downloads/preparation/cash-gap-preparation.yaml",
+          "label": "Cash gap preparation playbook · YAML"
+        }
+      ]
+    },
+    {
+      "id": "resource:document-room-preparation",
+      "kind": "Playbook",
+      "title": "Lender-ready document room playbook",
+      "summary": "Build an orderly inventory before requesting or sharing financing documents.",
+      "topic": "document-checklist",
+      "href": "/playbooks/?topic=document-checklist",
+      "files": [
+        {
+          "href": "/downloads/preparation/document-room-preparation.md",
+          "label": "Lender-ready document room playbook · MD"
+        },
+        {
+          "href": "/downloads/preparation/document-room-preparation.txt",
+          "label": "Lender-ready document room playbook · TXT"
+        },
+        {
+          "href": "/downloads/preparation/document-room-preparation.json",
+          "label": "Lender-ready document room playbook · JSON"
+        },
+        {
+          "href": "/downloads/preparation/document-room-preparation.yaml",
+          "label": "Lender-ready document room playbook · YAML"
+        }
+      ]
+    },
+    {
+      "id": "resource:ai-assisted-preparation",
+      "kind": "Playbook",
+      "title": "AI-assisted preparation workflow",
+      "summary": "Run a bounded AI preparation task with source-grounded review.",
+      "topic": "workflow-builder",
+      "href": "/playbooks/?topic=workflow-builder",
+      "files": [
+        {
+          "href": "/downloads/preparation/ai-assisted-preparation.md",
+          "label": "AI-assisted preparation workflow · MD"
+        },
+        {
+          "href": "/downloads/preparation/ai-assisted-preparation.txt",
+          "label": "AI-assisted preparation workflow · TXT"
+        },
+        {
+          "href": "/downloads/preparation/ai-assisted-preparation.json",
+          "label": "AI-assisted preparation workflow · JSON"
+        },
+        {
+          "href": "/downloads/preparation/ai-assisted-preparation.yaml",
+          "label": "AI-assisted preparation workflow · YAML"
+        }
+      ]
+    },
+    {
+      "id": "resource:software-trial-evaluation",
+      "kind": "Playbook",
+      "title": "AI software trial evaluation playbook",
+      "summary": "Evaluate subscription value with measured, quality-adjusted work.",
+      "topic": "tool-roi",
+      "href": "/playbooks/?topic=tool-roi",
+      "files": [
+        {
+          "href": "/downloads/preparation/software-trial-evaluation.md",
+          "label": "AI software trial evaluation playbook · MD"
+        },
+        {
+          "href": "/downloads/preparation/software-trial-evaluation.txt",
+          "label": "AI software trial evaluation playbook · TXT"
+        },
+        {
+          "href": "/downloads/preparation/software-trial-evaluation.json",
+          "label": "AI software trial evaluation playbook · JSON"
+        },
+        {
+          "href": "/downloads/preparation/software-trial-evaluation.yaml",
+          "label": "AI software trial evaluation playbook · YAML"
+        }
+      ]
+    },
+    {
+      "id": "resource:safe-ai-data-handling",
+      "kind": "Playbook",
+      "title": "Safe AI financial data handling playbook",
+      "summary": "Review authorization and data handling before an AI-assisted financial task.",
+      "topic": "data-safety",
+      "href": "/playbooks/?topic=data-safety",
+      "files": [
+        {
+          "href": "/downloads/preparation/safe-ai-data-handling.md",
+          "label": "Safe AI financial data handling playbook · MD"
+        },
+        {
+          "href": "/downloads/preparation/safe-ai-data-handling.txt",
+          "label": "Safe AI financial data handling playbook · TXT"
+        },
+        {
+          "href": "/downloads/preparation/safe-ai-data-handling.json",
+          "label": "Safe AI financial data handling playbook · JSON"
+        },
+        {
+          "href": "/downloads/preparation/safe-ai-data-handling.yaml",
+          "label": "Safe AI financial data handling playbook · YAML"
+        }
+      ]
+    },
+    {
+      "id": "resource:financing-conversation-prep",
+      "kind": "Playbook",
+      "title": "Financing conversation preparation playbook",
+      "summary": "Prepare questions, a funding purpose and a comparable offer review.",
+      "topic": "financing-explorer",
+      "href": "/playbooks/?topic=financing-explorer",
+      "files": [
+        {
+          "href": "/downloads/preparation/financing-conversation-prep.md",
+          "label": "Financing conversation preparation playbook · MD"
+        },
+        {
+          "href": "/downloads/preparation/financing-conversation-prep.txt",
+          "label": "Financing conversation preparation playbook · TXT"
+        },
+        {
+          "href": "/downloads/preparation/financing-conversation-prep.json",
+          "label": "Financing conversation preparation playbook · JSON"
+        },
+        {
+          "href": "/downloads/preparation/financing-conversation-prep.yaml",
+          "label": "Financing conversation preparation playbook · YAML"
+        }
+      ]
+    },
+    {
+      "id": "sdk:cash-gap",
+      "kind": "Developer",
+      "title": "Cash flow and reserve — SDK contract",
+      "summary": "Model baseline and downside cash balances.",
+      "topic": "cash-gap",
+      "href": "/integrations/",
+      "files": [
+        {
+          "href": "/developer-kit/schemas/cash-gap.input.schema.json",
+          "label": "Cash flow and reserve · Input schema"
+        },
+        {
+          "href": "/developer-kit/schemas/cash-gap.output.schema.json",
+          "label": "Cash flow and reserve · Output schema"
+        }
+      ]
+    },
+    {
+      "id": "sdk:document-checklist",
+      "kind": "Developer",
+      "title": "Document preparation — SDK contract",
+      "summary": "Identify missing and unreviewed records.",
+      "topic": "document-checklist",
+      "href": "/integrations/",
+      "files": [
+        {
+          "href": "/developer-kit/schemas/document-checklist.input.schema.json",
+          "label": "Document preparation · Input schema"
+        },
+        {
+          "href": "/developer-kit/schemas/document-checklist.output.schema.json",
+          "label": "Document preparation · Output schema"
+        }
+      ]
+    },
+    {
+      "id": "sdk:workflow-builder",
+      "kind": "Developer",
+      "title": "AI workflow — SDK contract",
+      "summary": "Select a task, environment and verification process.",
+      "topic": "workflow-builder",
+      "href": "/integrations/",
+      "files": [
+        {
+          "href": "/developer-kit/schemas/workflow-builder.input.schema.json",
+          "label": "AI workflow · Input schema"
+        },
+        {
+          "href": "/developer-kit/schemas/workflow-builder.output.schema.json",
+          "label": "AI workflow · Output schema"
+        }
+      ]
+    },
+    {
+      "id": "sdk:tool-roi",
+      "kind": "Developer",
+      "title": "Software economics — SDK contract",
+      "summary": "Model measured time value and subscription costs.",
+      "topic": "tool-roi",
+      "href": "/integrations/",
+      "files": [
+        {
+          "href": "/developer-kit/schemas/tool-roi.input.schema.json",
+          "label": "Software economics · Input schema"
+        },
+        {
+          "href": "/developer-kit/schemas/tool-roi.output.schema.json",
+          "label": "Software economics · Output schema"
+        }
+      ]
+    },
+    {
+      "id": "sdk:data-safety",
+      "kind": "Developer",
+      "title": "Data safety — SDK contract",
+      "summary": "Review authorization, access and source verification.",
+      "topic": "data-safety",
+      "href": "/integrations/",
+      "files": [
+        {
+          "href": "/developer-kit/schemas/data-safety.input.schema.json",
+          "label": "Data safety · Input schema"
+        },
+        {
+          "href": "/developer-kit/schemas/data-safety.output.schema.json",
+          "label": "Data safety · Output schema"
+        }
+      ]
+    },
+    {
+      "id": "sdk:financing-explorer",
+      "kind": "Developer",
+      "title": "Financing research — SDK contract",
+      "summary": "Prepare questions, not approval predictions.",
+      "topic": "financing-explorer",
+      "href": "/integrations/",
+      "files": [
+        {
+          "href": "/developer-kit/schemas/financing-explorer.input.schema.json",
+          "label": "Financing research · Input schema"
+        },
+        {
+          "href": "/developer-kit/schemas/financing-explorer.output.schema.json",
+          "label": "Financing research · Output schema"
+        }
+      ]
+    },
+    {
+      "id": "sdk:package",
+      "kind": "Developer",
+      "title": "Preparation package contract",
+      "summary": "Version 1 JSON contract for local preparation packages.",
+      "topic": "workspace",
+      "href": "/developers/",
+      "files": [
+        {
+          "href": "/developer-kit/schemas/preparation-package.schema.json",
+          "label": "Preparation package schema"
+        }
+      ]
+    },
+    {
+      "id": "skill:cash-flow-preparation",
+      "kind": "Skill",
+      "title": "Cash Flow Preparation",
+      "summary": "Build a reconciled monthly baseline and downside reserve-gap analysis from authorized summaries.",
+      "topic": "cash-gap",
+      "href": "/skills/?topic=cash-gap",
+      "files": [
+        {
+          "href": "/ai-kit/skills/cash-flow-preparation/SKILL.md",
+          "label": "Cash Flow Preparation · SKILL.md"
+        },
+        {
+          "href": "/downloads/ai-capabilities/cash-flow-preparation.zip",
+          "label": "Cash Flow Preparation · Skill ZIP"
+        }
+      ]
+    },
+    {
+      "id": "agent:cash-flow-preparation",
+      "kind": "Agent",
+      "title": "Cash Flow Preparation agent",
+      "summary": "Build a reconciled monthly baseline and downside reserve-gap analysis from authorized summaries.",
+      "topic": "cash-gap",
+      "href": "/agents/?topic=cash-gap",
+      "files": [
+        {
+          "href": "/ai-kit/agents/cash-flow-preparation.md",
+          "label": "Cash Flow Preparation · Agent MD"
+        },
+        {
+          "href": "/ai-kit/agents/cash-flow-preparation.txt",
+          "label": "Cash Flow Preparation · Agent TXT"
+        },
+        {
+          "href": "/ai-kit/agents/cash-flow-preparation.json",
+          "label": "Cash Flow Preparation · Agent JSON"
+        }
+      ]
+    },
+    {
+      "id": "recipe:cash-flow-preparation",
+      "kind": "Workflow",
+      "title": "Cash Flow Preparation workflow",
+      "summary": "Build a reconciled monthly baseline and downside reserve-gap analysis from authorized summaries.",
+      "topic": "cash-gap",
+      "href": "/automations/?topic=cash-gap",
+      "files": [
+        {
+          "href": "/ai-kit/workflows/cash-flow-preparation.yaml",
+          "label": "Cash Flow Preparation · YAML recipe"
+        },
+        {
+          "href": "/ai-kit/tools/cash-gap.json",
+          "label": "Cash Flow Preparation · Tool definition"
+        }
+      ]
+    },
+    {
+      "id": "skill:document-readiness-review",
+      "kind": "Skill",
+      "title": "Document Readiness Review",
+      "summary": "Prepare a purpose- and stage-specific document inventory without reading or uploading actual documents.",
+      "topic": "document-checklist",
+      "href": "/skills/?topic=document-checklist",
+      "files": [
+        {
+          "href": "/ai-kit/skills/document-readiness-review/SKILL.md",
+          "label": "Document Readiness Review · SKILL.md"
+        },
+        {
+          "href": "/downloads/ai-capabilities/document-readiness-review.zip",
+          "label": "Document Readiness Review · Skill ZIP"
+        }
+      ]
+    },
+    {
+      "id": "agent:document-readiness-review",
+      "kind": "Agent",
+      "title": "Document Readiness Review agent",
+      "summary": "Prepare a purpose- and stage-specific document inventory without reading or uploading actual documents.",
+      "topic": "document-checklist",
+      "href": "/agents/?topic=document-checklist",
+      "files": [
+        {
+          "href": "/ai-kit/agents/document-readiness-review.md",
+          "label": "Document Readiness Review · Agent MD"
+        },
+        {
+          "href": "/ai-kit/agents/document-readiness-review.txt",
+          "label": "Document Readiness Review · Agent TXT"
+        },
+        {
+          "href": "/ai-kit/agents/document-readiness-review.json",
+          "label": "Document Readiness Review · Agent JSON"
+        }
+      ]
+    },
+    {
+      "id": "recipe:document-readiness-review",
+      "kind": "Workflow",
+      "title": "Document Readiness Review workflow",
+      "summary": "Prepare a purpose- and stage-specific document inventory without reading or uploading actual documents.",
+      "topic": "document-checklist",
+      "href": "/automations/?topic=document-checklist",
+      "files": [
+        {
+          "href": "/ai-kit/workflows/document-readiness-review.yaml",
+          "label": "Document Readiness Review · YAML recipe"
+        },
+        {
+          "href": "/ai-kit/tools/document-checklist.json",
+          "label": "Document Readiness Review · Tool definition"
+        }
+      ]
+    },
+    {
+      "id": "skill:ai-funding-workflow-design",
+      "kind": "Skill",
+      "title": "AI Funding Workflow Design",
+      "summary": "Select a practical AI-assisted funding task and produce verification steps and a reusable prompt.",
+      "topic": "workflow-builder",
+      "href": "/skills/?topic=workflow-builder",
+      "files": [
+        {
+          "href": "/ai-kit/skills/ai-funding-workflow-design/SKILL.md",
+          "label": "AI Funding Workflow Design · SKILL.md"
+        },
+        {
+          "href": "/downloads/ai-capabilities/ai-funding-workflow-design.zip",
+          "label": "AI Funding Workflow Design · Skill ZIP"
+        }
+      ]
+    },
+    {
+      "id": "agent:ai-funding-workflow-design",
+      "kind": "Agent",
+      "title": "AI Funding Workflow Design agent",
+      "summary": "Select a practical AI-assisted funding task and produce verification steps and a reusable prompt.",
+      "topic": "workflow-builder",
+      "href": "/agents/?topic=workflow-builder",
+      "files": [
+        {
+          "href": "/ai-kit/agents/ai-funding-workflow-design.md",
+          "label": "AI Funding Workflow Design · Agent MD"
+        },
+        {
+          "href": "/ai-kit/agents/ai-funding-workflow-design.txt",
+          "label": "AI Funding Workflow Design · Agent TXT"
+        },
+        {
+          "href": "/ai-kit/agents/ai-funding-workflow-design.json",
+          "label": "AI Funding Workflow Design · Agent JSON"
+        }
+      ]
+    },
+    {
+      "id": "recipe:ai-funding-workflow-design",
+      "kind": "Workflow",
+      "title": "AI Funding Workflow Design workflow",
+      "summary": "Select a practical AI-assisted funding task and produce verification steps and a reusable prompt.",
+      "topic": "workflow-builder",
+      "href": "/automations/?topic=workflow-builder",
+      "files": [
+        {
+          "href": "/ai-kit/workflows/ai-funding-workflow-design.yaml",
+          "label": "AI Funding Workflow Design · YAML recipe"
+        },
+        {
+          "href": "/ai-kit/tools/workflow-builder.json",
+          "label": "AI Funding Workflow Design · Tool definition"
+        }
+      ]
+    },
+    {
+      "id": "skill:software-economics-review",
+      "kind": "Skill",
+      "title": "Software Economics Review",
+      "summary": "Model the economics of a software subscription using measured hours and explicit assumptions.",
+      "topic": "tool-roi",
+      "href": "/skills/?topic=tool-roi",
+      "files": [
+        {
+          "href": "/ai-kit/skills/software-economics-review/SKILL.md",
+          "label": "Software Economics Review · SKILL.md"
+        },
+        {
+          "href": "/downloads/ai-capabilities/software-economics-review.zip",
+          "label": "Software Economics Review · Skill ZIP"
+        }
+      ]
+    },
+    {
+      "id": "agent:software-economics-review",
+      "kind": "Agent",
+      "title": "Software Economics Review agent",
+      "summary": "Model the economics of a software subscription using measured hours and explicit assumptions.",
+      "topic": "tool-roi",
+      "href": "/agents/?topic=tool-roi",
+      "files": [
+        {
+          "href": "/ai-kit/agents/software-economics-review.md",
+          "label": "Software Economics Review · Agent MD"
+        },
+        {
+          "href": "/ai-kit/agents/software-economics-review.txt",
+          "label": "Software Economics Review · Agent TXT"
+        },
+        {
+          "href": "/ai-kit/agents/software-economics-review.json",
+          "label": "Software Economics Review · Agent JSON"
+        }
+      ]
+    },
+    {
+      "id": "recipe:software-economics-review",
+      "kind": "Workflow",
+      "title": "Software Economics Review workflow",
+      "summary": "Model the economics of a software subscription using measured hours and explicit assumptions.",
+      "topic": "tool-roi",
+      "href": "/automations/?topic=tool-roi",
+      "files": [
+        {
+          "href": "/ai-kit/workflows/software-economics-review.yaml",
+          "label": "Software Economics Review · YAML recipe"
+        },
+        {
+          "href": "/ai-kit/tools/tool-roi.json",
+          "label": "Software Economics Review · Tool definition"
+        }
+      ]
+    },
+    {
+      "id": "skill:financial-data-safety-review",
+      "kind": "Skill",
+      "title": "Financial Data Safety Review",
+      "summary": "Review six data-handling controls before sharing financial or borrower information.",
+      "topic": "data-safety",
+      "href": "/skills/?topic=data-safety",
+      "files": [
+        {
+          "href": "/ai-kit/skills/financial-data-safety-review/SKILL.md",
+          "label": "Financial Data Safety Review · SKILL.md"
+        },
+        {
+          "href": "/downloads/ai-capabilities/financial-data-safety-review.zip",
+          "label": "Financial Data Safety Review · Skill ZIP"
+        }
+      ]
+    },
+    {
+      "id": "agent:financial-data-safety-review",
+      "kind": "Agent",
+      "title": "Financial Data Safety Review agent",
+      "summary": "Review six data-handling controls before sharing financial or borrower information.",
+      "topic": "data-safety",
+      "href": "/agents/?topic=data-safety",
+      "files": [
+        {
+          "href": "/ai-kit/agents/financial-data-safety-review.md",
+          "label": "Financial Data Safety Review · Agent MD"
+        },
+        {
+          "href": "/ai-kit/agents/financial-data-safety-review.txt",
+          "label": "Financial Data Safety Review · Agent TXT"
+        },
+        {
+          "href": "/ai-kit/agents/financial-data-safety-review.json",
+          "label": "Financial Data Safety Review · Agent JSON"
+        }
+      ]
+    },
+    {
+      "id": "recipe:financial-data-safety-review",
+      "kind": "Workflow",
+      "title": "Financial Data Safety Review workflow",
+      "summary": "Review six data-handling controls before sharing financial or borrower information.",
+      "topic": "data-safety",
+      "href": "/automations/?topic=data-safety",
+      "files": [
+        {
+          "href": "/ai-kit/workflows/financial-data-safety-review.yaml",
+          "label": "Financial Data Safety Review · YAML recipe"
+        },
+        {
+          "href": "/ai-kit/tools/data-safety.json",
+          "label": "Financial Data Safety Review · Tool definition"
+        }
+      ]
+    },
+    {
+      "id": "skill:financing-conversation-prep",
+      "kind": "Skill",
+      "title": "Financing Conversation Preparation",
+      "summary": "Explore financing structures and prepare questions for a provider based on purpose and timing.",
+      "topic": "financing-explorer",
+      "href": "/skills/?topic=financing-explorer",
+      "files": [
+        {
+          "href": "/ai-kit/skills/financing-conversation-prep/SKILL.md",
+          "label": "Financing Conversation Preparation · SKILL.md"
+        },
+        {
+          "href": "/downloads/ai-capabilities/financing-conversation-prep.zip",
+          "label": "Financing Conversation Preparation · Skill ZIP"
+        }
+      ]
+    },
+    {
+      "id": "agent:financing-conversation-prep",
+      "kind": "Agent",
+      "title": "Financing Conversation Preparation agent",
+      "summary": "Explore financing structures and prepare questions for a provider based on purpose and timing.",
+      "topic": "financing-explorer",
+      "href": "/agents/?topic=financing-explorer",
+      "files": [
+        {
+          "href": "/ai-kit/agents/financing-conversation-prep.md",
+          "label": "Financing Conversation Preparation · Agent MD"
+        },
+        {
+          "href": "/ai-kit/agents/financing-conversation-prep.txt",
+          "label": "Financing Conversation Preparation · Agent TXT"
+        },
+        {
+          "href": "/ai-kit/agents/financing-conversation-prep.json",
+          "label": "Financing Conversation Preparation · Agent JSON"
+        }
+      ]
+    },
+    {
+      "id": "recipe:financing-conversation-prep",
+      "kind": "Workflow",
+      "title": "Financing Conversation Preparation workflow",
+      "summary": "Explore financing structures and prepare questions for a provider based on purpose and timing.",
+      "topic": "financing-explorer",
+      "href": "/automations/?topic=financing-explorer",
+      "files": [
+        {
+          "href": "/ai-kit/workflows/financing-conversation-prep.yaml",
+          "label": "Financing Conversation Preparation · YAML recipe"
+        },
+        {
+          "href": "/ai-kit/tools/financing-explorer.json",
+          "label": "Financing Conversation Preparation · Tool definition"
+        }
+      ]
+    },
+    {
+      "id": "scenario:trucking-logistics",
+      "kind": "Scenario",
+      "title": "Trucking & logistics: Delayed freight settlements and fleet maintenance",
+      "summary": "A fictional three-truck carrier pays fuel, drivers and maintenance before brokers settle invoices. A repair and slower collections compress available cash.",
+      "topic": "trucking-logistics",
+      "href": "/scenarios/trucking-logistics/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/trucking-logistics.json",
+          "label": "Trucking & logistics · JSON"
+        },
+        {
+          "href": "/downloads/scenarios/trucking-logistics.csv",
+          "label": "Trucking & logistics · CSV"
+        },
+        {
+          "href": "/downloads/scenarios/trucking-logistics.md",
+          "label": "Trucking & logistics · MD"
+        },
+        {
+          "href": "/downloads/scenarios/trucking-logistics.txt",
+          "label": "Trucking & logistics · TXT"
+        },
+        {
+          "href": "/downloads/scenarios/trucking-logistics.yaml",
+          "label": "Trucking & logistics · YAML"
+        },
+        {
+          "href": "/downloads/scenarios/trucking-logistics.mcp.json",
+          "label": "Trucking & logistics · MCP.JSON"
+        }
+      ]
+    },
+    {
+      "id": "scenario:construction-contractor",
+      "kind": "Scenario",
+      "title": "Construction contractor: Mobilization before progress payments",
+      "summary": "A fictional commercial subcontractor starts two jobs, pays labor and materials weekly, and receives progress payments later. Retainage is excluded from immediate receipts.",
+      "topic": "construction-contractor",
+      "href": "/scenarios/construction-contractor/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/construction-contractor.json",
+          "label": "Construction contractor · JSON"
+        },
+        {
+          "href": "/downloads/scenarios/construction-contractor.csv",
+          "label": "Construction contractor · CSV"
+        },
+        {
+          "href": "/downloads/scenarios/construction-contractor.md",
+          "label": "Construction contractor · MD"
+        },
+        {
+          "href": "/downloads/scenarios/construction-contractor.txt",
+          "label": "Construction contractor · TXT"
+        },
+        {
+          "href": "/downloads/scenarios/construction-contractor.yaml",
+          "label": "Construction contractor · YAML"
+        },
+        {
+          "href": "/downloads/scenarios/construction-contractor.mcp.json",
+          "label": "Construction contractor · MCP.JSON"
+        }
+      ]
+    },
+    {
+      "id": "scenario:ecommerce-dtc",
+      "kind": "Scenario",
+      "title": "E-commerce / DTC: Inventory orders before seasonal sales",
+      "summary": "A fictional direct-to-consumer store orders inventory in advance of a seasonal campaign while platform payouts and returns affect actual cash.",
+      "topic": "ecommerce-dtc",
+      "href": "/scenarios/ecommerce-dtc/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/ecommerce-dtc.json",
+          "label": "E-commerce / DTC · JSON"
+        },
+        {
+          "href": "/downloads/scenarios/ecommerce-dtc.csv",
+          "label": "E-commerce / DTC · CSV"
+        },
+        {
+          "href": "/downloads/scenarios/ecommerce-dtc.md",
+          "label": "E-commerce / DTC · MD"
+        },
+        {
+          "href": "/downloads/scenarios/ecommerce-dtc.txt",
+          "label": "E-commerce / DTC · TXT"
+        },
+        {
+          "href": "/downloads/scenarios/ecommerce-dtc.yaml",
+          "label": "E-commerce / DTC · YAML"
+        },
+        {
+          "href": "/downloads/scenarios/ecommerce-dtc.mcp.json",
+          "label": "E-commerce / DTC · MCP.JSON"
+        }
+      ]
+    },
+    {
+      "id": "scenario:restaurant",
+      "kind": "Scenario",
+      "title": "Restaurant: Equipment repair during a slow season",
+      "summary": "A fictional neighborhood restaurant faces refrigeration replacement during a slower trading period. Rent, payroll, vendors and existing payments continue.",
+      "topic": "restaurant",
+      "href": "/scenarios/restaurant/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/restaurant.json",
+          "label": "Restaurant · JSON"
+        },
+        {
+          "href": "/downloads/scenarios/restaurant.csv",
+          "label": "Restaurant · CSV"
+        },
+        {
+          "href": "/downloads/scenarios/restaurant.md",
+          "label": "Restaurant · MD"
+        },
+        {
+          "href": "/downloads/scenarios/restaurant.txt",
+          "label": "Restaurant · TXT"
+        },
+        {
+          "href": "/downloads/scenarios/restaurant.yaml",
+          "label": "Restaurant · YAML"
+        },
+        {
+          "href": "/downloads/scenarios/restaurant.mcp.json",
+          "label": "Restaurant · MCP.JSON"
+        }
+      ]
+    },
+    {
+      "id": "scenario:independent-contractor",
+      "kind": "Scenario",
+      "title": "Independent contractor / gig worker: Irregular client payments and operating expenses",
+      "summary": "A fictional self-employed delivery and freelance operator has uneven client deposits and vehicle costs. Household spending is excluded from the business model.",
+      "topic": "independent-contractor",
+      "href": "/scenarios/independent-contractor/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/independent-contractor.json",
+          "label": "Independent contractor / gig worker · JSON"
+        },
+        {
+          "href": "/downloads/scenarios/independent-contractor.csv",
+          "label": "Independent contractor / gig worker · CSV"
+        },
+        {
+          "href": "/downloads/scenarios/independent-contractor.md",
+          "label": "Independent contractor / gig worker · MD"
+        },
+        {
+          "href": "/downloads/scenarios/independent-contractor.txt",
+          "label": "Independent contractor / gig worker · TXT"
+        },
+        {
+          "href": "/downloads/scenarios/independent-contractor.yaml",
+          "label": "Independent contractor / gig worker · YAML"
+        },
+        {
+          "href": "/downloads/scenarios/independent-contractor.mcp.json",
+          "label": "Independent contractor / gig worker · MCP.JSON"
+        }
+      ]
+    },
+    {
+      "id": "scenario:professional-services",
+      "kind": "Scenario",
+      "title": "Professional services: Hiring before client invoices settle",
+      "summary": "A fictional consulting firm adds two employees for contracted work while clients pay on longer terms. Payroll precedes collections.",
+      "topic": "professional-services",
+      "href": "/scenarios/professional-services/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/professional-services.json",
+          "label": "Professional services · JSON"
+        },
+        {
+          "href": "/downloads/scenarios/professional-services.csv",
+          "label": "Professional services · CSV"
+        },
+        {
+          "href": "/downloads/scenarios/professional-services.md",
+          "label": "Professional services · MD"
+        },
+        {
+          "href": "/downloads/scenarios/professional-services.txt",
+          "label": "Professional services · TXT"
+        },
+        {
+          "href": "/downloads/scenarios/professional-services.yaml",
+          "label": "Professional services · YAML"
+        },
+        {
+          "href": "/downloads/scenarios/professional-services.mcp.json",
+          "label": "Professional services · MCP.JSON"
+        }
+      ]
+    },
+    {
+      "id": "scenario:b2b-saas",
+      "kind": "Scenario",
+      "title": "B2B SaaS: Growth spending and cash runway",
+      "summary": "A fictional subscription software business invests in engineering and acquisition. Monthly recurring revenue is not interchangeable with cash collections.",
+      "topic": "b2b-saas",
+      "href": "/scenarios/b2b-saas/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/b2b-saas.json",
+          "label": "B2B SaaS · JSON"
+        },
+        {
+          "href": "/downloads/scenarios/b2b-saas.csv",
+          "label": "B2B SaaS · CSV"
+        },
+        {
+          "href": "/downloads/scenarios/b2b-saas.md",
+          "label": "B2B SaaS · MD"
+        },
+        {
+          "href": "/downloads/scenarios/b2b-saas.txt",
+          "label": "B2B SaaS · TXT"
+        },
+        {
+          "href": "/downloads/scenarios/b2b-saas.yaml",
+          "label": "B2B SaaS · YAML"
+        },
+        {
+          "href": "/downloads/scenarios/b2b-saas.mcp.json",
+          "label": "B2B SaaS · MCP.JSON"
+        }
+      ]
+    },
+    {
+      "id": "scenario:business-acquisition",
+      "kind": "Scenario",
+      "title": "Business acquisition: Purchase preparation and transition liquidity",
+      "summary": "A fictional acquisition team models a potential target after closing, using assumed operating receipts and transition payments. This is not a completed transaction or approved deal.",
+      "topic": "business-acquisition",
+      "href": "/scenarios/business-acquisition/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/business-acquisition.json",
+          "label": "Business acquisition · JSON"
+        },
+        {
+          "href": "/downloads/scenarios/business-acquisition.csv",
+          "label": "Business acquisition · CSV"
+        },
+        {
+          "href": "/downloads/scenarios/business-acquisition.md",
+          "label": "Business acquisition · MD"
+        },
+        {
+          "href": "/downloads/scenarios/business-acquisition.txt",
+          "label": "Business acquisition · TXT"
+        },
+        {
+          "href": "/downloads/scenarios/business-acquisition.yaml",
+          "label": "Business acquisition · YAML"
+        },
+        {
+          "href": "/downloads/scenarios/business-acquisition.mcp.json",
+          "label": "Business acquisition · MCP.JSON"
+        }
+      ]
+    },
+    {
+      "id": "scenario:retail-business",
+      "kind": "Scenario",
+      "title": "Retail business: Seasonal stock purchases before collections",
+      "summary": "A fictional specialty retailer buys holiday merchandise ahead of sales and faces fixed rent and staff costs.",
+      "topic": "retail-business",
+      "href": "/scenarios/retail-business/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/retail-business.json",
+          "label": "Retail business · JSON"
+        },
+        {
+          "href": "/downloads/scenarios/retail-business.csv",
+          "label": "Retail business · CSV"
+        },
+        {
+          "href": "/downloads/scenarios/retail-business.md",
+          "label": "Retail business · MD"
+        },
+        {
+          "href": "/downloads/scenarios/retail-business.txt",
+          "label": "Retail business · TXT"
+        },
+        {
+          "href": "/downloads/scenarios/retail-business.yaml",
+          "label": "Retail business · YAML"
+        },
+        {
+          "href": "/downloads/scenarios/retail-business.mcp.json",
+          "label": "Retail business · MCP.JSON"
+        }
+      ]
+    },
+    {
+      "id": "scenario:manufacturing",
+      "kind": "Scenario",
+      "title": "Manufacturing: Equipment and production ramp-up",
+      "summary": "A fictional small manufacturer prepares to add machinery for an existing order pipeline. Installation and production ramp-up consume cash.",
+      "topic": "manufacturing",
+      "href": "/scenarios/manufacturing/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/manufacturing.json",
+          "label": "Manufacturing · JSON"
+        },
+        {
+          "href": "/downloads/scenarios/manufacturing.csv",
+          "label": "Manufacturing · CSV"
+        },
+        {
+          "href": "/downloads/scenarios/manufacturing.md",
+          "label": "Manufacturing · MD"
+        },
+        {
+          "href": "/downloads/scenarios/manufacturing.txt",
+          "label": "Manufacturing · TXT"
+        },
+        {
+          "href": "/downloads/scenarios/manufacturing.yaml",
+          "label": "Manufacturing · YAML"
+        },
+        {
+          "href": "/downloads/scenarios/manufacturing.mcp.json",
+          "label": "Manufacturing · MCP.JSON"
+        }
+      ]
+    },
+    {
+      "id": "scenario:healthcare-practice",
+      "kind": "Scenario",
+      "title": "Healthcare practice: Reimbursement delays and equipment",
+      "summary": "A fictional outpatient practice faces equipment expenditure while insurance collections lag. No patient-level information is used.",
+      "topic": "healthcare-practice",
+      "href": "/scenarios/healthcare-practice/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/healthcare-practice.json",
+          "label": "Healthcare practice · JSON"
+        },
+        {
+          "href": "/downloads/scenarios/healthcare-practice.csv",
+          "label": "Healthcare practice · CSV"
+        },
+        {
+          "href": "/downloads/scenarios/healthcare-practice.md",
+          "label": "Healthcare practice · MD"
+        },
+        {
+          "href": "/downloads/scenarios/healthcare-practice.txt",
+          "label": "Healthcare practice · TXT"
+        },
+        {
+          "href": "/downloads/scenarios/healthcare-practice.yaml",
+          "label": "Healthcare practice · YAML"
+        },
+        {
+          "href": "/downloads/scenarios/healthcare-practice.mcp.json",
+          "label": "Healthcare practice · MCP.JSON"
+        }
+      ]
+    },
+    {
+      "id": "scenario:startup",
+      "kind": "Scenario",
+      "title": "Startup: Pre-revenue setup and runway",
+      "summary": "A fictional new service company uses initial owner capital for setup, then assumes modest collections as customers begin paying. No additional investor funds or loan proceeds are assumed.",
+      "topic": "startup",
+      "href": "/scenarios/startup/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/startup.json",
+          "label": "Startup · JSON"
+        },
+        {
+          "href": "/downloads/scenarios/startup.csv",
+          "label": "Startup · CSV"
+        },
+        {
+          "href": "/downloads/scenarios/startup.md",
+          "label": "Startup · MD"
+        },
+        {
+          "href": "/downloads/scenarios/startup.txt",
+          "label": "Startup · TXT"
+        },
+        {
+          "href": "/downloads/scenarios/startup.yaml",
+          "label": "Startup · YAML"
+        },
+        {
+          "href": "/downloads/scenarios/startup.mcp.json",
+          "label": "Startup · MCP.JSON"
+        }
+      ]
+    },
+    {
+      "id": "art:cash-gap",
+      "kind": "Artwork",
+      "title": "Cash Gap & Scenario Planner — distribution artwork",
+      "summary": "Model monthly cash balances, compare a downside scenario and identify a potential reserve shortfall.",
+      "topic": "cash-gap",
+      "href": "/publisher/",
+      "files": [
+        {
+          "href": "/assets/promotional/01-funding-prep-lab-cash-gap-16x9.webp",
+          "label": "Cash Gap & Scenario Planner · Master artwork"
+        },
+        {
+          "href": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-og.png",
+          "label": "Cash Gap & Scenario Planner · og"
+        },
+        {
+          "href": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-square.webp",
+          "label": "Cash Gap & Scenario Planner · square"
+        },
+        {
+          "href": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-portrait.webp",
+          "label": "Cash Gap & Scenario Planner · portrait"
+        },
+        {
+          "href": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-thumb.webp",
+          "label": "Cash Gap & Scenario Planner · thumb"
+        },
+        {
+          "href": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-social.png",
+          "label": "Cash Gap & Scenario Planner · social"
+        }
+      ]
+    },
+    {
+      "id": "art:document-checklist",
+      "kind": "Artwork",
+      "title": "Lender-Ready Document Checklist — distribution artwork",
+      "summary": "Build a tailored preparation checklist and mark available, missing or unreviewed documents.",
+      "topic": "document-checklist",
+      "href": "/publisher/",
+      "files": [
+        {
+          "href": "/assets/promotional/02-funding-prep-lab-document-checklist-16x9.webp",
+          "label": "Lender-Ready Document Checklist · Master artwork"
+        },
+        {
+          "href": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-og.png",
+          "label": "Lender-Ready Document Checklist · og"
+        },
+        {
+          "href": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-square.webp",
+          "label": "Lender-Ready Document Checklist · square"
+        },
+        {
+          "href": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-portrait.webp",
+          "label": "Lender-Ready Document Checklist · portrait"
+        },
+        {
+          "href": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-thumb.webp",
+          "label": "Lender-Ready Document Checklist · thumb"
+        },
+        {
+          "href": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-social.png",
+          "label": "Lender-Ready Document Checklist · social"
+        }
+      ]
+    },
+    {
+      "id": "art:workflow-builder",
+      "kind": "Artwork",
+      "title": "AI Funding Workflow Builder — distribution artwork",
+      "summary": "Select a business task and get a practical tool stack, verification steps and a reusable AI prompt.",
+      "topic": "workflow-builder",
+      "href": "/publisher/",
+      "files": [
+        {
+          "href": "/assets/promotional/03-funding-prep-lab-workflow-builder-16x9.webp",
+          "label": "AI Funding Workflow Builder · Master artwork"
+        },
+        {
+          "href": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-og.png",
+          "label": "AI Funding Workflow Builder · og"
+        },
+        {
+          "href": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-square.webp",
+          "label": "AI Funding Workflow Builder · square"
+        },
+        {
+          "href": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-portrait.webp",
+          "label": "AI Funding Workflow Builder · portrait"
+        },
+        {
+          "href": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-thumb.webp",
+          "label": "AI Funding Workflow Builder · thumb"
+        },
+        {
+          "href": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-social.png",
+          "label": "AI Funding Workflow Builder · social"
+        }
+      ]
+    },
+    {
+      "id": "art:tool-roi",
+      "kind": "Artwork",
+      "title": "AI Tool Subscription ROI Calculator — distribution artwork",
+      "summary": "Estimate subscription economics using measured hours saved, setup costs and your own labor-value assumptions.",
+      "topic": "tool-roi",
+      "href": "/publisher/",
+      "files": [
+        {
+          "href": "/assets/promotional/04-funding-prep-lab-tool-roi-16x9.webp",
+          "label": "AI Tool Subscription ROI Calculator · Master artwork"
+        },
+        {
+          "href": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-og.png",
+          "label": "AI Tool Subscription ROI Calculator · og"
+        },
+        {
+          "href": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-square.webp",
+          "label": "AI Tool Subscription ROI Calculator · square"
+        },
+        {
+          "href": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-portrait.webp",
+          "label": "AI Tool Subscription ROI Calculator · portrait"
+        },
+        {
+          "href": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-thumb.webp",
+          "label": "AI Tool Subscription ROI Calculator · thumb"
+        },
+        {
+          "href": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-social.png",
+          "label": "AI Tool Subscription ROI Calculator · social"
+        }
+      ]
+    },
+    {
+      "id": "art:data-safety",
+      "kind": "Artwork",
+      "title": "AI Financial Data Safety Checker — distribution artwork",
+      "summary": "Review authorization, retention, privacy and source-verification controls before sharing financial information.",
+      "topic": "data-safety",
+      "href": "/publisher/",
+      "files": [
+        {
+          "href": "/assets/promotional/05-funding-prep-lab-data-safety-16x9.webp",
+          "label": "AI Financial Data Safety Checker · Master artwork"
+        },
+        {
+          "href": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-og.png",
+          "label": "AI Financial Data Safety Checker · og"
+        },
+        {
+          "href": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-square.webp",
+          "label": "AI Financial Data Safety Checker · square"
+        },
+        {
+          "href": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-portrait.webp",
+          "label": "AI Financial Data Safety Checker · portrait"
+        },
+        {
+          "href": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-thumb.webp",
+          "label": "AI Financial Data Safety Checker · thumb"
+        },
+        {
+          "href": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-social.png",
+          "label": "AI Financial Data Safety Checker · social"
+        }
+      ]
+    },
+    {
+      "id": "art:financing-explorer",
+      "kind": "Artwork",
+      "title": "Financing Structure Explorer — distribution artwork",
+      "summary": "Explore financing categories and prepare questions based on the intended use of capital.",
+      "topic": "financing-explorer",
+      "href": "/publisher/",
+      "files": [
+        {
+          "href": "/assets/promotional/06-funding-prep-lab-financing-explorer-16x9.webp",
+          "label": "Financing Structure Explorer · Master artwork"
+        },
+        {
+          "href": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-og.png",
+          "label": "Financing Structure Explorer · og"
+        },
+        {
+          "href": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-square.webp",
+          "label": "Financing Structure Explorer · square"
+        },
+        {
+          "href": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-portrait.webp",
+          "label": "Financing Structure Explorer · portrait"
+        },
+        {
+          "href": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-thumb.webp",
+          "label": "Financing Structure Explorer · thumb"
+        },
+        {
+          "href": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-social.png",
+          "label": "Financing Structure Explorer · social"
+        }
+      ]
+    },
+    {
+      "id": "art:master-cover",
+      "kind": "Artwork",
+      "title": "Master Product Cover — distribution artwork",
+      "summary": "Share the complete collection of six free preparation tools with business owners.",
+      "topic": "master-cover",
+      "href": "/publisher/",
+      "files": [
+        {
+          "href": "/assets/promotional/07-funding-prep-lab-master-cover-16x9.webp",
+          "label": "Master Product Cover · Master artwork"
+        },
+        {
+          "href": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-og.png",
+          "label": "Master Product Cover · og"
+        },
+        {
+          "href": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-square.webp",
+          "label": "Master Product Cover · square"
+        },
+        {
+          "href": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-portrait.webp",
+          "label": "Master Product Cover · portrait"
+        },
+        {
+          "href": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-thumb.webp",
+          "label": "Master Product Cover · thumb"
+        },
+        {
+          "href": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-social.png",
+          "label": "Master Product Cover · social"
+        }
+      ]
+    },
+    {
+      "id": "art:toolkit-overview",
+      "kind": "Artwork",
+      "title": "Complete Toolkit Overview — distribution artwork",
+      "summary": "Introduce the six-tool collection in a single promotional graphic.",
+      "topic": "toolkit-overview",
+      "href": "/publisher/",
+      "files": [
+        {
+          "href": "/assets/promotional/08-funding-prep-lab-toolkit-overview-16x9.webp",
+          "label": "Complete Toolkit Overview · Master artwork"
+        },
+        {
+          "href": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-og.png",
+          "label": "Complete Toolkit Overview · og"
+        },
+        {
+          "href": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-square.webp",
+          "label": "Complete Toolkit Overview · square"
+        },
+        {
+          "href": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-portrait.webp",
+          "label": "Complete Toolkit Overview · portrait"
+        },
+        {
+          "href": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-thumb.webp",
+          "label": "Complete Toolkit Overview · thumb"
+        },
+        {
+          "href": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-social.png",
+          "label": "Complete Toolkit Overview · social"
+        }
+      ]
+    },
+    {
+      "id": "art:publisher-kit",
+      "kind": "Artwork",
+      "title": "Publisher Distribution Kit — distribution artwork",
+      "summary": "Create editorial campaigns, download publisher assets and share tracked tool links.",
+      "topic": "publisher-kit",
+      "href": "/publisher/",
+      "files": [
+        {
+          "href": "/assets/promotional/09-funding-prep-lab-publisher-kit-16x9.webp",
+          "label": "Publisher Distribution Kit · Master artwork"
+        },
+        {
+          "href": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-og.png",
+          "label": "Publisher Distribution Kit · og"
+        },
+        {
+          "href": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-square.webp",
+          "label": "Publisher Distribution Kit · square"
+        },
+        {
+          "href": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-portrait.webp",
+          "label": "Publisher Distribution Kit · portrait"
+        },
+        {
+          "href": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-thumb.webp",
+          "label": "Publisher Distribution Kit · thumb"
+        },
+        {
+          "href": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-social.png",
+          "label": "Publisher Distribution Kit · social"
+        }
+      ]
+    },
+    {
+      "id": "art:partner-kit",
+      "kind": "Artwork",
+      "title": "Partner Marketing Kit — distribution artwork",
+      "summary": "Give clients useful preparation tools with partner campaign links and marketing assets.",
+      "topic": "partner-kit",
+      "href": "/publisher/",
+      "files": [
+        {
+          "href": "/assets/promotional/10-funding-prep-lab-partner-kit-16x9.webp",
+          "label": "Partner Marketing Kit · Master artwork"
+        },
+        {
+          "href": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-og.png",
+          "label": "Partner Marketing Kit · og"
+        },
+        {
+          "href": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-square.webp",
+          "label": "Partner Marketing Kit · square"
+        },
+        {
+          "href": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-portrait.webp",
+          "label": "Partner Marketing Kit · portrait"
+        },
+        {
+          "href": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-thumb.webp",
+          "label": "Partner Marketing Kit · thumb"
+        },
+        {
+          "href": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-social.png",
+          "label": "Partner Marketing Kit · social"
+        }
+      ]
+    },
+    {
+      "id": "file:/downloads/preparation/templates.zip",
+      "kind": "Collection",
+      "title": "templates ZIP",
+      "summary": "Portable public resource.",
+      "topic": "preparation",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/downloads/preparation/templates.zip",
+          "label": "templates ZIP"
+        }
+      ]
+    },
+    {
+      "id": "file:/downloads/preparation/prompts.zip",
+      "kind": "Collection",
+      "title": "prompts ZIP",
+      "summary": "Portable public resource.",
+      "topic": "preparation",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/downloads/preparation/prompts.zip",
+          "label": "prompts ZIP"
+        }
+      ]
+    },
+    {
+      "id": "file:/downloads/preparation/playbooks.zip",
+      "kind": "Collection",
+      "title": "playbooks ZIP",
+      "summary": "Portable public resource.",
+      "topic": "preparation",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/downloads/preparation/playbooks.zip",
+          "label": "playbooks ZIP"
+        }
+      ]
+    },
+    {
+      "id": "file:/downloads/preparation/all-resources.zip",
+      "kind": "Collection",
+      "title": "all resources ZIP",
+      "summary": "Portable public resource.",
+      "topic": "preparation",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/downloads/preparation/all-resources.zip",
+          "label": "all resources ZIP"
+        }
+      ]
+    },
+    {
+      "id": "file:/downloads/developer/developer-kit.zip",
+      "kind": "Collection",
+      "title": "Developer kit ZIP",
+      "summary": "Portable public resource.",
+      "topic": "developer",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/downloads/developer/developer-kit.zip",
+          "label": "Developer kit ZIP"
+        }
+      ]
+    },
+    {
+      "id": "file:/downloads/ai-capabilities/ai-capability-kit.zip",
+      "kind": "Collection",
+      "title": "AI capability kit ZIP",
+      "summary": "Portable public resource.",
+      "topic": "ai",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/downloads/ai-capabilities/ai-capability-kit.zip",
+          "label": "AI capability kit ZIP"
+        }
+      ]
+    },
+    {
+      "id": "file:/downloads/scenarios/scenario-kit.zip",
+      "kind": "Collection",
+      "title": "Scenario kit ZIP",
+      "summary": "Portable public resource.",
+      "topic": "scenario",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/downloads/scenarios/scenario-kit.zip",
+          "label": "Scenario kit ZIP"
+        }
+      ]
+    },
+    {
+      "id": "file:/assets/distribution/publisher.zip",
+      "kind": "Collection",
+      "title": "Publisher kit ZIP",
+      "summary": "Portable public resource.",
+      "topic": "publisher",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/assets/distribution/publisher.zip",
+          "label": "Publisher kit ZIP"
+        }
+      ]
+    },
+    {
+      "id": "file:/assets/distribution/partner.zip",
+      "kind": "Collection",
+      "title": "Partner kit ZIP",
+      "summary": "Portable public resource.",
+      "topic": "publisher",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/assets/distribution/partner.zip",
+          "label": "Partner kit ZIP"
+        }
+      ]
+    },
+    {
+      "id": "file:/developer-kit/capabilities.json",
+      "kind": "Registry",
+      "title": "Developer capability registry",
+      "summary": "Portable public resource.",
+      "topic": "developer",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/developer-kit/capabilities.json",
+          "label": "Developer capability registry"
+        }
+      ]
+    },
+    {
+      "id": "file:/ai-kit/registry.json",
+      "kind": "Registry",
+      "title": "AI capability registry",
+      "summary": "Portable public resource.",
+      "topic": "ai",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/ai-kit/registry.json",
+          "label": "AI capability registry"
+        }
+      ]
+    },
+    {
+      "id": "file:/assets/js/scenario-registry.json",
+      "kind": "Registry",
+      "title": "Synthetic scenario registry",
+      "summary": "Portable public resource.",
+      "topic": "scenario",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/assets/js/scenario-registry.json",
+          "label": "Synthetic scenario registry"
+        }
+      ]
+    },
+    {
+      "id": "file:/assets/js/resource-library.json",
+      "kind": "Registry",
+      "title": "Preparation resource registry",
+      "summary": "Portable public resource.",
+      "topic": "preparation",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/assets/js/resource-library.json",
+          "label": "Preparation resource registry"
+        }
+      ]
+    },
+    {
+      "id": "file:/assets/js/publisher-registry.json",
+      "kind": "Registry",
+      "title": "Distribution artwork registry",
+      "summary": "Portable public resource.",
+      "topic": "publisher",
+      "href": "/downloads/",
+      "files": [
+        {
+          "href": "/assets/js/publisher-registry.json",
+          "label": "Distribution artwork registry"
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "id": "/downloads/preparation/cash-flow-worksheet.md",
+      "title": "Monthly cash flow worksheet · MD",
+      "summary": "Download Monthly cash flow worksheet · MD",
+      "kind": "Template",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-flow-worksheet.md"
+    },
+    {
+      "id": "/downloads/preparation/cash-flow-worksheet.txt",
+      "title": "Monthly cash flow worksheet · TXT",
+      "summary": "Download Monthly cash flow worksheet · TXT",
+      "kind": "Template",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-flow-worksheet.txt"
+    },
+    {
+      "id": "/downloads/preparation/cash-flow-worksheet.json",
+      "title": "Monthly cash flow worksheet · JSON",
+      "summary": "Download Monthly cash flow worksheet · JSON",
+      "kind": "Template",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-flow-worksheet.json"
+    },
+    {
+      "id": "/downloads/preparation/cash-flow-worksheet.yaml",
+      "title": "Monthly cash flow worksheet · YAML",
+      "summary": "Download Monthly cash flow worksheet · YAML",
+      "kind": "Template",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-flow-worksheet.yaml"
+    },
+    {
+      "id": "/downloads/preparation/cash-flow-worksheet.csv",
+      "title": "Monthly cash flow worksheet · CSV",
+      "summary": "Download Monthly cash flow worksheet · CSV",
+      "kind": "Template",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-flow-worksheet.csv"
+    },
+    {
+      "id": "/downloads/preparation/document-inventory.md",
+      "title": "Funding document inventory · MD",
+      "summary": "Download Funding document inventory · MD",
+      "kind": "Template",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-inventory.md"
+    },
+    {
+      "id": "/downloads/preparation/document-inventory.txt",
+      "title": "Funding document inventory · TXT",
+      "summary": "Download Funding document inventory · TXT",
+      "kind": "Template",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-inventory.txt"
+    },
+    {
+      "id": "/downloads/preparation/document-inventory.json",
+      "title": "Funding document inventory · JSON",
+      "summary": "Download Funding document inventory · JSON",
+      "kind": "Template",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-inventory.json"
+    },
+    {
+      "id": "/downloads/preparation/document-inventory.yaml",
+      "title": "Funding document inventory · YAML",
+      "summary": "Download Funding document inventory · YAML",
+      "kind": "Template",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-inventory.yaml"
+    },
+    {
+      "id": "/downloads/preparation/document-inventory.csv",
+      "title": "Funding document inventory · CSV",
+      "summary": "Download Funding document inventory · CSV",
+      "kind": "Template",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-inventory.csv"
+    },
+    {
+      "id": "/downloads/preparation/workflow-brief.md",
+      "title": "AI task and verification brief · MD",
+      "summary": "Download AI task and verification brief · MD",
+      "kind": "Template",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/workflow-brief.md"
+    },
+    {
+      "id": "/downloads/preparation/workflow-brief.txt",
+      "title": "AI task and verification brief · TXT",
+      "summary": "Download AI task and verification brief · TXT",
+      "kind": "Template",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/workflow-brief.txt"
+    },
+    {
+      "id": "/downloads/preparation/workflow-brief.json",
+      "title": "AI task and verification brief · JSON",
+      "summary": "Download AI task and verification brief · JSON",
+      "kind": "Template",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/workflow-brief.json"
+    },
+    {
+      "id": "/downloads/preparation/workflow-brief.yaml",
+      "title": "AI task and verification brief · YAML",
+      "summary": "Download AI task and verification brief · YAML",
+      "kind": "Template",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/workflow-brief.yaml"
+    },
+    {
+      "id": "/downloads/preparation/workflow-brief.csv",
+      "title": "AI task and verification brief · CSV",
+      "summary": "Download AI task and verification brief · CSV",
+      "kind": "Template",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/workflow-brief.csv"
+    },
+    {
+      "id": "/downloads/preparation/subscription-economics.md",
+      "title": "AI subscription economics worksheet · MD",
+      "summary": "Download AI subscription economics worksheet · MD",
+      "kind": "Template",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/subscription-economics.md"
+    },
+    {
+      "id": "/downloads/preparation/subscription-economics.txt",
+      "title": "AI subscription economics worksheet · TXT",
+      "summary": "Download AI subscription economics worksheet · TXT",
+      "kind": "Template",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/subscription-economics.txt"
+    },
+    {
+      "id": "/downloads/preparation/subscription-economics.json",
+      "title": "AI subscription economics worksheet · JSON",
+      "summary": "Download AI subscription economics worksheet · JSON",
+      "kind": "Template",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/subscription-economics.json"
+    },
+    {
+      "id": "/downloads/preparation/subscription-economics.yaml",
+      "title": "AI subscription economics worksheet · YAML",
+      "summary": "Download AI subscription economics worksheet · YAML",
+      "kind": "Template",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/subscription-economics.yaml"
+    },
+    {
+      "id": "/downloads/preparation/subscription-economics.csv",
+      "title": "AI subscription economics worksheet · CSV",
+      "summary": "Download AI subscription economics worksheet · CSV",
+      "kind": "Template",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/subscription-economics.csv"
+    },
+    {
+      "id": "/downloads/preparation/data-sharing-review.md",
+      "title": "Financial data sharing review · MD",
+      "summary": "Download Financial data sharing review · MD",
+      "kind": "Template",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/data-sharing-review.md"
+    },
+    {
+      "id": "/downloads/preparation/data-sharing-review.txt",
+      "title": "Financial data sharing review · TXT",
+      "summary": "Download Financial data sharing review · TXT",
+      "kind": "Template",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/data-sharing-review.txt"
+    },
+    {
+      "id": "/downloads/preparation/data-sharing-review.json",
+      "title": "Financial data sharing review · JSON",
+      "summary": "Download Financial data sharing review · JSON",
+      "kind": "Template",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/data-sharing-review.json"
+    },
+    {
+      "id": "/downloads/preparation/data-sharing-review.yaml",
+      "title": "Financial data sharing review · YAML",
+      "summary": "Download Financial data sharing review · YAML",
+      "kind": "Template",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/data-sharing-review.yaml"
+    },
+    {
+      "id": "/downloads/preparation/data-sharing-review.csv",
+      "title": "Financial data sharing review · CSV",
+      "summary": "Download Financial data sharing review · CSV",
+      "kind": "Template",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/data-sharing-review.csv"
+    },
+    {
+      "id": "/downloads/preparation/financing-comparison.md",
+      "title": "Financing offer comparison worksheet · MD",
+      "summary": "Download Financing offer comparison worksheet · MD",
+      "kind": "Template",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/financing-comparison.md"
+    },
+    {
+      "id": "/downloads/preparation/financing-comparison.txt",
+      "title": "Financing offer comparison worksheet · TXT",
+      "summary": "Download Financing offer comparison worksheet · TXT",
+      "kind": "Template",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/financing-comparison.txt"
+    },
+    {
+      "id": "/downloads/preparation/financing-comparison.json",
+      "title": "Financing offer comparison worksheet · JSON",
+      "summary": "Download Financing offer comparison worksheet · JSON",
+      "kind": "Template",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/financing-comparison.json"
+    },
+    {
+      "id": "/downloads/preparation/financing-comparison.yaml",
+      "title": "Financing offer comparison worksheet · YAML",
+      "summary": "Download Financing offer comparison worksheet · YAML",
+      "kind": "Template",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/financing-comparison.yaml"
+    },
+    {
+      "id": "/downloads/preparation/financing-comparison.csv",
+      "title": "Financing offer comparison worksheet · CSV",
+      "summary": "Download Financing offer comparison worksheet · CSV",
+      "kind": "Template",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/financing-comparison.csv"
+    },
+    {
+      "id": "/downloads/preparation/cash-flow-reconciliation.md",
+      "title": "Cash flow reconciliation prompt · MD",
+      "summary": "Download Cash flow reconciliation prompt · MD",
+      "kind": "Prompt",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-flow-reconciliation.md"
+    },
+    {
+      "id": "/downloads/preparation/cash-flow-reconciliation.txt",
+      "title": "Cash flow reconciliation prompt · TXT",
+      "summary": "Download Cash flow reconciliation prompt · TXT",
+      "kind": "Prompt",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-flow-reconciliation.txt"
+    },
+    {
+      "id": "/downloads/preparation/cash-flow-reconciliation.json",
+      "title": "Cash flow reconciliation prompt · JSON",
+      "summary": "Download Cash flow reconciliation prompt · JSON",
+      "kind": "Prompt",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-flow-reconciliation.json"
+    },
+    {
+      "id": "/downloads/preparation/cash-flow-reconciliation.yaml",
+      "title": "Cash flow reconciliation prompt · YAML",
+      "summary": "Download Cash flow reconciliation prompt · YAML",
+      "kind": "Prompt",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-flow-reconciliation.yaml"
+    },
+    {
+      "id": "/downloads/preparation/document-gap-review.md",
+      "title": "Document gap review prompt · MD",
+      "summary": "Download Document gap review prompt · MD",
+      "kind": "Prompt",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-gap-review.md"
+    },
+    {
+      "id": "/downloads/preparation/document-gap-review.txt",
+      "title": "Document gap review prompt · TXT",
+      "summary": "Download Document gap review prompt · TXT",
+      "kind": "Prompt",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-gap-review.txt"
+    },
+    {
+      "id": "/downloads/preparation/document-gap-review.json",
+      "title": "Document gap review prompt · JSON",
+      "summary": "Download Document gap review prompt · JSON",
+      "kind": "Prompt",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-gap-review.json"
+    },
+    {
+      "id": "/downloads/preparation/document-gap-review.yaml",
+      "title": "Document gap review prompt · YAML",
+      "summary": "Download Document gap review prompt · YAML",
+      "kind": "Prompt",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-gap-review.yaml"
+    },
+    {
+      "id": "/downloads/preparation/bounded-workflow-design.md",
+      "title": "AI workflow design prompt · MD",
+      "summary": "Download AI workflow design prompt · MD",
+      "kind": "Prompt",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/bounded-workflow-design.md"
+    },
+    {
+      "id": "/downloads/preparation/bounded-workflow-design.txt",
+      "title": "AI workflow design prompt · TXT",
+      "summary": "Download AI workflow design prompt · TXT",
+      "kind": "Prompt",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/bounded-workflow-design.txt"
+    },
+    {
+      "id": "/downloads/preparation/bounded-workflow-design.json",
+      "title": "AI workflow design prompt · JSON",
+      "summary": "Download AI workflow design prompt · JSON",
+      "kind": "Prompt",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/bounded-workflow-design.json"
+    },
+    {
+      "id": "/downloads/preparation/bounded-workflow-design.yaml",
+      "title": "AI workflow design prompt · YAML",
+      "summary": "Download AI workflow design prompt · YAML",
+      "kind": "Prompt",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/bounded-workflow-design.yaml"
+    },
+    {
+      "id": "/downloads/preparation/roi-assumption-review.md",
+      "title": "AI ROI assumptions review prompt · MD",
+      "summary": "Download AI ROI assumptions review prompt · MD",
+      "kind": "Prompt",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/roi-assumption-review.md"
+    },
+    {
+      "id": "/downloads/preparation/roi-assumption-review.txt",
+      "title": "AI ROI assumptions review prompt · TXT",
+      "summary": "Download AI ROI assumptions review prompt · TXT",
+      "kind": "Prompt",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/roi-assumption-review.txt"
+    },
+    {
+      "id": "/downloads/preparation/roi-assumption-review.json",
+      "title": "AI ROI assumptions review prompt · JSON",
+      "summary": "Download AI ROI assumptions review prompt · JSON",
+      "kind": "Prompt",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/roi-assumption-review.json"
+    },
+    {
+      "id": "/downloads/preparation/roi-assumption-review.yaml",
+      "title": "AI ROI assumptions review prompt · YAML",
+      "summary": "Download AI ROI assumptions review prompt · YAML",
+      "kind": "Prompt",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/roi-assumption-review.yaml"
+    },
+    {
+      "id": "/downloads/preparation/privacy-control-review.md",
+      "title": "AI financial privacy control review prompt · MD",
+      "summary": "Download AI financial privacy control review prompt · MD",
+      "kind": "Prompt",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/privacy-control-review.md"
+    },
+    {
+      "id": "/downloads/preparation/privacy-control-review.txt",
+      "title": "AI financial privacy control review prompt · TXT",
+      "summary": "Download AI financial privacy control review prompt · TXT",
+      "kind": "Prompt",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/privacy-control-review.txt"
+    },
+    {
+      "id": "/downloads/preparation/privacy-control-review.json",
+      "title": "AI financial privacy control review prompt · JSON",
+      "summary": "Download AI financial privacy control review prompt · JSON",
+      "kind": "Prompt",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/privacy-control-review.json"
+    },
+    {
+      "id": "/downloads/preparation/privacy-control-review.yaml",
+      "title": "AI financial privacy control review prompt · YAML",
+      "summary": "Download AI financial privacy control review prompt · YAML",
+      "kind": "Prompt",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/privacy-control-review.yaml"
+    },
+    {
+      "id": "/downloads/preparation/offer-question-builder.md",
+      "title": "Financing offer question builder · MD",
+      "summary": "Download Financing offer question builder · MD",
+      "kind": "Prompt",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/offer-question-builder.md"
+    },
+    {
+      "id": "/downloads/preparation/offer-question-builder.txt",
+      "title": "Financing offer question builder · TXT",
+      "summary": "Download Financing offer question builder · TXT",
+      "kind": "Prompt",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/offer-question-builder.txt"
+    },
+    {
+      "id": "/downloads/preparation/offer-question-builder.json",
+      "title": "Financing offer question builder · JSON",
+      "summary": "Download Financing offer question builder · JSON",
+      "kind": "Prompt",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/offer-question-builder.json"
+    },
+    {
+      "id": "/downloads/preparation/offer-question-builder.yaml",
+      "title": "Financing offer question builder · YAML",
+      "summary": "Download Financing offer question builder · YAML",
+      "kind": "Prompt",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/offer-question-builder.yaml"
+    },
+    {
+      "id": "/downloads/preparation/cash-gap-preparation.md",
+      "title": "Cash gap preparation playbook · MD",
+      "summary": "Download Cash gap preparation playbook · MD",
+      "kind": "Playbook",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-gap-preparation.md"
+    },
+    {
+      "id": "/downloads/preparation/cash-gap-preparation.txt",
+      "title": "Cash gap preparation playbook · TXT",
+      "summary": "Download Cash gap preparation playbook · TXT",
+      "kind": "Playbook",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-gap-preparation.txt"
+    },
+    {
+      "id": "/downloads/preparation/cash-gap-preparation.json",
+      "title": "Cash gap preparation playbook · JSON",
+      "summary": "Download Cash gap preparation playbook · JSON",
+      "kind": "Playbook",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-gap-preparation.json"
+    },
+    {
+      "id": "/downloads/preparation/cash-gap-preparation.yaml",
+      "title": "Cash gap preparation playbook · YAML",
+      "summary": "Download Cash gap preparation playbook · YAML",
+      "kind": "Playbook",
+      "topic": "cash-gap",
+      "href": "/downloads/preparation/cash-gap-preparation.yaml"
+    },
+    {
+      "id": "/downloads/preparation/document-room-preparation.md",
+      "title": "Lender-ready document room playbook · MD",
+      "summary": "Download Lender-ready document room playbook · MD",
+      "kind": "Playbook",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-room-preparation.md"
+    },
+    {
+      "id": "/downloads/preparation/document-room-preparation.txt",
+      "title": "Lender-ready document room playbook · TXT",
+      "summary": "Download Lender-ready document room playbook · TXT",
+      "kind": "Playbook",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-room-preparation.txt"
+    },
+    {
+      "id": "/downloads/preparation/document-room-preparation.json",
+      "title": "Lender-ready document room playbook · JSON",
+      "summary": "Download Lender-ready document room playbook · JSON",
+      "kind": "Playbook",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-room-preparation.json"
+    },
+    {
+      "id": "/downloads/preparation/document-room-preparation.yaml",
+      "title": "Lender-ready document room playbook · YAML",
+      "summary": "Download Lender-ready document room playbook · YAML",
+      "kind": "Playbook",
+      "topic": "document-checklist",
+      "href": "/downloads/preparation/document-room-preparation.yaml"
+    },
+    {
+      "id": "/downloads/preparation/ai-assisted-preparation.md",
+      "title": "AI-assisted preparation workflow · MD",
+      "summary": "Download AI-assisted preparation workflow · MD",
+      "kind": "Playbook",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/ai-assisted-preparation.md"
+    },
+    {
+      "id": "/downloads/preparation/ai-assisted-preparation.txt",
+      "title": "AI-assisted preparation workflow · TXT",
+      "summary": "Download AI-assisted preparation workflow · TXT",
+      "kind": "Playbook",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/ai-assisted-preparation.txt"
+    },
+    {
+      "id": "/downloads/preparation/ai-assisted-preparation.json",
+      "title": "AI-assisted preparation workflow · JSON",
+      "summary": "Download AI-assisted preparation workflow · JSON",
+      "kind": "Playbook",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/ai-assisted-preparation.json"
+    },
+    {
+      "id": "/downloads/preparation/ai-assisted-preparation.yaml",
+      "title": "AI-assisted preparation workflow · YAML",
+      "summary": "Download AI-assisted preparation workflow · YAML",
+      "kind": "Playbook",
+      "topic": "workflow-builder",
+      "href": "/downloads/preparation/ai-assisted-preparation.yaml"
+    },
+    {
+      "id": "/downloads/preparation/software-trial-evaluation.md",
+      "title": "AI software trial evaluation playbook · MD",
+      "summary": "Download AI software trial evaluation playbook · MD",
+      "kind": "Playbook",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/software-trial-evaluation.md"
+    },
+    {
+      "id": "/downloads/preparation/software-trial-evaluation.txt",
+      "title": "AI software trial evaluation playbook · TXT",
+      "summary": "Download AI software trial evaluation playbook · TXT",
+      "kind": "Playbook",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/software-trial-evaluation.txt"
+    },
+    {
+      "id": "/downloads/preparation/software-trial-evaluation.json",
+      "title": "AI software trial evaluation playbook · JSON",
+      "summary": "Download AI software trial evaluation playbook · JSON",
+      "kind": "Playbook",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/software-trial-evaluation.json"
+    },
+    {
+      "id": "/downloads/preparation/software-trial-evaluation.yaml",
+      "title": "AI software trial evaluation playbook · YAML",
+      "summary": "Download AI software trial evaluation playbook · YAML",
+      "kind": "Playbook",
+      "topic": "tool-roi",
+      "href": "/downloads/preparation/software-trial-evaluation.yaml"
+    },
+    {
+      "id": "/downloads/preparation/safe-ai-data-handling.md",
+      "title": "Safe AI financial data handling playbook · MD",
+      "summary": "Download Safe AI financial data handling playbook · MD",
+      "kind": "Playbook",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/safe-ai-data-handling.md"
+    },
+    {
+      "id": "/downloads/preparation/safe-ai-data-handling.txt",
+      "title": "Safe AI financial data handling playbook · TXT",
+      "summary": "Download Safe AI financial data handling playbook · TXT",
+      "kind": "Playbook",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/safe-ai-data-handling.txt"
+    },
+    {
+      "id": "/downloads/preparation/safe-ai-data-handling.json",
+      "title": "Safe AI financial data handling playbook · JSON",
+      "summary": "Download Safe AI financial data handling playbook · JSON",
+      "kind": "Playbook",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/safe-ai-data-handling.json"
+    },
+    {
+      "id": "/downloads/preparation/safe-ai-data-handling.yaml",
+      "title": "Safe AI financial data handling playbook · YAML",
+      "summary": "Download Safe AI financial data handling playbook · YAML",
+      "kind": "Playbook",
+      "topic": "data-safety",
+      "href": "/downloads/preparation/safe-ai-data-handling.yaml"
+    },
+    {
+      "id": "/downloads/preparation/financing-conversation-prep.md",
+      "title": "Financing conversation preparation playbook · MD",
+      "summary": "Download Financing conversation preparation playbook · MD",
+      "kind": "Playbook",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/financing-conversation-prep.md"
+    },
+    {
+      "id": "/downloads/preparation/financing-conversation-prep.txt",
+      "title": "Financing conversation preparation playbook · TXT",
+      "summary": "Download Financing conversation preparation playbook · TXT",
+      "kind": "Playbook",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/financing-conversation-prep.txt"
+    },
+    {
+      "id": "/downloads/preparation/financing-conversation-prep.json",
+      "title": "Financing conversation preparation playbook · JSON",
+      "summary": "Download Financing conversation preparation playbook · JSON",
+      "kind": "Playbook",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/financing-conversation-prep.json"
+    },
+    {
+      "id": "/downloads/preparation/financing-conversation-prep.yaml",
+      "title": "Financing conversation preparation playbook · YAML",
+      "summary": "Download Financing conversation preparation playbook · YAML",
+      "kind": "Playbook",
+      "topic": "financing-explorer",
+      "href": "/downloads/preparation/financing-conversation-prep.yaml"
+    },
+    {
+      "id": "/developer-kit/schemas/cash-gap.input.schema.json",
+      "title": "Cash flow and reserve · Input schema",
+      "summary": "Download Cash flow and reserve · Input schema",
+      "kind": "Schema",
+      "topic": "cash-gap",
+      "href": "/developer-kit/schemas/cash-gap.input.schema.json"
+    },
+    {
+      "id": "/developer-kit/schemas/cash-gap.output.schema.json",
+      "title": "Cash flow and reserve · Output schema",
+      "summary": "Download Cash flow and reserve · Output schema",
+      "kind": "Schema",
+      "topic": "cash-gap",
+      "href": "/developer-kit/schemas/cash-gap.output.schema.json"
+    },
+    {
+      "id": "/developer-kit/schemas/document-checklist.input.schema.json",
+      "title": "Document preparation · Input schema",
+      "summary": "Download Document preparation · Input schema",
+      "kind": "Schema",
+      "topic": "document-checklist",
+      "href": "/developer-kit/schemas/document-checklist.input.schema.json"
+    },
+    {
+      "id": "/developer-kit/schemas/document-checklist.output.schema.json",
+      "title": "Document preparation · Output schema",
+      "summary": "Download Document preparation · Output schema",
+      "kind": "Schema",
+      "topic": "document-checklist",
+      "href": "/developer-kit/schemas/document-checklist.output.schema.json"
+    },
+    {
+      "id": "/developer-kit/schemas/workflow-builder.input.schema.json",
+      "title": "AI workflow · Input schema",
+      "summary": "Download AI workflow · Input schema",
+      "kind": "Schema",
+      "topic": "workflow-builder",
+      "href": "/developer-kit/schemas/workflow-builder.input.schema.json"
+    },
+    {
+      "id": "/developer-kit/schemas/workflow-builder.output.schema.json",
+      "title": "AI workflow · Output schema",
+      "summary": "Download AI workflow · Output schema",
+      "kind": "Schema",
+      "topic": "workflow-builder",
+      "href": "/developer-kit/schemas/workflow-builder.output.schema.json"
+    },
+    {
+      "id": "/developer-kit/schemas/tool-roi.input.schema.json",
+      "title": "Software economics · Input schema",
+      "summary": "Download Software economics · Input schema",
+      "kind": "Schema",
+      "topic": "tool-roi",
+      "href": "/developer-kit/schemas/tool-roi.input.schema.json"
+    },
+    {
+      "id": "/developer-kit/schemas/tool-roi.output.schema.json",
+      "title": "Software economics · Output schema",
+      "summary": "Download Software economics · Output schema",
+      "kind": "Schema",
+      "topic": "tool-roi",
+      "href": "/developer-kit/schemas/tool-roi.output.schema.json"
+    },
+    {
+      "id": "/developer-kit/schemas/data-safety.input.schema.json",
+      "title": "Data safety · Input schema",
+      "summary": "Download Data safety · Input schema",
+      "kind": "Schema",
+      "topic": "data-safety",
+      "href": "/developer-kit/schemas/data-safety.input.schema.json"
+    },
+    {
+      "id": "/developer-kit/schemas/data-safety.output.schema.json",
+      "title": "Data safety · Output schema",
+      "summary": "Download Data safety · Output schema",
+      "kind": "Schema",
+      "topic": "data-safety",
+      "href": "/developer-kit/schemas/data-safety.output.schema.json"
+    },
+    {
+      "id": "/developer-kit/schemas/financing-explorer.input.schema.json",
+      "title": "Financing research · Input schema",
+      "summary": "Download Financing research · Input schema",
+      "kind": "Schema",
+      "topic": "financing-explorer",
+      "href": "/developer-kit/schemas/financing-explorer.input.schema.json"
+    },
+    {
+      "id": "/developer-kit/schemas/financing-explorer.output.schema.json",
+      "title": "Financing research · Output schema",
+      "summary": "Download Financing research · Output schema",
+      "kind": "Schema",
+      "topic": "financing-explorer",
+      "href": "/developer-kit/schemas/financing-explorer.output.schema.json"
+    },
+    {
+      "id": "/developer-kit/schemas/preparation-package.schema.json",
+      "title": "Preparation package schema",
+      "summary": "Download Preparation package schema",
+      "kind": "Schema",
+      "topic": "workspace",
+      "href": "/developer-kit/schemas/preparation-package.schema.json"
+    },
+    {
+      "id": "/ai-kit/skills/cash-flow-preparation/SKILL.md",
+      "title": "Cash Flow Preparation · SKILL.md",
+      "summary": "Download Cash Flow Preparation · SKILL.md",
+      "kind": "Skill",
+      "topic": "cash-gap",
+      "href": "/ai-kit/skills/cash-flow-preparation/SKILL.md"
+    },
+    {
+      "id": "/downloads/ai-capabilities/cash-flow-preparation.zip",
+      "title": "Cash Flow Preparation · Skill ZIP",
+      "summary": "Download Cash Flow Preparation · Skill ZIP",
+      "kind": "Skill",
+      "topic": "cash-gap",
+      "href": "/downloads/ai-capabilities/cash-flow-preparation.zip"
+    },
+    {
+      "id": "/ai-kit/agents/cash-flow-preparation.md",
+      "title": "Cash Flow Preparation · Agent MD",
+      "summary": "Download Cash Flow Preparation · Agent MD",
+      "kind": "Agent",
+      "topic": "cash-gap",
+      "href": "/ai-kit/agents/cash-flow-preparation.md"
+    },
+    {
+      "id": "/ai-kit/agents/cash-flow-preparation.txt",
+      "title": "Cash Flow Preparation · Agent TXT",
+      "summary": "Download Cash Flow Preparation · Agent TXT",
+      "kind": "Agent",
+      "topic": "cash-gap",
+      "href": "/ai-kit/agents/cash-flow-preparation.txt"
+    },
+    {
+      "id": "/ai-kit/agents/cash-flow-preparation.json",
+      "title": "Cash Flow Preparation · Agent JSON",
+      "summary": "Download Cash Flow Preparation · Agent JSON",
+      "kind": "Agent",
+      "topic": "cash-gap",
+      "href": "/ai-kit/agents/cash-flow-preparation.json"
+    },
+    {
+      "id": "/ai-kit/workflows/cash-flow-preparation.yaml",
+      "title": "Cash Flow Preparation · YAML recipe",
+      "summary": "Download Cash Flow Preparation · YAML recipe",
+      "kind": "Workflow",
+      "topic": "cash-gap",
+      "href": "/ai-kit/workflows/cash-flow-preparation.yaml"
+    },
+    {
+      "id": "/ai-kit/tools/cash-gap.json",
+      "title": "Cash Flow Preparation · Tool definition",
+      "summary": "Download Cash Flow Preparation · Tool definition",
+      "kind": "Workflow",
+      "topic": "cash-gap",
+      "href": "/ai-kit/tools/cash-gap.json"
+    },
+    {
+      "id": "/ai-kit/skills/document-readiness-review/SKILL.md",
+      "title": "Document Readiness Review · SKILL.md",
+      "summary": "Download Document Readiness Review · SKILL.md",
+      "kind": "Skill",
+      "topic": "document-checklist",
+      "href": "/ai-kit/skills/document-readiness-review/SKILL.md"
+    },
+    {
+      "id": "/downloads/ai-capabilities/document-readiness-review.zip",
+      "title": "Document Readiness Review · Skill ZIP",
+      "summary": "Download Document Readiness Review · Skill ZIP",
+      "kind": "Skill",
+      "topic": "document-checklist",
+      "href": "/downloads/ai-capabilities/document-readiness-review.zip"
+    },
+    {
+      "id": "/ai-kit/agents/document-readiness-review.md",
+      "title": "Document Readiness Review · Agent MD",
+      "summary": "Download Document Readiness Review · Agent MD",
+      "kind": "Agent",
+      "topic": "document-checklist",
+      "href": "/ai-kit/agents/document-readiness-review.md"
+    },
+    {
+      "id": "/ai-kit/agents/document-readiness-review.txt",
+      "title": "Document Readiness Review · Agent TXT",
+      "summary": "Download Document Readiness Review · Agent TXT",
+      "kind": "Agent",
+      "topic": "document-checklist",
+      "href": "/ai-kit/agents/document-readiness-review.txt"
+    },
+    {
+      "id": "/ai-kit/agents/document-readiness-review.json",
+      "title": "Document Readiness Review · Agent JSON",
+      "summary": "Download Document Readiness Review · Agent JSON",
+      "kind": "Agent",
+      "topic": "document-checklist",
+      "href": "/ai-kit/agents/document-readiness-review.json"
+    },
+    {
+      "id": "/ai-kit/workflows/document-readiness-review.yaml",
+      "title": "Document Readiness Review · YAML recipe",
+      "summary": "Download Document Readiness Review · YAML recipe",
+      "kind": "Workflow",
+      "topic": "document-checklist",
+      "href": "/ai-kit/workflows/document-readiness-review.yaml"
+    },
+    {
+      "id": "/ai-kit/tools/document-checklist.json",
+      "title": "Document Readiness Review · Tool definition",
+      "summary": "Download Document Readiness Review · Tool definition",
+      "kind": "Workflow",
+      "topic": "document-checklist",
+      "href": "/ai-kit/tools/document-checklist.json"
+    },
+    {
+      "id": "/ai-kit/skills/ai-funding-workflow-design/SKILL.md",
+      "title": "AI Funding Workflow Design · SKILL.md",
+      "summary": "Download AI Funding Workflow Design · SKILL.md",
+      "kind": "Skill",
+      "topic": "workflow-builder",
+      "href": "/ai-kit/skills/ai-funding-workflow-design/SKILL.md"
+    },
+    {
+      "id": "/downloads/ai-capabilities/ai-funding-workflow-design.zip",
+      "title": "AI Funding Workflow Design · Skill ZIP",
+      "summary": "Download AI Funding Workflow Design · Skill ZIP",
+      "kind": "Skill",
+      "topic": "workflow-builder",
+      "href": "/downloads/ai-capabilities/ai-funding-workflow-design.zip"
+    },
+    {
+      "id": "/ai-kit/agents/ai-funding-workflow-design.md",
+      "title": "AI Funding Workflow Design · Agent MD",
+      "summary": "Download AI Funding Workflow Design · Agent MD",
+      "kind": "Agent",
+      "topic": "workflow-builder",
+      "href": "/ai-kit/agents/ai-funding-workflow-design.md"
+    },
+    {
+      "id": "/ai-kit/agents/ai-funding-workflow-design.txt",
+      "title": "AI Funding Workflow Design · Agent TXT",
+      "summary": "Download AI Funding Workflow Design · Agent TXT",
+      "kind": "Agent",
+      "topic": "workflow-builder",
+      "href": "/ai-kit/agents/ai-funding-workflow-design.txt"
+    },
+    {
+      "id": "/ai-kit/agents/ai-funding-workflow-design.json",
+      "title": "AI Funding Workflow Design · Agent JSON",
+      "summary": "Download AI Funding Workflow Design · Agent JSON",
+      "kind": "Agent",
+      "topic": "workflow-builder",
+      "href": "/ai-kit/agents/ai-funding-workflow-design.json"
+    },
+    {
+      "id": "/ai-kit/workflows/ai-funding-workflow-design.yaml",
+      "title": "AI Funding Workflow Design · YAML recipe",
+      "summary": "Download AI Funding Workflow Design · YAML recipe",
+      "kind": "Workflow",
+      "topic": "workflow-builder",
+      "href": "/ai-kit/workflows/ai-funding-workflow-design.yaml"
+    },
+    {
+      "id": "/ai-kit/tools/workflow-builder.json",
+      "title": "AI Funding Workflow Design · Tool definition",
+      "summary": "Download AI Funding Workflow Design · Tool definition",
+      "kind": "Workflow",
+      "topic": "workflow-builder",
+      "href": "/ai-kit/tools/workflow-builder.json"
+    },
+    {
+      "id": "/ai-kit/skills/software-economics-review/SKILL.md",
+      "title": "Software Economics Review · SKILL.md",
+      "summary": "Download Software Economics Review · SKILL.md",
+      "kind": "Skill",
+      "topic": "tool-roi",
+      "href": "/ai-kit/skills/software-economics-review/SKILL.md"
+    },
+    {
+      "id": "/downloads/ai-capabilities/software-economics-review.zip",
+      "title": "Software Economics Review · Skill ZIP",
+      "summary": "Download Software Economics Review · Skill ZIP",
+      "kind": "Skill",
+      "topic": "tool-roi",
+      "href": "/downloads/ai-capabilities/software-economics-review.zip"
+    },
+    {
+      "id": "/ai-kit/agents/software-economics-review.md",
+      "title": "Software Economics Review · Agent MD",
+      "summary": "Download Software Economics Review · Agent MD",
+      "kind": "Agent",
+      "topic": "tool-roi",
+      "href": "/ai-kit/agents/software-economics-review.md"
+    },
+    {
+      "id": "/ai-kit/agents/software-economics-review.txt",
+      "title": "Software Economics Review · Agent TXT",
+      "summary": "Download Software Economics Review · Agent TXT",
+      "kind": "Agent",
+      "topic": "tool-roi",
+      "href": "/ai-kit/agents/software-economics-review.txt"
+    },
+    {
+      "id": "/ai-kit/agents/software-economics-review.json",
+      "title": "Software Economics Review · Agent JSON",
+      "summary": "Download Software Economics Review · Agent JSON",
+      "kind": "Agent",
+      "topic": "tool-roi",
+      "href": "/ai-kit/agents/software-economics-review.json"
+    },
+    {
+      "id": "/ai-kit/workflows/software-economics-review.yaml",
+      "title": "Software Economics Review · YAML recipe",
+      "summary": "Download Software Economics Review · YAML recipe",
+      "kind": "Workflow",
+      "topic": "tool-roi",
+      "href": "/ai-kit/workflows/software-economics-review.yaml"
+    },
+    {
+      "id": "/ai-kit/tools/tool-roi.json",
+      "title": "Software Economics Review · Tool definition",
+      "summary": "Download Software Economics Review · Tool definition",
+      "kind": "Workflow",
+      "topic": "tool-roi",
+      "href": "/ai-kit/tools/tool-roi.json"
+    },
+    {
+      "id": "/ai-kit/skills/financial-data-safety-review/SKILL.md",
+      "title": "Financial Data Safety Review · SKILL.md",
+      "summary": "Download Financial Data Safety Review · SKILL.md",
+      "kind": "Skill",
+      "topic": "data-safety",
+      "href": "/ai-kit/skills/financial-data-safety-review/SKILL.md"
+    },
+    {
+      "id": "/downloads/ai-capabilities/financial-data-safety-review.zip",
+      "title": "Financial Data Safety Review · Skill ZIP",
+      "summary": "Download Financial Data Safety Review · Skill ZIP",
+      "kind": "Skill",
+      "topic": "data-safety",
+      "href": "/downloads/ai-capabilities/financial-data-safety-review.zip"
+    },
+    {
+      "id": "/ai-kit/agents/financial-data-safety-review.md",
+      "title": "Financial Data Safety Review · Agent MD",
+      "summary": "Download Financial Data Safety Review · Agent MD",
+      "kind": "Agent",
+      "topic": "data-safety",
+      "href": "/ai-kit/agents/financial-data-safety-review.md"
+    },
+    {
+      "id": "/ai-kit/agents/financial-data-safety-review.txt",
+      "title": "Financial Data Safety Review · Agent TXT",
+      "summary": "Download Financial Data Safety Review · Agent TXT",
+      "kind": "Agent",
+      "topic": "data-safety",
+      "href": "/ai-kit/agents/financial-data-safety-review.txt"
+    },
+    {
+      "id": "/ai-kit/agents/financial-data-safety-review.json",
+      "title": "Financial Data Safety Review · Agent JSON",
+      "summary": "Download Financial Data Safety Review · Agent JSON",
+      "kind": "Agent",
+      "topic": "data-safety",
+      "href": "/ai-kit/agents/financial-data-safety-review.json"
+    },
+    {
+      "id": "/ai-kit/workflows/financial-data-safety-review.yaml",
+      "title": "Financial Data Safety Review · YAML recipe",
+      "summary": "Download Financial Data Safety Review · YAML recipe",
+      "kind": "Workflow",
+      "topic": "data-safety",
+      "href": "/ai-kit/workflows/financial-data-safety-review.yaml"
+    },
+    {
+      "id": "/ai-kit/tools/data-safety.json",
+      "title": "Financial Data Safety Review · Tool definition",
+      "summary": "Download Financial Data Safety Review · Tool definition",
+      "kind": "Workflow",
+      "topic": "data-safety",
+      "href": "/ai-kit/tools/data-safety.json"
+    },
+    {
+      "id": "/ai-kit/skills/financing-conversation-prep/SKILL.md",
+      "title": "Financing Conversation Preparation · SKILL.md",
+      "summary": "Download Financing Conversation Preparation · SKILL.md",
+      "kind": "Skill",
+      "topic": "financing-explorer",
+      "href": "/ai-kit/skills/financing-conversation-prep/SKILL.md"
+    },
+    {
+      "id": "/downloads/ai-capabilities/financing-conversation-prep.zip",
+      "title": "Financing Conversation Preparation · Skill ZIP",
+      "summary": "Download Financing Conversation Preparation · Skill ZIP",
+      "kind": "Skill",
+      "topic": "financing-explorer",
+      "href": "/downloads/ai-capabilities/financing-conversation-prep.zip"
+    },
+    {
+      "id": "/ai-kit/agents/financing-conversation-prep.md",
+      "title": "Financing Conversation Preparation · Agent MD",
+      "summary": "Download Financing Conversation Preparation · Agent MD",
+      "kind": "Agent",
+      "topic": "financing-explorer",
+      "href": "/ai-kit/agents/financing-conversation-prep.md"
+    },
+    {
+      "id": "/ai-kit/agents/financing-conversation-prep.txt",
+      "title": "Financing Conversation Preparation · Agent TXT",
+      "summary": "Download Financing Conversation Preparation · Agent TXT",
+      "kind": "Agent",
+      "topic": "financing-explorer",
+      "href": "/ai-kit/agents/financing-conversation-prep.txt"
+    },
+    {
+      "id": "/ai-kit/agents/financing-conversation-prep.json",
+      "title": "Financing Conversation Preparation · Agent JSON",
+      "summary": "Download Financing Conversation Preparation · Agent JSON",
+      "kind": "Agent",
+      "topic": "financing-explorer",
+      "href": "/ai-kit/agents/financing-conversation-prep.json"
+    },
+    {
+      "id": "/ai-kit/workflows/financing-conversation-prep.yaml",
+      "title": "Financing Conversation Preparation · YAML recipe",
+      "summary": "Download Financing Conversation Preparation · YAML recipe",
+      "kind": "Workflow",
+      "topic": "financing-explorer",
+      "href": "/ai-kit/workflows/financing-conversation-prep.yaml"
+    },
+    {
+      "id": "/ai-kit/tools/financing-explorer.json",
+      "title": "Financing Conversation Preparation · Tool definition",
+      "summary": "Download Financing Conversation Preparation · Tool definition",
+      "kind": "Workflow",
+      "topic": "financing-explorer",
+      "href": "/ai-kit/tools/financing-explorer.json"
+    },
+    {
+      "id": "/downloads/scenarios/trucking-logistics.json",
+      "title": "Trucking & logistics · JSON",
+      "summary": "Download Trucking & logistics · JSON",
+      "kind": "Scenario",
+      "topic": "trucking-logistics",
+      "href": "/downloads/scenarios/trucking-logistics.json"
+    },
+    {
+      "id": "/downloads/scenarios/trucking-logistics.csv",
+      "title": "Trucking & logistics · CSV",
+      "summary": "Download Trucking & logistics · CSV",
+      "kind": "Scenario",
+      "topic": "trucking-logistics",
+      "href": "/downloads/scenarios/trucking-logistics.csv"
+    },
+    {
+      "id": "/downloads/scenarios/trucking-logistics.md",
+      "title": "Trucking & logistics · MD",
+      "summary": "Download Trucking & logistics · MD",
+      "kind": "Scenario",
+      "topic": "trucking-logistics",
+      "href": "/downloads/scenarios/trucking-logistics.md"
+    },
+    {
+      "id": "/downloads/scenarios/trucking-logistics.txt",
+      "title": "Trucking & logistics · TXT",
+      "summary": "Download Trucking & logistics · TXT",
+      "kind": "Scenario",
+      "topic": "trucking-logistics",
+      "href": "/downloads/scenarios/trucking-logistics.txt"
+    },
+    {
+      "id": "/downloads/scenarios/trucking-logistics.yaml",
+      "title": "Trucking & logistics · YAML",
+      "summary": "Download Trucking & logistics · YAML",
+      "kind": "Scenario",
+      "topic": "trucking-logistics",
+      "href": "/downloads/scenarios/trucking-logistics.yaml"
+    },
+    {
+      "id": "/downloads/scenarios/trucking-logistics.mcp.json",
+      "title": "Trucking & logistics · MCP.JSON",
+      "summary": "Download Trucking & logistics · MCP.JSON",
+      "kind": "Scenario",
+      "topic": "trucking-logistics",
+      "href": "/downloads/scenarios/trucking-logistics.mcp.json"
+    },
+    {
+      "id": "/downloads/scenarios/construction-contractor.json",
+      "title": "Construction contractor · JSON",
+      "summary": "Download Construction contractor · JSON",
+      "kind": "Scenario",
+      "topic": "construction-contractor",
+      "href": "/downloads/scenarios/construction-contractor.json"
+    },
+    {
+      "id": "/downloads/scenarios/construction-contractor.csv",
+      "title": "Construction contractor · CSV",
+      "summary": "Download Construction contractor · CSV",
+      "kind": "Scenario",
+      "topic": "construction-contractor",
+      "href": "/downloads/scenarios/construction-contractor.csv"
+    },
+    {
+      "id": "/downloads/scenarios/construction-contractor.md",
+      "title": "Construction contractor · MD",
+      "summary": "Download Construction contractor · MD",
+      "kind": "Scenario",
+      "topic": "construction-contractor",
+      "href": "/downloads/scenarios/construction-contractor.md"
+    },
+    {
+      "id": "/downloads/scenarios/construction-contractor.txt",
+      "title": "Construction contractor · TXT",
+      "summary": "Download Construction contractor · TXT",
+      "kind": "Scenario",
+      "topic": "construction-contractor",
+      "href": "/downloads/scenarios/construction-contractor.txt"
+    },
+    {
+      "id": "/downloads/scenarios/construction-contractor.yaml",
+      "title": "Construction contractor · YAML",
+      "summary": "Download Construction contractor · YAML",
+      "kind": "Scenario",
+      "topic": "construction-contractor",
+      "href": "/downloads/scenarios/construction-contractor.yaml"
+    },
+    {
+      "id": "/downloads/scenarios/construction-contractor.mcp.json",
+      "title": "Construction contractor · MCP.JSON",
+      "summary": "Download Construction contractor · MCP.JSON",
+      "kind": "Scenario",
+      "topic": "construction-contractor",
+      "href": "/downloads/scenarios/construction-contractor.mcp.json"
+    },
+    {
+      "id": "/downloads/scenarios/ecommerce-dtc.json",
+      "title": "E-commerce / DTC · JSON",
+      "summary": "Download E-commerce / DTC · JSON",
+      "kind": "Scenario",
+      "topic": "ecommerce-dtc",
+      "href": "/downloads/scenarios/ecommerce-dtc.json"
+    },
+    {
+      "id": "/downloads/scenarios/ecommerce-dtc.csv",
+      "title": "E-commerce / DTC · CSV",
+      "summary": "Download E-commerce / DTC · CSV",
+      "kind": "Scenario",
+      "topic": "ecommerce-dtc",
+      "href": "/downloads/scenarios/ecommerce-dtc.csv"
+    },
+    {
+      "id": "/downloads/scenarios/ecommerce-dtc.md",
+      "title": "E-commerce / DTC · MD",
+      "summary": "Download E-commerce / DTC · MD",
+      "kind": "Scenario",
+      "topic": "ecommerce-dtc",
+      "href": "/downloads/scenarios/ecommerce-dtc.md"
+    },
+    {
+      "id": "/downloads/scenarios/ecommerce-dtc.txt",
+      "title": "E-commerce / DTC · TXT",
+      "summary": "Download E-commerce / DTC · TXT",
+      "kind": "Scenario",
+      "topic": "ecommerce-dtc",
+      "href": "/downloads/scenarios/ecommerce-dtc.txt"
+    },
+    {
+      "id": "/downloads/scenarios/ecommerce-dtc.yaml",
+      "title": "E-commerce / DTC · YAML",
+      "summary": "Download E-commerce / DTC · YAML",
+      "kind": "Scenario",
+      "topic": "ecommerce-dtc",
+      "href": "/downloads/scenarios/ecommerce-dtc.yaml"
+    },
+    {
+      "id": "/downloads/scenarios/ecommerce-dtc.mcp.json",
+      "title": "E-commerce / DTC · MCP.JSON",
+      "summary": "Download E-commerce / DTC · MCP.JSON",
+      "kind": "Scenario",
+      "topic": "ecommerce-dtc",
+      "href": "/downloads/scenarios/ecommerce-dtc.mcp.json"
+    },
+    {
+      "id": "/downloads/scenarios/restaurant.json",
+      "title": "Restaurant · JSON",
+      "summary": "Download Restaurant · JSON",
+      "kind": "Scenario",
+      "topic": "restaurant",
+      "href": "/downloads/scenarios/restaurant.json"
+    },
+    {
+      "id": "/downloads/scenarios/restaurant.csv",
+      "title": "Restaurant · CSV",
+      "summary": "Download Restaurant · CSV",
+      "kind": "Scenario",
+      "topic": "restaurant",
+      "href": "/downloads/scenarios/restaurant.csv"
+    },
+    {
+      "id": "/downloads/scenarios/restaurant.md",
+      "title": "Restaurant · MD",
+      "summary": "Download Restaurant · MD",
+      "kind": "Scenario",
+      "topic": "restaurant",
+      "href": "/downloads/scenarios/restaurant.md"
+    },
+    {
+      "id": "/downloads/scenarios/restaurant.txt",
+      "title": "Restaurant · TXT",
+      "summary": "Download Restaurant · TXT",
+      "kind": "Scenario",
+      "topic": "restaurant",
+      "href": "/downloads/scenarios/restaurant.txt"
+    },
+    {
+      "id": "/downloads/scenarios/restaurant.yaml",
+      "title": "Restaurant · YAML",
+      "summary": "Download Restaurant · YAML",
+      "kind": "Scenario",
+      "topic": "restaurant",
+      "href": "/downloads/scenarios/restaurant.yaml"
+    },
+    {
+      "id": "/downloads/scenarios/restaurant.mcp.json",
+      "title": "Restaurant · MCP.JSON",
+      "summary": "Download Restaurant · MCP.JSON",
+      "kind": "Scenario",
+      "topic": "restaurant",
+      "href": "/downloads/scenarios/restaurant.mcp.json"
+    },
+    {
+      "id": "/downloads/scenarios/independent-contractor.json",
+      "title": "Independent contractor / gig worker · JSON",
+      "summary": "Download Independent contractor / gig worker · JSON",
+      "kind": "Scenario",
+      "topic": "independent-contractor",
+      "href": "/downloads/scenarios/independent-contractor.json"
+    },
+    {
+      "id": "/downloads/scenarios/independent-contractor.csv",
+      "title": "Independent contractor / gig worker · CSV",
+      "summary": "Download Independent contractor / gig worker · CSV",
+      "kind": "Scenario",
+      "topic": "independent-contractor",
+      "href": "/downloads/scenarios/independent-contractor.csv"
+    },
+    {
+      "id": "/downloads/scenarios/independent-contractor.md",
+      "title": "Independent contractor / gig worker · MD",
+      "summary": "Download Independent contractor / gig worker · MD",
+      "kind": "Scenario",
+      "topic": "independent-contractor",
+      "href": "/downloads/scenarios/independent-contractor.md"
+    },
+    {
+      "id": "/downloads/scenarios/independent-contractor.txt",
+      "title": "Independent contractor / gig worker · TXT",
+      "summary": "Download Independent contractor / gig worker · TXT",
+      "kind": "Scenario",
+      "topic": "independent-contractor",
+      "href": "/downloads/scenarios/independent-contractor.txt"
+    },
+    {
+      "id": "/downloads/scenarios/independent-contractor.yaml",
+      "title": "Independent contractor / gig worker · YAML",
+      "summary": "Download Independent contractor / gig worker · YAML",
+      "kind": "Scenario",
+      "topic": "independent-contractor",
+      "href": "/downloads/scenarios/independent-contractor.yaml"
+    },
+    {
+      "id": "/downloads/scenarios/independent-contractor.mcp.json",
+      "title": "Independent contractor / gig worker · MCP.JSON",
+      "summary": "Download Independent contractor / gig worker · MCP.JSON",
+      "kind": "Scenario",
+      "topic": "independent-contractor",
+      "href": "/downloads/scenarios/independent-contractor.mcp.json"
+    },
+    {
+      "id": "/downloads/scenarios/professional-services.json",
+      "title": "Professional services · JSON",
+      "summary": "Download Professional services · JSON",
+      "kind": "Scenario",
+      "topic": "professional-services",
+      "href": "/downloads/scenarios/professional-services.json"
+    },
+    {
+      "id": "/downloads/scenarios/professional-services.csv",
+      "title": "Professional services · CSV",
+      "summary": "Download Professional services · CSV",
+      "kind": "Scenario",
+      "topic": "professional-services",
+      "href": "/downloads/scenarios/professional-services.csv"
+    },
+    {
+      "id": "/downloads/scenarios/professional-services.md",
+      "title": "Professional services · MD",
+      "summary": "Download Professional services · MD",
+      "kind": "Scenario",
+      "topic": "professional-services",
+      "href": "/downloads/scenarios/professional-services.md"
+    },
+    {
+      "id": "/downloads/scenarios/professional-services.txt",
+      "title": "Professional services · TXT",
+      "summary": "Download Professional services · TXT",
+      "kind": "Scenario",
+      "topic": "professional-services",
+      "href": "/downloads/scenarios/professional-services.txt"
+    },
+    {
+      "id": "/downloads/scenarios/professional-services.yaml",
+      "title": "Professional services · YAML",
+      "summary": "Download Professional services · YAML",
+      "kind": "Scenario",
+      "topic": "professional-services",
+      "href": "/downloads/scenarios/professional-services.yaml"
+    },
+    {
+      "id": "/downloads/scenarios/professional-services.mcp.json",
+      "title": "Professional services · MCP.JSON",
+      "summary": "Download Professional services · MCP.JSON",
+      "kind": "Scenario",
+      "topic": "professional-services",
+      "href": "/downloads/scenarios/professional-services.mcp.json"
+    },
+    {
+      "id": "/downloads/scenarios/b2b-saas.json",
+      "title": "B2B SaaS · JSON",
+      "summary": "Download B2B SaaS · JSON",
+      "kind": "Scenario",
+      "topic": "b2b-saas",
+      "href": "/downloads/scenarios/b2b-saas.json"
+    },
+    {
+      "id": "/downloads/scenarios/b2b-saas.csv",
+      "title": "B2B SaaS · CSV",
+      "summary": "Download B2B SaaS · CSV",
+      "kind": "Scenario",
+      "topic": "b2b-saas",
+      "href": "/downloads/scenarios/b2b-saas.csv"
+    },
+    {
+      "id": "/downloads/scenarios/b2b-saas.md",
+      "title": "B2B SaaS · MD",
+      "summary": "Download B2B SaaS · MD",
+      "kind": "Scenario",
+      "topic": "b2b-saas",
+      "href": "/downloads/scenarios/b2b-saas.md"
+    },
+    {
+      "id": "/downloads/scenarios/b2b-saas.txt",
+      "title": "B2B SaaS · TXT",
+      "summary": "Download B2B SaaS · TXT",
+      "kind": "Scenario",
+      "topic": "b2b-saas",
+      "href": "/downloads/scenarios/b2b-saas.txt"
+    },
+    {
+      "id": "/downloads/scenarios/b2b-saas.yaml",
+      "title": "B2B SaaS · YAML",
+      "summary": "Download B2B SaaS · YAML",
+      "kind": "Scenario",
+      "topic": "b2b-saas",
+      "href": "/downloads/scenarios/b2b-saas.yaml"
+    },
+    {
+      "id": "/downloads/scenarios/b2b-saas.mcp.json",
+      "title": "B2B SaaS · MCP.JSON",
+      "summary": "Download B2B SaaS · MCP.JSON",
+      "kind": "Scenario",
+      "topic": "b2b-saas",
+      "href": "/downloads/scenarios/b2b-saas.mcp.json"
+    },
+    {
+      "id": "/downloads/scenarios/business-acquisition.json",
+      "title": "Business acquisition · JSON",
+      "summary": "Download Business acquisition · JSON",
+      "kind": "Scenario",
+      "topic": "business-acquisition",
+      "href": "/downloads/scenarios/business-acquisition.json"
+    },
+    {
+      "id": "/downloads/scenarios/business-acquisition.csv",
+      "title": "Business acquisition · CSV",
+      "summary": "Download Business acquisition · CSV",
+      "kind": "Scenario",
+      "topic": "business-acquisition",
+      "href": "/downloads/scenarios/business-acquisition.csv"
+    },
+    {
+      "id": "/downloads/scenarios/business-acquisition.md",
+      "title": "Business acquisition · MD",
+      "summary": "Download Business acquisition · MD",
+      "kind": "Scenario",
+      "topic": "business-acquisition",
+      "href": "/downloads/scenarios/business-acquisition.md"
+    },
+    {
+      "id": "/downloads/scenarios/business-acquisition.txt",
+      "title": "Business acquisition · TXT",
+      "summary": "Download Business acquisition · TXT",
+      "kind": "Scenario",
+      "topic": "business-acquisition",
+      "href": "/downloads/scenarios/business-acquisition.txt"
+    },
+    {
+      "id": "/downloads/scenarios/business-acquisition.yaml",
+      "title": "Business acquisition · YAML",
+      "summary": "Download Business acquisition · YAML",
+      "kind": "Scenario",
+      "topic": "business-acquisition",
+      "href": "/downloads/scenarios/business-acquisition.yaml"
+    },
+    {
+      "id": "/downloads/scenarios/business-acquisition.mcp.json",
+      "title": "Business acquisition · MCP.JSON",
+      "summary": "Download Business acquisition · MCP.JSON",
+      "kind": "Scenario",
+      "topic": "business-acquisition",
+      "href": "/downloads/scenarios/business-acquisition.mcp.json"
+    },
+    {
+      "id": "/downloads/scenarios/retail-business.json",
+      "title": "Retail business · JSON",
+      "summary": "Download Retail business · JSON",
+      "kind": "Scenario",
+      "topic": "retail-business",
+      "href": "/downloads/scenarios/retail-business.json"
+    },
+    {
+      "id": "/downloads/scenarios/retail-business.csv",
+      "title": "Retail business · CSV",
+      "summary": "Download Retail business · CSV",
+      "kind": "Scenario",
+      "topic": "retail-business",
+      "href": "/downloads/scenarios/retail-business.csv"
+    },
+    {
+      "id": "/downloads/scenarios/retail-business.md",
+      "title": "Retail business · MD",
+      "summary": "Download Retail business · MD",
+      "kind": "Scenario",
+      "topic": "retail-business",
+      "href": "/downloads/scenarios/retail-business.md"
+    },
+    {
+      "id": "/downloads/scenarios/retail-business.txt",
+      "title": "Retail business · TXT",
+      "summary": "Download Retail business · TXT",
+      "kind": "Scenario",
+      "topic": "retail-business",
+      "href": "/downloads/scenarios/retail-business.txt"
+    },
+    {
+      "id": "/downloads/scenarios/retail-business.yaml",
+      "title": "Retail business · YAML",
+      "summary": "Download Retail business · YAML",
+      "kind": "Scenario",
+      "topic": "retail-business",
+      "href": "/downloads/scenarios/retail-business.yaml"
+    },
+    {
+      "id": "/downloads/scenarios/retail-business.mcp.json",
+      "title": "Retail business · MCP.JSON",
+      "summary": "Download Retail business · MCP.JSON",
+      "kind": "Scenario",
+      "topic": "retail-business",
+      "href": "/downloads/scenarios/retail-business.mcp.json"
+    },
+    {
+      "id": "/downloads/scenarios/manufacturing.json",
+      "title": "Manufacturing · JSON",
+      "summary": "Download Manufacturing · JSON",
+      "kind": "Scenario",
+      "topic": "manufacturing",
+      "href": "/downloads/scenarios/manufacturing.json"
+    },
+    {
+      "id": "/downloads/scenarios/manufacturing.csv",
+      "title": "Manufacturing · CSV",
+      "summary": "Download Manufacturing · CSV",
+      "kind": "Scenario",
+      "topic": "manufacturing",
+      "href": "/downloads/scenarios/manufacturing.csv"
+    },
+    {
+      "id": "/downloads/scenarios/manufacturing.md",
+      "title": "Manufacturing · MD",
+      "summary": "Download Manufacturing · MD",
+      "kind": "Scenario",
+      "topic": "manufacturing",
+      "href": "/downloads/scenarios/manufacturing.md"
+    },
+    {
+      "id": "/downloads/scenarios/manufacturing.txt",
+      "title": "Manufacturing · TXT",
+      "summary": "Download Manufacturing · TXT",
+      "kind": "Scenario",
+      "topic": "manufacturing",
+      "href": "/downloads/scenarios/manufacturing.txt"
+    },
+    {
+      "id": "/downloads/scenarios/manufacturing.yaml",
+      "title": "Manufacturing · YAML",
+      "summary": "Download Manufacturing · YAML",
+      "kind": "Scenario",
+      "topic": "manufacturing",
+      "href": "/downloads/scenarios/manufacturing.yaml"
+    },
+    {
+      "id": "/downloads/scenarios/manufacturing.mcp.json",
+      "title": "Manufacturing · MCP.JSON",
+      "summary": "Download Manufacturing · MCP.JSON",
+      "kind": "Scenario",
+      "topic": "manufacturing",
+      "href": "/downloads/scenarios/manufacturing.mcp.json"
+    },
+    {
+      "id": "/downloads/scenarios/healthcare-practice.json",
+      "title": "Healthcare practice · JSON",
+      "summary": "Download Healthcare practice · JSON",
+      "kind": "Scenario",
+      "topic": "healthcare-practice",
+      "href": "/downloads/scenarios/healthcare-practice.json"
+    },
+    {
+      "id": "/downloads/scenarios/healthcare-practice.csv",
+      "title": "Healthcare practice · CSV",
+      "summary": "Download Healthcare practice · CSV",
+      "kind": "Scenario",
+      "topic": "healthcare-practice",
+      "href": "/downloads/scenarios/healthcare-practice.csv"
+    },
+    {
+      "id": "/downloads/scenarios/healthcare-practice.md",
+      "title": "Healthcare practice · MD",
+      "summary": "Download Healthcare practice · MD",
+      "kind": "Scenario",
+      "topic": "healthcare-practice",
+      "href": "/downloads/scenarios/healthcare-practice.md"
+    },
+    {
+      "id": "/downloads/scenarios/healthcare-practice.txt",
+      "title": "Healthcare practice · TXT",
+      "summary": "Download Healthcare practice · TXT",
+      "kind": "Scenario",
+      "topic": "healthcare-practice",
+      "href": "/downloads/scenarios/healthcare-practice.txt"
+    },
+    {
+      "id": "/downloads/scenarios/healthcare-practice.yaml",
+      "title": "Healthcare practice · YAML",
+      "summary": "Download Healthcare practice · YAML",
+      "kind": "Scenario",
+      "topic": "healthcare-practice",
+      "href": "/downloads/scenarios/healthcare-practice.yaml"
+    },
+    {
+      "id": "/downloads/scenarios/healthcare-practice.mcp.json",
+      "title": "Healthcare practice · MCP.JSON",
+      "summary": "Download Healthcare practice · MCP.JSON",
+      "kind": "Scenario",
+      "topic": "healthcare-practice",
+      "href": "/downloads/scenarios/healthcare-practice.mcp.json"
+    },
+    {
+      "id": "/downloads/scenarios/startup.json",
+      "title": "Startup · JSON",
+      "summary": "Download Startup · JSON",
+      "kind": "Scenario",
+      "topic": "startup",
+      "href": "/downloads/scenarios/startup.json"
+    },
+    {
+      "id": "/downloads/scenarios/startup.csv",
+      "title": "Startup · CSV",
+      "summary": "Download Startup · CSV",
+      "kind": "Scenario",
+      "topic": "startup",
+      "href": "/downloads/scenarios/startup.csv"
+    },
+    {
+      "id": "/downloads/scenarios/startup.md",
+      "title": "Startup · MD",
+      "summary": "Download Startup · MD",
+      "kind": "Scenario",
+      "topic": "startup",
+      "href": "/downloads/scenarios/startup.md"
+    },
+    {
+      "id": "/downloads/scenarios/startup.txt",
+      "title": "Startup · TXT",
+      "summary": "Download Startup · TXT",
+      "kind": "Scenario",
+      "topic": "startup",
+      "href": "/downloads/scenarios/startup.txt"
+    },
+    {
+      "id": "/downloads/scenarios/startup.yaml",
+      "title": "Startup · YAML",
+      "summary": "Download Startup · YAML",
+      "kind": "Scenario",
+      "topic": "startup",
+      "href": "/downloads/scenarios/startup.yaml"
+    },
+    {
+      "id": "/downloads/scenarios/startup.mcp.json",
+      "title": "Startup · MCP.JSON",
+      "summary": "Download Startup · MCP.JSON",
+      "kind": "Scenario",
+      "topic": "startup",
+      "href": "/downloads/scenarios/startup.mcp.json"
+    },
+    {
+      "id": "/assets/promotional/01-funding-prep-lab-cash-gap-16x9.webp",
+      "title": "Cash Gap & Scenario Planner · Master artwork",
+      "summary": "Download Cash Gap & Scenario Planner · Master artwork",
+      "kind": "Artwork",
+      "topic": "cash-gap",
+      "href": "/assets/promotional/01-funding-prep-lab-cash-gap-16x9.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-og.png",
+      "title": "Cash Gap & Scenario Planner · og",
+      "summary": "Download Cash Gap & Scenario Planner · og",
+      "kind": "Artwork",
+      "topic": "cash-gap",
+      "href": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-og.png"
+    },
+    {
+      "id": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-square.webp",
+      "title": "Cash Gap & Scenario Planner · square",
+      "summary": "Download Cash Gap & Scenario Planner · square",
+      "kind": "Artwork",
+      "topic": "cash-gap",
+      "href": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-square.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-portrait.webp",
+      "title": "Cash Gap & Scenario Planner · portrait",
+      "summary": "Download Cash Gap & Scenario Planner · portrait",
+      "kind": "Artwork",
+      "topic": "cash-gap",
+      "href": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-portrait.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-thumb.webp",
+      "title": "Cash Gap & Scenario Planner · thumb",
+      "summary": "Download Cash Gap & Scenario Planner · thumb",
+      "kind": "Artwork",
+      "topic": "cash-gap",
+      "href": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-thumb.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-social.png",
+      "title": "Cash Gap & Scenario Planner · social",
+      "summary": "Download Cash Gap & Scenario Planner · social",
+      "kind": "Artwork",
+      "topic": "cash-gap",
+      "href": "/assets/promotional/derivatives/01-funding-prep-lab-cash-gap-16x9-social.png"
+    },
+    {
+      "id": "/assets/promotional/02-funding-prep-lab-document-checklist-16x9.webp",
+      "title": "Lender-Ready Document Checklist · Master artwork",
+      "summary": "Download Lender-Ready Document Checklist · Master artwork",
+      "kind": "Artwork",
+      "topic": "document-checklist",
+      "href": "/assets/promotional/02-funding-prep-lab-document-checklist-16x9.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-og.png",
+      "title": "Lender-Ready Document Checklist · og",
+      "summary": "Download Lender-Ready Document Checklist · og",
+      "kind": "Artwork",
+      "topic": "document-checklist",
+      "href": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-og.png"
+    },
+    {
+      "id": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-square.webp",
+      "title": "Lender-Ready Document Checklist · square",
+      "summary": "Download Lender-Ready Document Checklist · square",
+      "kind": "Artwork",
+      "topic": "document-checklist",
+      "href": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-square.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-portrait.webp",
+      "title": "Lender-Ready Document Checklist · portrait",
+      "summary": "Download Lender-Ready Document Checklist · portrait",
+      "kind": "Artwork",
+      "topic": "document-checklist",
+      "href": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-portrait.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-thumb.webp",
+      "title": "Lender-Ready Document Checklist · thumb",
+      "summary": "Download Lender-Ready Document Checklist · thumb",
+      "kind": "Artwork",
+      "topic": "document-checklist",
+      "href": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-thumb.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-social.png",
+      "title": "Lender-Ready Document Checklist · social",
+      "summary": "Download Lender-Ready Document Checklist · social",
+      "kind": "Artwork",
+      "topic": "document-checklist",
+      "href": "/assets/promotional/derivatives/02-funding-prep-lab-document-checklist-16x9-social.png"
+    },
+    {
+      "id": "/assets/promotional/03-funding-prep-lab-workflow-builder-16x9.webp",
+      "title": "AI Funding Workflow Builder · Master artwork",
+      "summary": "Download AI Funding Workflow Builder · Master artwork",
+      "kind": "Artwork",
+      "topic": "workflow-builder",
+      "href": "/assets/promotional/03-funding-prep-lab-workflow-builder-16x9.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-og.png",
+      "title": "AI Funding Workflow Builder · og",
+      "summary": "Download AI Funding Workflow Builder · og",
+      "kind": "Artwork",
+      "topic": "workflow-builder",
+      "href": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-og.png"
+    },
+    {
+      "id": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-square.webp",
+      "title": "AI Funding Workflow Builder · square",
+      "summary": "Download AI Funding Workflow Builder · square",
+      "kind": "Artwork",
+      "topic": "workflow-builder",
+      "href": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-square.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-portrait.webp",
+      "title": "AI Funding Workflow Builder · portrait",
+      "summary": "Download AI Funding Workflow Builder · portrait",
+      "kind": "Artwork",
+      "topic": "workflow-builder",
+      "href": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-portrait.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-thumb.webp",
+      "title": "AI Funding Workflow Builder · thumb",
+      "summary": "Download AI Funding Workflow Builder · thumb",
+      "kind": "Artwork",
+      "topic": "workflow-builder",
+      "href": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-thumb.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-social.png",
+      "title": "AI Funding Workflow Builder · social",
+      "summary": "Download AI Funding Workflow Builder · social",
+      "kind": "Artwork",
+      "topic": "workflow-builder",
+      "href": "/assets/promotional/derivatives/03-funding-prep-lab-workflow-builder-16x9-social.png"
+    },
+    {
+      "id": "/assets/promotional/04-funding-prep-lab-tool-roi-16x9.webp",
+      "title": "AI Tool Subscription ROI Calculator · Master artwork",
+      "summary": "Download AI Tool Subscription ROI Calculator · Master artwork",
+      "kind": "Artwork",
+      "topic": "tool-roi",
+      "href": "/assets/promotional/04-funding-prep-lab-tool-roi-16x9.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-og.png",
+      "title": "AI Tool Subscription ROI Calculator · og",
+      "summary": "Download AI Tool Subscription ROI Calculator · og",
+      "kind": "Artwork",
+      "topic": "tool-roi",
+      "href": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-og.png"
+    },
+    {
+      "id": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-square.webp",
+      "title": "AI Tool Subscription ROI Calculator · square",
+      "summary": "Download AI Tool Subscription ROI Calculator · square",
+      "kind": "Artwork",
+      "topic": "tool-roi",
+      "href": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-square.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-portrait.webp",
+      "title": "AI Tool Subscription ROI Calculator · portrait",
+      "summary": "Download AI Tool Subscription ROI Calculator · portrait",
+      "kind": "Artwork",
+      "topic": "tool-roi",
+      "href": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-portrait.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-thumb.webp",
+      "title": "AI Tool Subscription ROI Calculator · thumb",
+      "summary": "Download AI Tool Subscription ROI Calculator · thumb",
+      "kind": "Artwork",
+      "topic": "tool-roi",
+      "href": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-thumb.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-social.png",
+      "title": "AI Tool Subscription ROI Calculator · social",
+      "summary": "Download AI Tool Subscription ROI Calculator · social",
+      "kind": "Artwork",
+      "topic": "tool-roi",
+      "href": "/assets/promotional/derivatives/04-funding-prep-lab-tool-roi-16x9-social.png"
+    },
+    {
+      "id": "/assets/promotional/05-funding-prep-lab-data-safety-16x9.webp",
+      "title": "AI Financial Data Safety Checker · Master artwork",
+      "summary": "Download AI Financial Data Safety Checker · Master artwork",
+      "kind": "Artwork",
+      "topic": "data-safety",
+      "href": "/assets/promotional/05-funding-prep-lab-data-safety-16x9.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-og.png",
+      "title": "AI Financial Data Safety Checker · og",
+      "summary": "Download AI Financial Data Safety Checker · og",
+      "kind": "Artwork",
+      "topic": "data-safety",
+      "href": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-og.png"
+    },
+    {
+      "id": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-square.webp",
+      "title": "AI Financial Data Safety Checker · square",
+      "summary": "Download AI Financial Data Safety Checker · square",
+      "kind": "Artwork",
+      "topic": "data-safety",
+      "href": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-square.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-portrait.webp",
+      "title": "AI Financial Data Safety Checker · portrait",
+      "summary": "Download AI Financial Data Safety Checker · portrait",
+      "kind": "Artwork",
+      "topic": "data-safety",
+      "href": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-portrait.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-thumb.webp",
+      "title": "AI Financial Data Safety Checker · thumb",
+      "summary": "Download AI Financial Data Safety Checker · thumb",
+      "kind": "Artwork",
+      "topic": "data-safety",
+      "href": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-thumb.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-social.png",
+      "title": "AI Financial Data Safety Checker · social",
+      "summary": "Download AI Financial Data Safety Checker · social",
+      "kind": "Artwork",
+      "topic": "data-safety",
+      "href": "/assets/promotional/derivatives/05-funding-prep-lab-data-safety-16x9-social.png"
+    },
+    {
+      "id": "/assets/promotional/06-funding-prep-lab-financing-explorer-16x9.webp",
+      "title": "Financing Structure Explorer · Master artwork",
+      "summary": "Download Financing Structure Explorer · Master artwork",
+      "kind": "Artwork",
+      "topic": "financing-explorer",
+      "href": "/assets/promotional/06-funding-prep-lab-financing-explorer-16x9.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-og.png",
+      "title": "Financing Structure Explorer · og",
+      "summary": "Download Financing Structure Explorer · og",
+      "kind": "Artwork",
+      "topic": "financing-explorer",
+      "href": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-og.png"
+    },
+    {
+      "id": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-square.webp",
+      "title": "Financing Structure Explorer · square",
+      "summary": "Download Financing Structure Explorer · square",
+      "kind": "Artwork",
+      "topic": "financing-explorer",
+      "href": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-square.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-portrait.webp",
+      "title": "Financing Structure Explorer · portrait",
+      "summary": "Download Financing Structure Explorer · portrait",
+      "kind": "Artwork",
+      "topic": "financing-explorer",
+      "href": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-portrait.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-thumb.webp",
+      "title": "Financing Structure Explorer · thumb",
+      "summary": "Download Financing Structure Explorer · thumb",
+      "kind": "Artwork",
+      "topic": "financing-explorer",
+      "href": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-thumb.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-social.png",
+      "title": "Financing Structure Explorer · social",
+      "summary": "Download Financing Structure Explorer · social",
+      "kind": "Artwork",
+      "topic": "financing-explorer",
+      "href": "/assets/promotional/derivatives/06-funding-prep-lab-financing-explorer-16x9-social.png"
+    },
+    {
+      "id": "/assets/promotional/07-funding-prep-lab-master-cover-16x9.webp",
+      "title": "Master Product Cover · Master artwork",
+      "summary": "Download Master Product Cover · Master artwork",
+      "kind": "Artwork",
+      "topic": "master-cover",
+      "href": "/assets/promotional/07-funding-prep-lab-master-cover-16x9.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-og.png",
+      "title": "Master Product Cover · og",
+      "summary": "Download Master Product Cover · og",
+      "kind": "Artwork",
+      "topic": "master-cover",
+      "href": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-og.png"
+    },
+    {
+      "id": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-square.webp",
+      "title": "Master Product Cover · square",
+      "summary": "Download Master Product Cover · square",
+      "kind": "Artwork",
+      "topic": "master-cover",
+      "href": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-square.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-portrait.webp",
+      "title": "Master Product Cover · portrait",
+      "summary": "Download Master Product Cover · portrait",
+      "kind": "Artwork",
+      "topic": "master-cover",
+      "href": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-portrait.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-thumb.webp",
+      "title": "Master Product Cover · thumb",
+      "summary": "Download Master Product Cover · thumb",
+      "kind": "Artwork",
+      "topic": "master-cover",
+      "href": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-thumb.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-social.png",
+      "title": "Master Product Cover · social",
+      "summary": "Download Master Product Cover · social",
+      "kind": "Artwork",
+      "topic": "master-cover",
+      "href": "/assets/promotional/derivatives/07-funding-prep-lab-master-cover-16x9-social.png"
+    },
+    {
+      "id": "/assets/promotional/08-funding-prep-lab-toolkit-overview-16x9.webp",
+      "title": "Complete Toolkit Overview · Master artwork",
+      "summary": "Download Complete Toolkit Overview · Master artwork",
+      "kind": "Artwork",
+      "topic": "toolkit-overview",
+      "href": "/assets/promotional/08-funding-prep-lab-toolkit-overview-16x9.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-og.png",
+      "title": "Complete Toolkit Overview · og",
+      "summary": "Download Complete Toolkit Overview · og",
+      "kind": "Artwork",
+      "topic": "toolkit-overview",
+      "href": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-og.png"
+    },
+    {
+      "id": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-square.webp",
+      "title": "Complete Toolkit Overview · square",
+      "summary": "Download Complete Toolkit Overview · square",
+      "kind": "Artwork",
+      "topic": "toolkit-overview",
+      "href": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-square.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-portrait.webp",
+      "title": "Complete Toolkit Overview · portrait",
+      "summary": "Download Complete Toolkit Overview · portrait",
+      "kind": "Artwork",
+      "topic": "toolkit-overview",
+      "href": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-portrait.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-thumb.webp",
+      "title": "Complete Toolkit Overview · thumb",
+      "summary": "Download Complete Toolkit Overview · thumb",
+      "kind": "Artwork",
+      "topic": "toolkit-overview",
+      "href": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-thumb.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-social.png",
+      "title": "Complete Toolkit Overview · social",
+      "summary": "Download Complete Toolkit Overview · social",
+      "kind": "Artwork",
+      "topic": "toolkit-overview",
+      "href": "/assets/promotional/derivatives/08-funding-prep-lab-toolkit-overview-16x9-social.png"
+    },
+    {
+      "id": "/assets/promotional/09-funding-prep-lab-publisher-kit-16x9.webp",
+      "title": "Publisher Distribution Kit · Master artwork",
+      "summary": "Download Publisher Distribution Kit · Master artwork",
+      "kind": "Artwork",
+      "topic": "publisher-kit",
+      "href": "/assets/promotional/09-funding-prep-lab-publisher-kit-16x9.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-og.png",
+      "title": "Publisher Distribution Kit · og",
+      "summary": "Download Publisher Distribution Kit · og",
+      "kind": "Artwork",
+      "topic": "publisher-kit",
+      "href": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-og.png"
+    },
+    {
+      "id": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-square.webp",
+      "title": "Publisher Distribution Kit · square",
+      "summary": "Download Publisher Distribution Kit · square",
+      "kind": "Artwork",
+      "topic": "publisher-kit",
+      "href": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-square.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-portrait.webp",
+      "title": "Publisher Distribution Kit · portrait",
+      "summary": "Download Publisher Distribution Kit · portrait",
+      "kind": "Artwork",
+      "topic": "publisher-kit",
+      "href": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-portrait.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-thumb.webp",
+      "title": "Publisher Distribution Kit · thumb",
+      "summary": "Download Publisher Distribution Kit · thumb",
+      "kind": "Artwork",
+      "topic": "publisher-kit",
+      "href": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-thumb.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-social.png",
+      "title": "Publisher Distribution Kit · social",
+      "summary": "Download Publisher Distribution Kit · social",
+      "kind": "Artwork",
+      "topic": "publisher-kit",
+      "href": "/assets/promotional/derivatives/09-funding-prep-lab-publisher-kit-16x9-social.png"
+    },
+    {
+      "id": "/assets/promotional/10-funding-prep-lab-partner-kit-16x9.webp",
+      "title": "Partner Marketing Kit · Master artwork",
+      "summary": "Download Partner Marketing Kit · Master artwork",
+      "kind": "Artwork",
+      "topic": "partner-kit",
+      "href": "/assets/promotional/10-funding-prep-lab-partner-kit-16x9.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-og.png",
+      "title": "Partner Marketing Kit · og",
+      "summary": "Download Partner Marketing Kit · og",
+      "kind": "Artwork",
+      "topic": "partner-kit",
+      "href": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-og.png"
+    },
+    {
+      "id": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-square.webp",
+      "title": "Partner Marketing Kit · square",
+      "summary": "Download Partner Marketing Kit · square",
+      "kind": "Artwork",
+      "topic": "partner-kit",
+      "href": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-square.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-portrait.webp",
+      "title": "Partner Marketing Kit · portrait",
+      "summary": "Download Partner Marketing Kit · portrait",
+      "kind": "Artwork",
+      "topic": "partner-kit",
+      "href": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-portrait.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-thumb.webp",
+      "title": "Partner Marketing Kit · thumb",
+      "summary": "Download Partner Marketing Kit · thumb",
+      "kind": "Artwork",
+      "topic": "partner-kit",
+      "href": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-thumb.webp"
+    },
+    {
+      "id": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-social.png",
+      "title": "Partner Marketing Kit · social",
+      "summary": "Download Partner Marketing Kit · social",
+      "kind": "Artwork",
+      "topic": "partner-kit",
+      "href": "/assets/promotional/derivatives/10-funding-prep-lab-partner-kit-16x9-social.png"
+    },
+    {
+      "id": "/downloads/preparation/templates.zip",
+      "title": "templates ZIP",
+      "summary": "Download templates ZIP",
+      "kind": "Collection",
+      "topic": "preparation",
+      "href": "/downloads/preparation/templates.zip"
+    },
+    {
+      "id": "/downloads/preparation/prompts.zip",
+      "title": "prompts ZIP",
+      "summary": "Download prompts ZIP",
+      "kind": "Collection",
+      "topic": "preparation",
+      "href": "/downloads/preparation/prompts.zip"
+    },
+    {
+      "id": "/downloads/preparation/playbooks.zip",
+      "title": "playbooks ZIP",
+      "summary": "Download playbooks ZIP",
+      "kind": "Collection",
+      "topic": "preparation",
+      "href": "/downloads/preparation/playbooks.zip"
+    },
+    {
+      "id": "/downloads/preparation/all-resources.zip",
+      "title": "all resources ZIP",
+      "summary": "Download all resources ZIP",
+      "kind": "Collection",
+      "topic": "preparation",
+      "href": "/downloads/preparation/all-resources.zip"
+    },
+    {
+      "id": "/downloads/developer/developer-kit.zip",
+      "title": "Developer kit ZIP",
+      "summary": "Download Developer kit ZIP",
+      "kind": "Collection",
+      "topic": "developer",
+      "href": "/downloads/developer/developer-kit.zip"
+    },
+    {
+      "id": "/downloads/ai-capabilities/ai-capability-kit.zip",
+      "title": "AI capability kit ZIP",
+      "summary": "Download AI capability kit ZIP",
+      "kind": "Collection",
+      "topic": "ai",
+      "href": "/downloads/ai-capabilities/ai-capability-kit.zip"
+    },
+    {
+      "id": "/downloads/scenarios/scenario-kit.zip",
+      "title": "Scenario kit ZIP",
+      "summary": "Download Scenario kit ZIP",
+      "kind": "Collection",
+      "topic": "scenario",
+      "href": "/downloads/scenarios/scenario-kit.zip"
+    },
+    {
+      "id": "/assets/distribution/publisher.zip",
+      "title": "Publisher kit ZIP",
+      "summary": "Download Publisher kit ZIP",
+      "kind": "Collection",
+      "topic": "publisher",
+      "href": "/assets/distribution/publisher.zip"
+    },
+    {
+      "id": "/assets/distribution/partner.zip",
+      "title": "Partner kit ZIP",
+      "summary": "Download Partner kit ZIP",
+      "kind": "Collection",
+      "topic": "publisher",
+      "href": "/assets/distribution/partner.zip"
+    },
+    {
+      "id": "/developer-kit/capabilities.json",
+      "title": "Developer capability registry",
+      "summary": "Download Developer capability registry",
+      "kind": "Registry",
+      "topic": "developer",
+      "href": "/developer-kit/capabilities.json"
+    },
+    {
+      "id": "/ai-kit/registry.json",
+      "title": "AI capability registry",
+      "summary": "Download AI capability registry",
+      "kind": "Registry",
+      "topic": "ai",
+      "href": "/ai-kit/registry.json"
+    },
+    {
+      "id": "/assets/js/scenario-registry.json",
+      "title": "Synthetic scenario registry",
+      "summary": "Download Synthetic scenario registry",
+      "kind": "Registry",
+      "topic": "scenario",
+      "href": "/assets/js/scenario-registry.json"
+    },
+    {
+      "id": "/assets/js/resource-library.json",
+      "title": "Preparation resource registry",
+      "summary": "Download Preparation resource registry",
+      "kind": "Registry",
+      "topic": "preparation",
+      "href": "/assets/js/resource-library.json"
+    },
+    {
+      "id": "/assets/js/publisher-registry.json",
+      "title": "Distribution artwork registry",
+      "summary": "Download Distribution artwork registry",
+      "kind": "Registry",
+      "topic": "publisher",
+      "href": "/assets/js/publisher-registry.json"
+    }
+  ]
+}

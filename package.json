@@ -1,6 +1,6 @@
 {
   "name": "ai-funding-prep-lab",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -12,6 +12,7 @@
     "generate:workspace": "node scripts/generate-workspace.mjs",
     "generate:developer": "node scripts/generate-developer.mjs",
     "generate:ai": "node scripts/generate-ai-capabilities.mjs",
-    "generate:scenarios": "node scripts/generate-scenarios.mjs"
+    "generate:scenarios": "node scripts/generate-scenarios.mjs",
+    "generate:platform": "node scripts/generate-platform.mjs"
   }
 }

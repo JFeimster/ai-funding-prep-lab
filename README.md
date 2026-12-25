@@ -1,6 +1,6 @@
 <img width="1200" height="825" alt="screenshot-compressed" src="https://github.com/user-attachments/assets/97a99db7-5ac6-4651-996d-27b969f62932" />
 
-# AI Funding Prep Lab — v1.8.0
+# AI Funding Prep Lab — v1.9.0
 
 **Get the numbers straight. Then seek capital.** A static, local-first collection of six interactive tools from Moonshine Capital's [AI Tools for Business Funding](https://www.distilledfunding.com/post/ai-tools-for-business-funding) article. Independently branded, built to embed and link from Wix, newsletters, groups and video descriptions. The home page reuses the approved article workflow illustration.
 
@@ -96,3 +96,8 @@ Use `/skills/`, `/agents/` and `/automations/` to discover six portable skills, 
 ## v1.8 Business Scenario Lab
 
 Explore `/scenarios/`, `/industries/` and `/case-studies/` for 12 fictional three-month cases with local editable comparisons, complete preparation packages, five export formats, synthetic MCP calls and a deterministic ZIP. Load original examples explicitly in the workspace; import edited JSON manually. No real customer claims or data transmission. Run `npm run generate:scenarios` after intentional registry changes. See [scenario documentation](docs/business-scenario-lab-v1.8.md).
+
+
+## v1.9 Platform Optimization
+
+Explore `/explore/`, `/start/`, `/compare/`, `/downloads/`, `/roadmap/`, `/changelog/` and `/about/`. The discovery index is derived from six existing registries. Existing calculation and workspace modules remain unchanged. Run `npm run generate:platform` to regenerate the platform pages and index after registry changes. See [platform documentation](docs/platform-optimization-v1.9.md).

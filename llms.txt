@@ -24,4 +24,15 @@
 - [Illustrative cases](https://ai-funding-prep-lab.vercel.app/case-studies/): Modeled outcomes, not customer results.
 - [Scenario registry](https://ai-funding-prep-lab.vercel.app/assets/js/scenario-registry.json): Canonical synthetic version 1 packages.
 
+## Platform discovery
+- [explore](https://ai-funding-prep-lab.vercel.app/explore/)
+- [start](https://ai-funding-prep-lab.vercel.app/start/)
+- [compare](https://ai-funding-prep-lab.vercel.app/compare/)
+- [downloads](https://ai-funding-prep-lab.vercel.app/downloads/)
+- [roadmap](https://ai-funding-prep-lab.vercel.app/roadmap/)
+- [changelog](https://ai-funding-prep-lab.vercel.app/changelog/)
+- [about](https://ai-funding-prep-lab.vercel.app/about/)
+- [Derived discovery index](https://ai-funding-prep-lab.vercel.app/assets/js/discovery-index.json)
+- [Download integrity manifest](https://ai-funding-prep-lab.vercel.app/downloads/integrity.json)
+
 This optional index is a convenience for machine readers, not an indexing or citation guarantee.
